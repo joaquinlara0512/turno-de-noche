@@ -97,6 +97,13 @@
    "area": "Geriatría",
    "tema": "delirium",
    "gancho": "Víctor dice que las enfermeras le cambiaron la cama de lugar para robarle los zapatos. Anoche estaba impecable."
+  },
+  {
+   "fecha": "2027-01-07",
+   "id": "fa-rapida-001",
+   "area": "Cardiología",
+   "tema": "fa-rapida",
+   "gancho": "Roberto siente aleteos en el pecho desde la mañana y cree que fue por pelear con el vecino."
   }
  ]
 }

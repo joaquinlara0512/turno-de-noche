@@ -1,0 +1,306 @@
+{
+ "area": "Cardiología",
+ "tema": "fa-rapida",
+ "titulo": "Fibrilación auricular con respuesta ventricular rápida",
+ "gancho": "Roberto siente aleteos en el pecho desde la mañana y cree que fue por pelear con el vecino.",
+ "estado": "taquicárdico y angustiado",
+ "paciente": {
+  "nombre": "Roberto",
+  "edad": 67,
+  "peso": 79
+ },
+ "consulta": "Palpitaciones rápidas de inicio súbito hace 8 horas, asociadas a cansancio y leve falta de aire al caminar. No refiere dolor torácico.",
+ "antecedentes": "Hipertensión arterial tratada con losartán 50 mg al día. Exfumador hace 5 años. Sin otros antecedentes mórbidos ni cirugías previa.",
+ "vitales": [
+  [
+   "PA",
+   "128/82",
+   0
+  ],
+  [
+   "FC",
+   "142",
+   1
+  ],
+  [
+   "FR",
+   "20",
+   0
+  ],
+  [
+   "SatO₂",
+   "96%",
+   0
+  ],
+  [
+   "T°",
+   "36,5",
+   0
+  ],
+  [
+   "HGT",
+   "104",
+   0
+  ]
+ ],
+ "examen": "Vigil, orientado, ansioso. Cuello sin bocio ni ingurgitación yugular. Ruidos cardíacos totalmente irregulares, variables en intensidad, sin soplos. Murmullo pulmonar presente, limpio, sin crépitos. Extremidades tibias, bien perfundidas, sin edemas.",
+ "diferenciales": [
+  {
+   "n": "Fibrilación auricular con respuesta ventricular rápida",
+   "pro": "ritmo totalmente irregular, FC sobre 140 lpm, ausencia de onda P.",
+   "contra": "ninguna relevante."
+  },
+  {
+   "n": "Flutter auricular con conducción variable",
+   "pro": "taquiarritmia supraventricular con pulso irregular.",
+   "contra": "suele tener ondas F en serrucho y regularidad intermitente."
+  },
+  {
+   "n": "Taquicardia paroxística supraventricular por reentrada",
+   "pro": "palpitaciones de inicio súbito en paciente hipertenso.",
+   "contra": "es una arritmia rítmica y regular."
+  },
+  {
+   "n": "Taquicardia sinusal",
+   "pro": "frecuencia cardíaca elevada asociada a angustia.",
+   "contra": "el pulso es regular y presenta onda P clara."
+  }
+ ],
+ "resultados": [
+  [
+   "ECG",
+   "Ritmo irregular, ausencia de onda P, ondas f de fibrilación, FC 145 lpm, QRS angosto",
+   1
+  ],
+  [
+   "Hemoglobina",
+   "14,8",
+   0
+  ],
+  [
+   "Potasio",
+   "4,2",
+   0
+  ],
+  [
+   "Magnesio",
+   "2,1",
+   0
+  ],
+  [
+   "Creatinina",
+   "0,95",
+   0
+  ],
+  [
+   "TSH",
+   "2,10 (VN 0,4-4,0)",
+   0
+  ],
+  [
+   "Troponina I",
+   "0,01 (VN <0,04)",
+   0
+  ]
+ ],
+ "pauta": {
+  "q1": [
+   [
+    "Identifica síndrome: taquiarritmia supraventricular de complejo angosto e irregular",
+    5
+   ],
+   [
+    "Primera sospecha fundamentada: fibrilación auricular con respuesta ventricular rápida",
+    5
+   ],
+   [
+    "Plantea al menos dos diferenciales (flutter auricular, TPSV o taquicardia sinusal)",
+    5
+   ],
+   [
+    "Argumenta a favor y en contra de cada diferencial",
+    5
+   ]
+  ],
+  "q2": [
+   [
+    "Electrocardiograma de 12 derivaciones inmediato",
+    4
+   ],
+   [
+    "Pruebas de laboratorio: electrolitos, función renal, función tiroidea y troponina",
+    4
+   ],
+   [
+    "Evaluación de estabilidad hemodinámica: PA, perfusión, congestión pulmonar y angina",
+    4
+   ],
+   [
+    "Monitoreo continuo y vía venosa periférica mientras llegan exámenes",
+    3
+   ]
+  ],
+  "q3": [
+   [
+    "ECG confirma fibrilación auricular por ausencia de onda P y ritmo irregular",
+    3
+   ],
+   [
+    "Electrolitos y TSH normales descartan hipopotasemia, hipomagnesemia o tirotoxicosis",
+    3
+   ],
+   [
+    "Troponina normal aleja síndrome coronario agudo como causa gatillante",
+    2
+   ],
+   [
+    "Función renal normal permite el uso seguro de fármacos de control",
+    2
+   ]
+  ],
+  "q4": [
+   [
+    "Fibrilación auricular paroxística con respuesta ventricular rápida",
+    5
+   ],
+   [
+    "Hemodinámicamente estable, sin falla cardíaca aguda ni isquemia",
+    3
+   ],
+   [
+    "Riesgo tromboembólico por edad e hipertensión arterial",
+    2
+   ]
+  ],
+  "q5": [
+   [
+    "Sala o UTI",
+    3
+   ],
+   [
+    "Requiere cama monitorizada para titular betabloqueadores y vigilar frecuencia cardíaca",
+    2
+   ]
+  ],
+  "q6": [
+   [
+    "Reposo en cama y monitorización continua de ritmo y presión arterial",
+    2
+   ],
+   [
+    "Control de frecuencia cardíaca con betabloqueadores (bisoprolol 5 mg VO o metoprolol EV)",
+    4
+   ],
+   [
+    "Estratificación embólica con CHA₂DS₂-VASc (2 puntos: edad 67 e hipertensión) e indicación de anticoagulación oral (DOAC)",
+    4
+   ],
+   [
+    "Evaluar estrategia de control de ritmo o cardioversión (inicio conocido menor a 48 horas)",
+    3
+   ],
+   [
+    "Suspender o ajustar dosis de losartán si la presión arterial disminuye significativamente",
+    2
+   ]
+  ],
+  "q7": [
+   [
+    "Identifica inestabilidad hemodinámica aguda (hipotensión con mala perfusión)",
+    3
+   ],
+   [
+    "Decide cardioversión eléctrica sincronizada inmediata",
+    4
+   ],
+   [
+    "Administra sedoanalgesia breve previa al choque",
+    2
+   ],
+   [
+    "Selecciona energía adecuada (150-200 J bifásico sincronizado)",
+    1
+   ]
+  ]
+ },
+ "modelo": {
+  "q1": "Síndrome de taquiarritmia de complejo angosto irregular. Primera sospecha: fibrilación auricular con respuesta ventricular rápida, dado el pulso irregularmente irregular y la ausencia de onda P. Diferenciales: flutter auricular con conducción variable (suele mostrar regularidad intermitente o serrucho en derivaciones inferiores), taquicardia paroxística supraventricular y taquicardia sinusal (ambas con ritmo regular).",
+  "q2": "ECG de 12 derivaciones de inmediato, electrolitos plasmáticos (K y Mg), función renal, TSH y troponina I. Mientras llegan: monitorizar pulso y presión, instalar vía venosa periférica y confirmar que el paciente esté hemodinámicamente estable (sin shock, dolor torácico isquémico ni congestión pulmonar).",
+  "q3": "El ECG confirma la fibrilación auricular con FC de 145 lpm. Los electrolitos y la TSH dentro de rangos normales descartan trastornos metabólicos o tirotoxicosis como causantes. La troponina normal descarta isquemia miocárdica aguda coincidente.",
+  "q4": "Fibrilación auricular paroxística con respuesta ventricular rápida en paciente hemodinámicamente estable. Hipertensión arterial y edad avanzada como factores de riesgo de tromboembolia.",
+  "q5": "Sala monitorizada o UTI. Necesita vigilancia electrocardiográfica continua para titular la dosis del frenador nodal y evitar bloqueos o hipotensión.",
+  "q6": "Reposo, régimen liviano, monitorización continua. Control de frecuencia con bisoprolol 2,5 a 5 mg VO (o esmolol/metoprolol EV según disponibilidad). Anticoagulación oral directa (ejemplo: apixabán o rivaroxabán) por puntaje CHA₂DS₂-VASc de 2 (1 punto por edad 67 y 1 punto por HTA). Por llevar menos de 48 horas de evolución, se puede plantear cardioversión farmacológica o eléctrica planificada una vez controlado el ritmo o iniciado el anticoagulante.",
+  "q7": "Se descompensó e ingresó en inestabilidad hemodinámica. La conducta inmediata es cardioversión eléctrica sincronizada de urgencia con 150-200 Joules bifásico, previa sedoanalgesia rápida con propofol o midazolam."
+ },
+ "pistas": {
+  "q1": "fíjate en la falta de ondas P y el ritmo completamente desordenado.",
+  "q2": "comprueba la estabilidad antes de esperar cualquier resultado de laboratorio.",
+  "q3": "los exámenes descartan gatillantes metabólicos o tiroideos.",
+  "q4": "asocia la arritmia a su tiempo de evolución y a sus factores de riesgo.",
+  "q5": "¿requiere monitor continuo para ajustar el betabloqueador?",
+  "q6": "frena la frecuencia cardíaca y calcula la puntuación embólica con su edad y su HTA.",
+  "q7": "si cae la presión con mala perfusión, la indicación es eléctrica e inmediata."
+ },
+ "evento": {
+  "cuando": "Tres horas después del ingreso",
+  "titulo": "Roberto se marea y se hipotensa",
+  "etiqueta": "PA y FC",
+  "valor": "76/44 · 178 lpm",
+  "pregunta": "¿Cuál es el diagnóstico de este deterioro y tu conducta inmediata paso a paso?"
+ },
+ "unidad": [
+  "Sala",
+  "UTI"
+ ],
+ "errores": {
+  "reprueba": [
+   "Intentar cardioversión farmacológica o eléctrica de urgencia sin sedación ni preparación en un paciente estable, o no reconocer inestabilidad hemodinámica aguda para cardioversión eléctrica sincronizada."
+  ],
+  "mitad": [
+   [
+    "q6",
+    "No calcular el score CHA₂DS₂-VASc o no indicar anticoagulación teniendo puntaje igual o mayor a 2 en hombres."
+   ],
+   [
+    "q6",
+    "Usar digoxina como monoterapia de primera línea en paciente con alto tono simpático sin insuficiencia cardíaca."
+   ]
+  ],
+  "extra": [
+   "Calcula correctamente CHA₂DS₂-VASc (2 puntos: edad 67 e HTA).",
+   "Menciona meta de FC menor a 110 lpm en reposo (estudio RACE II).",
+   "Especifica indicación de DOAC sobre AVK en FA no valvular."
+  ]
+ },
+ "frase": "En FA rápida estable: frena la frecuencia y anticoagula; si se inestabiliza, cardiovierte.",
+ "fresco": [
+  "CHA₂DS₂-VASc mayor o igual a 2 en hombres exige anticoagulación oral continua.",
+  "En FA estable con menos de 48 horas de evolución, evalúa cardioversión precoz.",
+  "Inestabilidad hemodinámica por FA requiere cardioversión eléctrica de inmediato."
+ ],
+ "repasos": [
+  {
+   "p": "¿Cuál es la meta de frecuencia cardíaca inicial en FA estable según el estudio RACE II?",
+   "r": "Una estrategia flexible con FC en reposo menor a 110 lpm es aceptable si el paciente está asintomático."
+  },
+  {
+   "p": "¿Qué puntaje CHA₂DS₂-VASc indica anticoagulación obligatoria en hombres y mujeres?",
+   "r": "En hombres puntaje mayor o igual a 2, y en mujeres puntaje mayor o igual a 3 (clase I)."
+  },
+  {
+   "p": "¿Cuál es el tiempo límite de inicio de FA para cardiovertir sin ecocardiograma transesofágico previo?",
+   "r": "Menos de 48 horas de inicio documentado de los síntomas, aunque idealmente se inicia anticoagulación previa."
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "Guía ESC 2024 para el manejo de la Fibrilación Auricular"
+  },
+  {
+   "t": "Guía AHA/ACC/ACCP/HRS 2023 para el Diagnóstico y Manejo de la Fibrilación Auricular"
+  }
+ ],
+ "id": "fa-rapida-001",
+ "imagen": "box",
+ "origen": "ia"
+}
