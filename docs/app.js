@@ -45,7 +45,7 @@ const globo = (t, sube) => h`<div class="globo ${sube ? 'sube' : ''}" aria-live=
 const avatar = (k, t) => h`<div class="av"><img src="${mini(k)}" alt=""><p>${t}</p></div>`;
 const TAB = [['main', 'Hospital'], ['libreta', 'Libreta'], ['progreso', 'Progreso'], ['ajustes', 'Ajustes']];
 const tabs = () => { const n = M.pendientes(E, hoy()).length; return h`<nav class="tab" aria-label="Secciones">${TAB.map(([k, t]) => h`<button data-a="ir" data-v="${k}" ${crudo(vista === k ? 'aria-current="page"' : '')}>${I[k]}<span>${t}</span>${k === 'libreta' && n ? h`<span class="n" aria-label="${n} repasos">${n}</span>` : ''}</button>`)}</nav>`; };
-const LIM = 18 * 60, FIN = 20 * 60;
+const LIM = 25 * 60, FIN = LIM + 2 * 60;
 const relojTxt = (s) => { const r = Math.max(0, LIM - s); return `${String(Math.floor(r / 60)).padStart(2, '0')}:${String(r % 60).padStart(2, '0')}`; };
 function cab(i, n, t) {
   return h`<header class="cab"><div class="l1"><button class="ic" data-a="salir" aria-label="Salir del turno">${I.x}</button><span>HUAP · Box 4</span><span id="reloj" role="timer" class="${P().seg >= LIM ? 'tarde' : ''}">${relojTxt(P().seg)}</span></div>
@@ -66,7 +66,7 @@ V.main = () => {
   const a = M.agenda(indice, E, hoy()), p = P(), r = M.rango(E), s = M.semana(E, hoy()), rep = M.pendientes(E, hoy()).length;
   let dice, boton;
   if (p) { dice = 'Dejaste a alguien esperando. Muy tuyo.'; boton = h`<button class="btn" data-a="seguir">Seguir el turno</button>`; }
-  else if (a.hoy && !a.hecho) { dice = a.hoy.gancho; boton = h`<button class="btn" data-a="empezar" data-id="${a.hoy.id}">Tomar el turno · 18 min</button>`; }
+  else if (a.hoy && !a.hecho) { dice = a.hoy.gancho; boton = h`<button class="btn" data-a="empezar" data-id="${a.hoy.id}">Tomar el turno · ${LIM / 60} min</button>`; }
   else if (a.hecho) { dice = rep ? 'Turno cerrado. Pero tu libreta tiene algo pendiente.' : 'Turno cerrado. Ándate a dormir, mañana hay otro.'; boton = rep ? h`<button class="btn" data-a="ir" data-v="libreta">Repasar la libreta</button>` : h`<button class="btn" data-a="ver" data-id="${a.hoy.id}">Ver mi evaluación</button>`; }
   else { dice = listo ? 'Hoy no llegó nadie nuevo. Milagro. Aprovecha de ponerte al día.' : 'Dame un segundo.'; boton = a.atrasados.length ? h`<button class="btn" data-a="empezar" data-id="${a.atrasados.at(-1).id}">Atender un caso pendiente</button>` : h`<button class="btn" data-a="guardia">Modo guardia · 5 min</button>`; }
   const otro = !p && a.atrasados.length && a.hoy ? h`<button class="lnk" data-a="empezar" data-id="${a.atrasados.at(-1).id}">Tienes ${a.atrasados.length === 1 ? 'un caso anterior' : `${a.atrasados.length} casos anteriores`} sin jugar</button>` : '';

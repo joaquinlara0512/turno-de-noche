@@ -134,6 +134,12 @@ for (const dia of ['2026-12-25', '2026-12-31', '2027-01-01']) partes.push(async 
   const j = await abrir(`chico-${dia}`, { ancho: 375, alto: 667, dia }); await j.foto('inicio'); await j.toca(/Tomar el turno/); await j.foto('ingreso'); await j.toca('Pasar a la sala'); await j.foto('sala'); await j.p.evaluate(() => { const e = JSON.parse(localStorage.getItem('turno-de-noche')); e.partida.etapa = 5; localStorage.setItem('turno-de-noche', JSON.stringify(e)); Storage.prototype.setItem = () => {}; }); await j.p.reload(); await j.toca('Seguir el turno'); await j.foto('enfermeria');
   await j.toca('Salir'); await j.toca('Progreso'); await j.foto('progreso'); await j.ctx.close();
 });
+/* El reloj parte en 25:00, avisa al llegar a cero y cierra el turno a los 27 minutos */
+partes.push(async () => {
+  const j = await abrir('reloj'); await j.ve(/Tomar el turno · 25 min/); await j.toca(/Tomar el turno/); assert.match(await j.p.textContent('#reloj'), /^(25:00|24:5\d)$/);
+  const salta = async (seg) => { await j.p.evaluate((x) => { const e = JSON.parse(localStorage.getItem('turno-de-noche')); e.partida.seg = x; localStorage.setItem('turno-de-noche', JSON.stringify(e)); Storage.prototype.setItem = () => {}; }, seg); await j.p.reload(); await j.toca('Seguir el turno'); };
+  await salta(1498); await j.ve(/Se acabó el tiempo. Tienes 2 minutos/); await salta(1618); await j.ve('Corrige con la pauta'); await j.ctx.close();
+});
 /* 5. El doctor habla largo: todo se debe leer, en tres tamaños de iPhone */
 for (const [ancho, alto] of [[375, 667], [393, 852], [440, 956]]) partes.push(async () => {
   const LARGA = 'Hablas de sobrecarga del ventrículo derecho como quien describe el clima. Explícame qué hallazgo del electrocardiograma, cuál de la imagen y cuál del laboratorio lo sostienen, y por qué eso cambia el riesgo de este paciente esta noche, si su presión sigue normal ahora.';
