@@ -8,8 +8,6 @@ on:
     - cron: "41 19 * * *"
     - cron: "11 22 * * *"
   workflow_dispatch:
-  push:
-    branches: [main]
 
 permissions:
   contents: write
@@ -24,8 +22,6 @@ jobs:
   casos:
     runs-on: ubuntu-latest
     timeout-minutes: 75
-    outputs:
-      pages: ${{ steps.pages.outputs.activo }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -52,33 +48,7 @@ jobs:
             sleep 5
           done
           exit 1
-      - name: Ver si la página está activada
-        id: pages
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          if [ "$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq .build_type 2>/dev/null)" = "workflow" ]; then
-            echo "activo=si" >> "$GITHUB_OUTPUT"
-          else
-            echo "activo=no" >> "$GITHUB_OUTPUT"
-            echo "::notice::Falta activar GitHub Pages: Settings, Pages, Source: GitHub Actions."
-          fi
 
   publicar:
     needs: casos
-    if: needs.casos.outputs.pages == 'si'
-    runs-on: ubuntu-latest
-    timeout-minutes: 15
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: main
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: docs
-      - id: deploy
-        uses: actions/deploy-pages@v4
+    uses: ./.github/workflows/publicar.yml

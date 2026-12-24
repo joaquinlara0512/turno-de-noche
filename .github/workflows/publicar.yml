@@ -1,0 +1,72 @@
+name: Publicar
+
+# Publica el juego por separado, para que nunca espere a que la IA termine de escribir casos.
+on:
+  push:
+    branches: [main]
+  workflow_call:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pagina
+  cancel-in-progress: false
+
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      pages: ${{ steps.pages.outputs.activo }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm test
+      - name: Ver si la página está activada
+        id: pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq .build_type 2>/dev/null)" = "workflow" ]; then
+            echo "activo=si" >> "$GITHUB_OUTPUT"
+          else
+            echo "activo=no" >> "$GITHUB_OUTPUT"
+            echo "::notice::Falta activar GitHub Pages: Settings, Pages, Source: GitHub Actions."
+          fi
+
+  publicar:
+    needs: revisar
+    if: needs.revisar.outputs.pages == 'si'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - id: deploy
+        uses: actions/deploy-pages@v4
+      - name: Comprobar que la página publicada responde
+        run: |
+          U="${{ steps.deploy.outputs.page_url }}"
+          for i in 1 2 3 4 5 6; do
+            if curl -fsS "$U" | grep -q "Turno de noche" && curl -fsS "${U}casos/indice.json?v=$GITHUB_RUN_ID" | cmp -s - docs/casos/indice.json; then
+              echo "La página está al día: $U"
+              exit 0
+            fi
+            sleep 15
+          done
+          exit 1
