@@ -9,8 +9,8 @@
   "background_color": "#122B5E",
   "theme_color": "#122B5E",
   "icons": [
-    {"src": "img/icono-192.png", "sizes": "192x192", "type": "image/png"},
-    {"src": "img/icono-512.png", "sizes": "512x512", "type": "image/png"},
-    {"src": "img/icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+    {"src": "img/icono-huap-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "img/icono-huap-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "img/icono-huap-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
   ]
 }

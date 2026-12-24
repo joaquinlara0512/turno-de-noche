@@ -1,6 +1,6 @@
 /* Red primero para el juego y los casos; caché primero para dibujos y letras. Permite jugar sin conexión. */
-const CACHE = 'turno-v1';
-const BASE = ['./', 'estilo.css', 'app.js', 'motor.js', 'gemini.js', 'manifest.webmanifest', 'casos/indice.json', 'casos/guardia.json', 'img/icono-192.png',
+const CACHE = 'turno-v2';
+const BASE = ['./', 'estilo.css', 'app.js', 'motor.js', 'gemini.js', 'manifest.webmanifest', 'casos/indice.json', 'casos/guardia.json', 'img/icono-huap-192.png',
   'fuentes/baloo.woff2', 'fuentes/barlow500.woff2', 'fuentes/barlow600.woff2', 'fuentes/barlow700.woff2',
   ...['hero', 'exi', 'esc', 'apr', 'exa', 'urg', 'piz', 'enf', 'mexi', 'mapr', 'mexa', 'box'].map((x) => `img/${x}.jpg`)];
 self.addEventListener('install', (e) => e.waitUntil(caches.open(CACHE).then((c) => c.addAll(BASE)).then(() => self.skipWaiting())));
