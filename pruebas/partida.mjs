@@ -85,13 +85,15 @@ partes.push(async () => {
   for (let i = 0; i < 7; i++) { if (i === 0) await j.foto('pauta'); for (let b; (b = await j.p.$('.crit[aria-pressed=false]'));) await b.evaluate((x) => x.click()); await j.toca('Seguir'); }
   await j.foto('errores'); await j.toca('Seguro'); await j.toca('Ver mi nota'); await j.ve('Aprobaste el turno'); await j.foto('nota');
   const e = await j.est(); assert.equal(e.partida, null); assert.equal(e.jugados['tep-001'].total, 98); assert.equal(e.jugados['tep-001'].nota, 6.9); assert.equal(e.libreta.tep.vence, '2026-12-27');
-  await j.toca('Ver libreta'); await j.foto('libreta'); await j.toca('Progreso'); await j.foto('progreso'); await j.toca('Ajustes'); await j.foto('ajustes'); await j.toca('Hospital'); await j.foto('cerrado');
+  await j.toca('Ver libreta'); await j.foto('libreta');
+  await j.toca(/Ver mi evaluación/); await j.ve('Aprobaste el turno'); await j.foto('desde-libreta'); await j.toca('A la libreta'); await j.ve('Tu libreta');
+  await j.p.locator('.papel li').first().click(); await j.ve('Aprobaste el turno'); await j.toca('A la libreta'); await j.toca('Progreso'); await j.foto('progreso'); await j.toca('Ajustes'); await j.foto('ajustes'); await j.toca('Hospital'); await j.foto('cerrado');
   await j.toca(/Modo guardia/); await j.foto('guardia'); await j.p.fill('#r', 'Glucosa'); await j.toca('Decidir'); await j.p.locator('.crit').first().click(); await j.toca('Ver resultado'); await j.ve('33 de 100 puntos'); await j.foto('guardia-fin'); await j.toca('Cerrar guardia');
   /* repaso tres días después, y respaldo */
   await j.p.clock.setFixedTime(new Date('2026-12-27T21:00:00-03:00')); await j.p.reload(); await j.p.waitForSelector('.panel .btn'); await j.ve(/2 casos anteriores/);
   await j.toca(/Libreta/); await j.toca('Repasar ahora'); await j.p.fill('#r', 'Anticoagular'); await j.toca('Ver la respuesta'); await j.foto('repaso'); await j.toca(/^La sabía/); assert.equal((await j.est()).libreta.tep.vence, '2027-01-06');
   await j.toca('Ajustes'); await j.p.evaluate(() => { navigator.clipboard.writeText = async (t) => { window.__c = t; }; }); await j.toca('Copiar respaldo'); await j.ve(/Respaldo copiado/); const cod = await j.p.evaluate(() => window.__c); const antes = await j.est();
-  await j.p.evaluate(() => localStorage.clear()); await j.p.reload(); await j.toca('Ajustes'); await j.toca('Restaurar'); await j.p.fill('#codigo', 'basura'); await j.toca('Restaurar este código'); await j.ve(/no es válido/); await j.p.fill('#codigo', cod); await j.toca('Restaurar este código'); await j.ve(/Progreso restaurado/); assert.equal((await j.est()).xp, antes.xp);
+  await j.p.evaluate(() => localStorage.clear()); await j.p.reload(); await j.toca('Ajustes'); await j.toca('Restaurar'); await j.p.fill('#codigo', 'basura'); await j.toca('Restaurar este código'); await j.ve(/no es válido/); await j.p.fill('#codigo', cod); await j.toca('Restaurar este código'); await j.ve(/Progreso restaurado/); assert.equal((await j.est()).xp, antes.xp); await j.toca('Libreta'); await j.toca(/Ver mi evaluación/); await j.ve('98 de 100 puntos', { exact: false });
   await j.ctx.close();
 });
 /* 2. Con doctor en vivo (simulado) */

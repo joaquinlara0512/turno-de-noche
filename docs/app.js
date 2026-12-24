@@ -78,7 +78,8 @@ V.libreta = () => {
   const l = Object.values(E.libreta).sort((a, b) => (a.nivel >= 3) - (b.nivel >= 3) || a.vence.localeCompare(b.vence)), f = E.libreta[ui.tema] || l[0];
   const cuando = (x) => { if (x.nivel >= 3) return 'Dominada'; if (x.vence <= hoy()) return 'Vuelve hoy'; const d = Math.round((new Date(x.vence + 'T12:00') - new Date(hoy() + 'T12:00')) / 864e5); return d === 1 ? 'Vuelve mañana' : `Vuelve en ${d} días`; };
   if (!f) return h`<div class="pag"><h1 style="font-size:34px">Tu libreta</h1><div class="papel"><h2>Todavía en blanco</h2><p style="margin-top:6px">Cada paciente que atiendas deja aquí una página: tres datos para el internado y lo que te falló. Después vuelven como pregunta, a los 3, 10 y 30 días.</p></div></div>${tabs()}`;
-  return h`<div class="pag"><h1 style="font-size:34px">Tu libreta</h1><section class="papel ap" style="gap:8px;padding:16px 18px" aria-live="polite"><p style="font-weight:700;font-size:15px;color:var(--letra)">${f.area}</p><h2 style="font-size:26px">${f.titulo}</h2><p class="b" style="font-size:20px;color:var(--letra)">${f.frase}</p><ul class="v">${f.fresco.map((x) => h`<li>${x}</li>`)}</ul>${f.falla ? h`<p style="border-top:2px solid var(--tinta);padding-top:8px;font-size:15px;font-weight:600">Te falló: ${f.falla.toLowerCase()}</p>` : ''}</section>
+  const turnos = Object.entries(E.jugados).filter(([id, j]) => j.tema === f.tema && E.informes?.[id]).sort((a, b) => b[1].fecha.localeCompare(a[1].fecha));
+  return h`<div class="pag"><h1 style="font-size:34px">Tu libreta</h1><section class="papel ap" style="gap:8px;padding:16px 18px" aria-live="polite" ${crudo(turnos.length ? `data-a="ver" data-id="${esc(turnos[0][0])}"` : '')}><p style="font-weight:700;font-size:15px;color:var(--letra)">${f.area}</p><h2 style="font-size:26px">${f.titulo}</h2><p class="b" style="font-size:20px;color:var(--letra)">${f.frase}</p><ul class="v">${f.fresco.map((x) => h`<li>${x}</li>`)}</ul>${f.falla ? h`<p style="border-top:2px solid var(--tinta);padding-top:8px;font-size:15px;font-weight:600">Te falló: ${f.falla.toLowerCase()}</p>` : ''}${turnos.map(([id, j]) => h`<button class="turno" data-a="ver" data-id="${id}"><span><b>Ver mi evaluación</b><small>Turno del ${j.fecha.split('-').reverse().join('-')}</small></span><span class="b">${M.notaTxt(j.nota)}</span></button>`)}</section>
 ${f.nivel < 3 && f.vence <= hoy() ? h`<button class="btn" data-a="repaso" data-t="${f.tema}">Repasar ahora</button>` : ''}
 <div class="fichas">${l.map((x) => h`<button class="ficha ${x === f ? 'on' : ''}" data-a="ficha" data-t="${x.tema}" aria-pressed="${x === f}"><span class="b">${x.titulo}</span><span class="${x.nivel < 3 && x.vence <= hoy() ? 'oro' : ''}">${cuando(x)}</span></button>`)}</div></div>${tabs()}`;
 };
@@ -181,11 +182,11 @@ ${g.logros?.length ? h`<p class="nota"><strong>Logro nuevo:</strong> ${g.logros.
 ${ev.bien ? h`<p class="nota"><strong>Bien:</strong> ${ev.bien}</p>` : ''}
 ${r.reprueba.length || r.mitad.length ? h`<div class="papel" style="box-shadow:0 0 0 3px var(--rojo)"><h2 style="color:var(--rojo)">Errores que pesan</h2><ul class="v">${r.reprueba.map((i) => h`<li>${c.errores.reprueba[i]} <strong>Reprueba.</strong></li>`)}${r.mitad.map((i) => h`<li>${c.errores.mitad[i][1]} <strong>Quita la mitad de la pregunta.</strong></li>`)}</ul></div>` : ''}
 ${ev.corregir?.length ? h`<section class="papel ap" style="gap:8px"><h2>Lo que hay que corregir</h2>${ev.corregir.map((x) => h`<p><strong>${x.t}.</strong> ${x.x}</p>`)}</section>` : ''}
-<section class="azul ap" style="gap:6px"><h2 style="font-size:21px">Fresco para el internado</h2><ul class="v">${c.fresco.map((x) => h`<li>${x}</li>`)}</ul><p class="oro" style="font-size:15px;font-weight:700">Quedó en tu libreta. Vuelve en 3 días.</p></section>
+<section class="azul ap" style="gap:6px"><h2 style="font-size:21px">Fresco para el internado</h2><ul class="v">${c.fresco.map((x) => h`<li>${x}</li>`)}</ul><p class="oro" style="font-size:15px;font-weight:700">${ui.desde ? 'Está en tu libreta.' : 'Quedó en tu libreta. Vuelve en 3 días.'}</p></section>
 ${avatar(r.nota >= 4 ? 'mapr' : 'mexa', `«${frase('final')}»`)}
 <details class="papel"><summary>Ver la respuesta modelo</summary>${Q.map(([q, n]) => h`<h3>${n}</h3>${textoResp(q) ? h`<p style="font-size:15px"><strong>Dijiste:</strong> ${textoResp(q)}</p>` : ''}<p>${c.modelo[q]}</p><ul class="v" style="font-size:15px">${c.pauta[q].map(([t], i) => { const v = ev.cumple[q]?.[i] || 0; return h`<li>${v >= 1 ? 'Logrado' : v > 0 ? 'A medias' : h`<span class="falta">Faltó</span>`}: ${t}</li>`; })}</ul>`)}<h3>Diferenciales</h3><ul class="v">${c.diferenciales.map((d) => h`<li><strong>${d.n}.</strong> A favor: ${d.pro} En contra: ${d.contra}</li>`)}</ul></details>
 <p style="font-size:14px">${c.origen === 'ia' ? 'Caso escrito y revisado por inteligencia artificial: contrasta lo importante. Referencias: ' : 'Fuentes: '}${c.fuentes.map((f, i) => h`${i ? ', ' : ''}${enlace(f)}`)}.</p>
-<div class="empuja dos"><button class="sec" data-a="ir" data-v="libreta">Ver libreta</button><button class="btn" data-a="ir" data-v="main">Cerrar turno</button></div></div>`;
+<div class="empuja dos">${ui.desde ? h`<button class="sec" data-a="ir" data-v="main">Hospital</button><button class="btn" data-a="ficha" data-t="${ui.desde}">A la libreta</button>` : h`<button class="sec" data-a="ir" data-v="libreta">Ver libreta</button><button class="btn" data-a="ir" data-v="main">Cerrar turno</button>`}</div></div>`;
 };
 
 /* ---------- dibujar ---------- */
@@ -231,18 +232,18 @@ function cerrar(ev) {
   const p = P(), r2 = M.puntuar(caso, ev, p.pistas), logros = M.cerrarCaso(E, caso, r2, ev, hoy());
   const g = { r: p.r, ex: p.ex, mientras: p.mientras, unidad: p.unidad, porque: p.porque, ind: p.ind, ev, r2, logros };
   E.informes = { ...(E.informes || {}), [caso.id]: g };
-  const ids = Object.keys(E.informes); if (ids.length > 60) delete E.informes[ids[0]];
+  const ids = Object.keys(E.informes); if (ids.length > 300) delete E.informes[ids[0]];
   E.partida = null; guardar(); ir('devolucion', { guardada: g });
 }
 const A = {
   ir: (d) => ir(d.v),
-  ficha: (d) => { ui.tema = d.t; pintar(); scrollTo({ top: 0, behavior: 'smooth' }); },
+  ficha: (d) => { if (vista !== 'libreta') return ir('libreta', { tema: d.t }); ui.tema = d.t; pintar(); scrollTo({ top: 0, behavior: 'smooth' }); },
   async empezar(d) {
     try { await abrir(d.id); } catch { return aviso('No pude abrir el caso. Revisa tu conexión.'); }
     E.partida = { id: d.id, etapa: 0, seg: 0, r: {}, ex: [], mientras: '', unidad: '', porque: '', ind: {}, pistas: 0, pistasVistas: {}, ndif: 0, previo: [] }; etapa(0);
   },
   async seguir() { try { await abrir(P().id); } catch { return aviso('No pude abrir el caso. Revisa tu conexión.'); } ir('turno', { ...(P().ui || {}) }); if (P().etapa === 7) (P().auto ? ((ui = { k: 0 }), pintar()) : corregir()); },
-  async ver(d) { const g = E.informes?.[d.id]; if (!g) return aviso('Esa evaluación ya no está guardada.'); try { await abrir(d.id); } catch { return aviso('No pude abrir el caso. Revisa tu conexión.'); } ir('devolucion', { guardada: { ...g, logros: [] } }); },
+  async ver(d) { const g = E.informes?.[d.id]; if (!g) return aviso('Esa evaluación ya no está guardada.'); try { await abrir(d.id); } catch { return aviso('No pude abrir el caso. Revisa tu conexión.'); } const desde = vista === 'libreta' ? caso.tema : ''; ir('devolucion', { guardada: { ...g, logros: [] }, desde }); },
   salir() { P().ui = { f: ui.f, r: ui.r, dice: ui.dice, lista: ui.lista, dif: ui.dif }; guardar(); ir('main'); },
   etapa: (d) => etapa(Number(d.n)),
   pista(d) { P().pistas++; P().pistasVistas[d.q] = 1; guardar(); pintar(); },
