@@ -1,0 +1,326 @@
+{
+ "id": "aki-001",
+ "area": "Nefrología",
+ "tema": "hiperkalemia",
+ "titulo": "Falla renal obstructiva con hiperkalemia",
+ "imagen": "box",
+ "gancho": "Luis, 74 años, no orina hace un día. Su ECG tampoco me gusta.",
+ "estado": "con el corazón irritable",
+ "paciente": {
+  "nombre": "Luis",
+  "edad": 74,
+  "peso": 72
+ },
+ "consulta": "Tres días de decaimiento, náuseas y debilidad de piernas. Casi no orina desde ayer y siente peso en el bajo vientre.",
+ "antecedentes": "Crecimiento prostático, hipertensión e insuficiencia cardíaca. Usa enalapril, espironolactona y furosemida. Tomó ibuprofeno una semana por dolor de rodilla.",
+ "vitales": [
+  [
+   "PA",
+   "148/86",
+   0
+  ],
+  [
+   "FC",
+   "48",
+   1
+  ],
+  [
+   "FR",
+   "24",
+   1
+  ],
+  [
+   "SatO₂",
+   "95%",
+   0
+  ],
+  [
+   "T°",
+   "36,5",
+   0
+  ],
+  [
+   "HGT",
+   "118",
+   0
+  ]
+ ],
+ "examen": "Vigil, orientado, decaído. Bradicárdico. Pulmones sin crepitaciones. Masa suprapúbica lisa, mate y sensible. Edema leve de tobillos. Fuerza disminuida en ambas piernas.",
+ "diferenciales": [
+  {
+   "n": "Falla renal obstructiva (retención urinaria)",
+   "pro": "crecimiento prostático, anuria y masa suprapúbica mate.",
+   "contra": "nada importante."
+  },
+  {
+   "n": "Falla renal por fármacos o prerrenal",
+   "pro": "enalapril, espironolactona, furosemida e ibuprofeno juntos.",
+   "contra": "no explica por sí sola el globo vesical; puede sumarse."
+  },
+  {
+   "n": "Necrosis tubular aguda",
+   "pro": "falla renal con fármacos nefrotóxicos.",
+   "contra": "no hay hipotensión ni sepsis."
+  },
+  {
+   "n": "Síndrome cardiorrenal",
+   "pro": "insuficiencia cardíaca conocida.",
+   "contra": "sin congestión importante."
+  },
+  {
+   "n": "Bloqueo cardíaco primario",
+   "pro": "bradicardia a los 74 años.",
+   "contra": "la debilidad y la anuria apuntan a hiperkalemia."
+  }
+ ],
+ "resultados": [
+  [
+   "Potasio",
+   "7,2",
+   1
+  ],
+  [
+   "Creatinina",
+   "6,8 (hace 4 meses 1,1)",
+   1
+  ],
+  [
+   "BUN",
+   "104",
+   1
+  ],
+  [
+   "Gases venosos",
+   "pH 7,23 · HCO₃ 13 · pCO₂ 32",
+   1
+  ],
+  [
+   "Sodio y cloro",
+   "Na 136 · Cl 104",
+   0
+  ],
+  [
+   "ECG",
+   "Bradicardia, T picudas, sin onda P, QRS 140 ms",
+   1
+  ],
+  [
+   "Orina",
+   "Sin proteínas ni cilindros",
+   0
+  ],
+  [
+   "Ecografía",
+   "Vejiga de 1.100 mL e hidronefrosis bilateral",
+   1
+  ]
+ ],
+ "pauta": {
+  "q1": [
+   [
+    "Falla renal aguda o síndrome urémico, con anuria",
+    4
+   ],
+   [
+    "Sospecha hiperkalemia por bradicardia y debilidad",
+    5
+   ],
+   [
+    "Causa obstructiva por globo vesical y próstata",
+    4
+   ],
+   [
+    "Al menos otros dos diferenciales, como fármacos, prerrenal, necrosis tubular o cardiorrenal",
+    4
+   ],
+   [
+    "Da argumentos a favor o en contra",
+    3
+   ]
+  ],
+  "q2": [
+   [
+    "ECG inmediato",
+    4
+   ],
+   [
+    "Potasio, creatinina, BUN y gases venosos",
+    4
+   ],
+   [
+    "Ecografía renal y vesical",
+    3
+   ],
+   [
+    "Orina completa",
+    1
+   ],
+   [
+    "Monitor y sonda vesical sin esperar el laboratorio",
+    3
+   ]
+  ],
+  "q3": [
+   [
+    "Hiperkalemia grave con cambios en el ECG: riesgo vital",
+    4
+   ],
+   [
+    "Falla renal aguda grave (KDIGO 3)",
+    2
+   ],
+   [
+    "Acidosis metabólica",
+    2
+   ],
+   [
+    "Hidronefrosis bilateral con vejiga llena: causa posrenal",
+    2
+   ]
+  ],
+  "q4": [
+   [
+    "Hiperkalemia grave con compromiso eléctrico",
+    4
+   ],
+   [
+    "Falla renal aguda posrenal por obstrucción prostática",
+    3
+   ],
+   [
+    "Acidosis metabólica por falla renal",
+    1
+   ],
+   [
+    "Contribuyen enalapril, espironolactona e ibuprofeno",
+    2
+   ]
+  ],
+  "q5": [
+   [
+    "UTI o UCI, con monitor cardíaco continuo",
+    3
+   ],
+   [
+    "Por riesgo de arritmia fatal y eventual diálisis",
+    2
+   ]
+  ],
+  "q6": [
+   [
+    "Gluconato de calcio 10%, 30 mL EV en 10 minutos, primero",
+    5
+   ],
+   [
+    "Insulina 10 U con 25 g de glucosa EV, con control de glicemia",
+    3
+   ],
+   [
+    "Salbutamol nebulizado como apoyo",
+    1
+   ],
+   [
+    "Sonda vesical para desobstruir",
+    3
+   ],
+   [
+    "Suspende enalapril, espironolactona e ibuprofeno, y régimen bajo en potasio",
+    3
+   ]
+  ],
+  "q7": [
+   [
+    "Poliuria posobstructiva",
+    3
+   ],
+   [
+    "Reponer parte de la diuresis, sin igualarla mililitro a mililitro",
+    3
+   ],
+   [
+    "Controlar volumen, sodio, potasio y magnesio cada 6 a 12 horas",
+    3
+   ],
+   [
+    "Vigilar presión y peso",
+    1
+   ]
+  ]
+ },
+ "modelo": {
+  "q1": "Falla renal aguda con anuria, y sospecha de hiperkalemia por la bradicardia y la debilidad. Primero causa obstructiva: próstata y globo vesical. Diferenciales: daño por fármacos, prerrenal, necrosis tubular y cardiorrenal.",
+  "q2": "ECG de inmediato, potasio, creatinina, BUN, gases, orina y ecografía. Mientras llegan: monitor, vía venosa y sonda vesical. Si el ECG muestra hiperkalemia, se da calcio sin esperar el laboratorio.",
+  "q3": "Potasio de 7,2 con T picudas, pérdida de P y QRS ancho: riesgo vital. Falla renal aguda KDIGO 3 con acidosis metabólica. Vejiga llena e hidronefrosis bilateral: la causa es posrenal.",
+  "q4": "Hiperkalemia grave con compromiso eléctrico. Falla renal aguda posrenal por obstrucción prostática. Acidosis metabólica. Contribuyen enalapril, espironolactona e ibuprofeno.",
+  "q5": "UTI o UCI: monitor continuo por riesgo de arritmia, controles seguidos de potasio y acceso a diálisis si no responde.",
+  "q6": "Primero, gluconato de calcio al 10%, 30 mL EV en 10 minutos, y repetir si el ECG no mejora. Luego insulina cristalina 10 U con 25 g de glucosa, controlando la glicemia por 6 horas, y salbutamol nebulizado con cuidado por su corazón. Sonda vesical. Suspender enalapril, espironolactona e ibuprofeno. Régimen bajo en potasio. Avisar a nefrología por si requiere diálisis.",
+  "q7": "Es poliuria posobstructiva. Se repone solo una parte de lo que orina, cerca de la mitad, para no perpetuarla. Control de presión, peso, sodio, potasio y magnesio cada 6 a 12 horas. Después, evaluación por urología."
+ },
+ "pistas": {
+  "q1": "palpa el bajo vientre y cuenta el pulso.",
+  "q2": "hay un examen de papel que no necesita laboratorio.",
+  "q3": "mira el ancho del QRS antes que la creatinina.",
+  "q4": "ordénalos por cuál lo mata primero.",
+  "q5": "¿dónde hay monitor y diálisis cerca?",
+  "q6": "tres pasos: proteger el corazón, esconder el potasio, sacarlo.",
+  "q7": "si repones todo lo que orina, ¿cuándo va a parar?"
+ },
+ "evento": {
+  "cuando": "Ocho horas después de la sonda",
+  "titulo": "Luis no para de orinar",
+  "etiqueta": "Diuresis de la última hora",
+  "valor": "600 mL",
+  "pregunta": "El potasio ya va en 5,1. ¿Cómo se llama esto y cómo lo manejas?"
+ },
+ "unidad": [
+  "UTI",
+  "UCI"
+ ],
+ "errores": {
+  "reprueba": [
+   "No dar calcio EV con hiperkalemia y cambios en el ECG."
+  ],
+  "mitad": [
+   [
+    "q6",
+    "No desobstruir la vía urinaria."
+   ],
+   [
+    "q6",
+    "Mantener enalapril, espironolactona o ibuprofeno."
+   ]
+  ],
+  "extra": [
+   "Aclara que el calcio protege el corazón, pero no baja el potasio.",
+   "Nombra indicaciones de diálisis de urgencia.",
+   "Advierte el riesgo de hipoglicemia tardía por la insulina."
+  ]
+ },
+ "frase": "Primero protege el corazón, después baja el potasio.",
+ "fresco": [
+  "Gluconato de calcio 10%: 30 mL EV en 10 min.",
+  "Insulina 10 U con 25 g de glucosa EV.",
+  "Falla renal con anuria: descarta obstrucción."
+ ],
+ "repasos": [
+  {
+   "p": "Potasio de 7 con QRS ancho. ¿Qué pones primero y qué hace?",
+   "r": "Gluconato de calcio al 10%, 30 mL EV. Estabiliza el corazón, pero no baja el potasio."
+  },
+  {
+   "p": "¿Cuándo pides diálisis de urgencia en una falla renal aguda?",
+   "r": "Hiperkalemia, acidosis o sobrecarga de volumen que no responden, síndrome urémico grave (pericarditis, encefalopatía) y algunas intoxicaciones."
+  },
+  {
+   "p": "Diste insulina con glucosa por hiperkalemia. ¿Qué vigilas y por cuánto tiempo?",
+   "r": "Glicemia seguida durante 6 horas por riesgo de hipoglicemia, y potasio a la hora, 2, 4 y 6 horas."
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "Guía UKKA 2026 de hiperkalemia",
+   "u": "https://www.ukkidney.org/sites/default/files/documents/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20UPDATED%20JULY%202026_0.pdf"
+  }
+ ],
+ "origen": "revisado"
+}

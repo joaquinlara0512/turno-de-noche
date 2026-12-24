@@ -1,0 +1,331 @@
+{
+ "id": "acv-001",
+ "area": "Neurología",
+ "tema": "acv",
+ "titulo": "ACV isquémico agudo",
+ "imagen": "box",
+ "gancho": "Sergio, 67 años, quiere hablar y no puede. El reloj sí corre.",
+ "estado": "con el tiempo en contra",
+ "paciente": {
+  "nombre": "Sergio",
+  "edad": 67,
+  "peso": 76
+ },
+ "consulta": "Su hija cuenta que a las 14:10 estaba bien. A las 14:30 no podía hablar y se le cayó la taza de la mano derecha. Llega a las 15:30.",
+ "antecedentes": "Hipertensión y fibrilación auricular. No toma anticoagulante. Sin cirugías ni sangrados recientes.",
+ "vitales": [
+  [
+   "PA",
+   "202/114",
+   1
+  ],
+  [
+   "FC",
+   "96",
+   1
+  ],
+  [
+   "FR",
+   "18",
+   0
+  ],
+  [
+   "SatO₂",
+   "96%",
+   0
+  ],
+  [
+   "T°",
+   "36,6",
+   0
+  ],
+  [
+   "HGT",
+   "136",
+   0
+  ]
+ ],
+ "examen": "Vigil. Afasia: entiende órdenes simples, pero casi no emite palabras. Desviación de la boca hacia la izquierda, mano y brazo derechos sin fuerza, pierna derecha débil. Pulso irregular. NIHSS 14.",
+ "diferenciales": [
+  {
+   "n": "ACV isquémico",
+   "pro": "déficit súbito, focal, con fibrilación auricular sin anticoagulante.",
+   "contra": "nada importante, pero la clínica no lo distingue de una hemorragia."
+  },
+  {
+   "n": "Hemorragia intracerebral",
+   "pro": "déficit súbito con presión muy alta.",
+   "contra": "sin cefalea, vómitos ni compromiso de conciencia; solo la imagen decide."
+  },
+  {
+   "n": "Hipoglicemia",
+   "pro": "puede imitar cualquier déficit focal.",
+   "contra": "el HGT es 136."
+  },
+  {
+   "n": "Crisis epiléptica con parálisis posterior",
+   "pro": "déficit focal transitorio.",
+   "contra": "no se vieron movimientos ni hay epilepsia conocida."
+  },
+  {
+   "n": "Migraña con aura o tumor",
+   "pro": "pueden dar déficit focal.",
+   "contra": "a los 67 años y de inicio súbito, es poco probable."
+  }
+ ],
+ "resultados": [
+  [
+   "TC de cerebro",
+   "Sin hemorragia ni hipodensidad extensa",
+   0
+  ],
+  [
+   "AngioTC",
+   "Oclusión de arteria cerebral media izquierda (M1)",
+   1
+  ],
+  [
+   "Glicemia",
+   "134",
+   0
+  ],
+  [
+   "Plaquetas",
+   "212.000",
+   0
+  ],
+  [
+   "INR",
+   "1,1",
+   0
+  ],
+  [
+   "Creatinina",
+   "1,0",
+   0
+  ],
+  [
+   "ECG",
+   "Fibrilación auricular, 96 por minuto",
+   1
+  ],
+  [
+   "Troponina",
+   "Normal",
+   0
+  ]
+ ],
+ "pauta": {
+  "q1": [
+   [
+    "Síndrome neurológico focal agudo, hemisférico izquierdo",
+    4
+   ],
+   [
+    "ACV isquémico, probablemente cardioembólico",
+    4
+   ],
+   [
+    "Precisa la hora de inicio: 14:10, última vez que se vio bien",
+    4
+   ],
+   [
+    "Al menos otros dos diferenciales, como hemorragia, hipoglicemia, crisis epiléptica o migraña",
+    5
+   ],
+   [
+    "Da argumentos a favor o en contra",
+    3
+   ]
+  ],
+  "q2": [
+   [
+    "TC de cerebro sin contraste, inmediata",
+    5
+   ],
+   [
+    "AngioTC para buscar oclusión de vaso grande",
+    3
+   ],
+   [
+    "Glicemia capilar antes que todo",
+    3
+   ],
+   [
+    "Coagulación, plaquetas, función renal y ECG, sin atrasar el tratamiento",
+    2
+   ],
+   [
+    "Activa el código ACV y mide NIHSS",
+    2
+   ]
+  ],
+  "q3": [
+   [
+    "Descarta hemorragia",
+    3
+   ],
+   [
+    "Oclusión de arteria cerebral media izquierda, que calza con la clínica",
+    3
+   ],
+   [
+    "Está en ventana de 4,5 horas y sin contraindicación en los exámenes",
+    2
+   ],
+   [
+    "Fibrilación auricular como causa probable",
+    2
+   ]
+  ],
+  "q4": [
+   [
+    "ACV isquémico agudo de arteria cerebral media izquierda",
+    4
+   ],
+   [
+    "Origen cardioembólico por fibrilación auricular sin anticoagulante",
+    3
+   ],
+   [
+    "Oclusión de vaso grande, candidato a trombectomía",
+    2
+   ],
+   [
+    "Presión alta que hoy impide trombolizar",
+    1
+   ]
+  ],
+  "q5": [
+   [
+    "UCI, UTI o unidad de ACV",
+    3
+   ],
+   [
+    "Por trombolisis, control de presión y vigilancia neurológica",
+    2
+   ]
+  ],
+  "q6": [
+   [
+    "Baja la presión a menos de 185/110 antes de trombolizar, por ejemplo con labetalol",
+    4
+   ],
+   [
+    "Trombolisis: tenecteplasa 0,25 mg/kg (19 mg) o alteplasa 0,9 mg/kg",
+    4
+   ],
+   [
+    "Trombectomía mecánica, sin esperar respuesta",
+    3
+   ],
+   [
+    "Presión bajo 180/105 y control neurológico seguido por 24 horas",
+    2
+   ],
+   [
+    "Régimen cero hasta evaluar deglución, y sin antitrombóticos por 24 horas",
+    2
+   ]
+  ],
+  "q7": [
+   [
+    "Sospecha hemorragia por trombolisis",
+    3
+   ],
+   [
+    "Detiene la infusión de inmediato",
+    3
+   ],
+   [
+    "TC de cerebro urgente, hemograma, coagulación y fibrinógeno",
+    2
+   ],
+   [
+    "Revierte con crioprecipitado o ácido tranexámico, y llama a neurocirugía",
+    2
+   ]
+  ]
+ },
+ "modelo": {
+  "q1": "Síndrome focal agudo del hemisferio izquierdo: afasia y hemiparesia derecha. Primero ACV isquémico cardioembólico por fibrilación auricular sin anticoagulante. La última vez bien fue a las 14:10. Diferenciales: hemorragia intracerebral, hipoglicemia, crisis epiléptica, migraña o tumor.",
+  "q2": "Glicemia capilar, código ACV, NIHSS y TC de cerebro sin contraste de inmediato, con angioTC. Exámenes de sangre y ECG sin atrasar el tratamiento. Dos vías venosas y monitor.",
+  "q3": "Sin hemorragia. Oclusión de M1 izquierda, que explica la clínica. Lleva menos de 4,5 horas, con plaquetas, INR y glicemia adecuados. Fibrilación auricular como causa.",
+  "q4": "ACV isquémico agudo de arteria cerebral media izquierda, con oclusión de vaso grande y origen cardioembólico. Presión de 202/114, que hay que bajar antes de trombolizar.",
+  "q5": "UCI o unidad de ACV: trombolisis, trombectomía, control estricto de presión y vigilancia neurológica.",
+  "q6": "Labetalol 10 a 20 mg EV hasta bajar de 185/110. Luego tenecteplasa 0,25 mg/kg en bolo (19 mg, máximo 25) o alteplasa 0,9 mg/kg (68 mg, máximo 90). Trombectomía sin esperar respuesta. Después, presión bajo 180/105 por 24 horas, control neurológico seguido, régimen cero hasta evaluar deglución, glicemia entre 140 y 180, y sin antitrombóticos hasta la TC de control a las 24 horas.",
+  "q7": "Sospecha de hemorragia por trombolisis: detener la infusión, TC urgente, hemograma, coagulación y fibrinógeno. Revertir con crioprecipitado, o ácido tranexámico si no hay, controlar la presión y llamar a neurocirugía."
+ },
+ "pistas": {
+  "q1": "la hora importa tanto como el diagnóstico.",
+  "q2": "una gota de sangre del dedo descarta un imitador.",
+  "q3": "¿qué lado del cerebro habla?",
+  "q4": "agrega de dónde vino el coágulo.",
+  "q5": "las próximas 24 horas son las de mayor riesgo de sangrado.",
+  "q6": "hoy hay un número que te impide trombolizar.",
+  "q7": "lo primero no es la TC: es la bomba de infusión."
+ },
+ "evento": {
+  "cuando": "A los 35 minutos de iniciar alteplasa",
+  "titulo": "Sergio vomita y se duerme",
+  "etiqueta": "Cefalea intensa. Presión arterial",
+  "valor": "196/108",
+  "pregunta": "¿Qué sospechas y qué haces, en orden?"
+ },
+ "unidad": [
+  "UCI",
+  "UTI"
+ ],
+ "errores": {
+  "reprueba": [
+   "Trombolizar sin TC previa.",
+   "Dar aspirina o anticoagulante antes de descartar hemorragia."
+  ],
+  "mitad": [
+   [
+    "q6",
+    "Trombolizar con presión sobre 185/110, sin bajarla antes."
+   ],
+   [
+    "q7",
+    "Seguir la infusión mientras se espera la TC."
+   ]
+  ],
+  "extra": [
+   "Nombra otras contraindicaciones de trombolisis.",
+   "Explica que la trombolisis no se atrasa por esperar la trombectomía.",
+   "Plantea cuándo iniciar anticoagulación por la fibrilación auricular."
+  ]
+ },
+ "frase": "La hora de inicio abre o cierra la puerta.",
+ "fresco": [
+  "Trombolisis hasta 4,5 horas desde que se vio bien.",
+  "Presión bajo 185/110 antes de trombolizar.",
+  "HGT y TC sin contraste, antes que todo."
+ ],
+ "repasos": [
+  {
+   "p": "ACV de 2 horas, TC sin sangre, presión 200/115. ¿Trombolizas ya?",
+   "r": "Todavía no: primero se baja a menos de 185/110, por ejemplo con labetalol EV. Después se tromboliza."
+  },
+  {
+   "p": "¿Qué glicemia y qué imagen necesitas antes de trombolizar?",
+   "r": "Glicemia capilar para descartar hipoglicemia, y TC de cerebro sin contraste para descartar hemorragia."
+  },
+  {
+   "p": "¿Dosis de alteplasa y de tenecteplasa en ACV?",
+   "r": "Alteplasa 0,9 mg/kg, máximo 90 mg, 10% en bolo. Tenecteplasa 0,25 mg/kg, máximo 25 mg, en un bolo."
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "Guía AHA/ASA 2026 de ACV isquémico",
+   "u": "https://professional.heart.org/en/science-news/2026-guideline-for-the-early-management-of-patients-with-acute-ischemic-stroke/top-things-to-know"
+  },
+  {
+   "t": "Resumen farmacológico de la guía AHA/ASA 2026",
+   "u": "https://dig.pharmacy.uic.edu/faqs/2026-2/april-2026-faqs/update-what-are-major-pharmacotherapy-updates-from-the-2026-aha-asa-stroke-guidelines/"
+  }
+ ],
+ "origen": "revisado"
+}

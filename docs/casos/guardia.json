@@ -1,0 +1,137 @@
+[
+ {
+  "id": "g-hipoglicemia",
+  "caso": "Mujer de 72 años, diabética, usa glibenclamida. La encuentran sudorosa y sin responder. PA 130/80, FC 110, HGT 32.",
+  "pregunta": "No hay tiempo para la ficha completa. ¿Qué haces ahora y qué pasa después?",
+  "pauta": [
+   "Glucosa EV de inmediato, cerca de 25 g",
+   "Controla el HGT a los 10 o 15 minutos",
+   "La deja hospitalizada o en observación, porque la glibenclamida dura más de un día"
+  ],
+  "modelo": "Glucosa EV 25 g, por ejemplo 50 mL al 50% o 250 mL al 10%, y HGT en 10 a 15 minutos. Suspender glibenclamida, dejar suero glucosado y observar al menos 24 horas, porque puede recaer.",
+  "fresco": "Hipoglicemia por sulfonilurea: trata y observa 24 horas, porque vuelve.",
+  "fuente": {
+   "t": "EMRA, hipoglicemia por sulfonilureas",
+   "u": "https://emresident.org/how-low-can-you-go-sulfonylurea-induced-hypoglycemia"
+  }
+ },
+ {
+  "id": "g-anafilaxia",
+  "caso": "Hombre de 34 años. A los 5 minutos de recibir ceftriaxona tiene ronchas, disnea con sibilancias y mareo. PA 78/40, FC 130, SatO₂ 90%.",
+  "pregunta": "¿Primera droga, dosis y vía? ¿Y después?",
+  "pauta": [
+   "Adrenalina 0,5 mg intramuscular en el muslo",
+   "Suspende la ceftriaxona",
+   "Oxígeno, piernas en alto y cristaloides en bolo",
+   "Repite adrenalina a los 5 minutos si no responde"
+  ],
+  "modelo": "Suspender la ceftriaxona y dar adrenalina 0,5 mg intramuscular en la cara lateral del muslo. Oxígeno, piernas elevadas y 1 a 2 litros de cristaloide. Repetir cada 5 minutos si no responde. Antihistamínico y corticoide son secundarios. Observar por reacción bifásica.",
+  "fresco": "Anafilaxia: adrenalina 0,5 mg IM en el muslo. Lo demás viene después.",
+  "fuente": {
+   "t": "Guía de anafilaxia de la World Allergy Organization",
+   "u": "https://www.worldallergy.org/media/PDFs/Anaphylaxis_Guidelines_Poster.pdf"
+  }
+ },
+ {
+  "id": "g-hiponatremia",
+  "caso": "Mujer de 58 años que partió hidroclorotiazida hace dos semanas. Convulsiona en la urgencia. Sodio 112.",
+  "pregunta": "¿Qué le pasas, cuánto, y hasta dónde subes el sodio?",
+  "pauta": [
+   "Suero salino hipertónico al 3% en bolo, 150 mL",
+   "Meta inicial: subir unos 5 puntos en la primera hora",
+   "No pasar de 10 puntos en 24 horas, por riesgo de desmielinización",
+   "Suspende la hidroclorotiazida"
+  ],
+  "modelo": "Bolo de 150 mL de salino al 3%, y un segundo bolo sin esperar el control de sodio. La meta es subir unos 5 puntos en la primera hora, suficiente para frenar los síntomas, sin pasar de 10 en 24 horas. Suspender la tiazida y controlar el sodio seguido.",
+  "fresco": "Hiponatremia con convulsión: salino al 3%, sube 5 puntos y frena.",
+  "fuente": {
+   "t": "Estudio que resume la guía europea de hiponatremia",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9175607"
+  }
+ },
+ {
+  "id": "g-meningitis",
+  "caso": "Hombre de 63 años con fiebre, cefalea y rigidez de nuca desde anoche. Está confuso, sin focalidad. PA 110/70, T° 39,2.",
+  "pregunta": "La TC demora una hora. ¿Qué haces y con qué dosis?",
+  "pauta": [
+   "No espera la TC ni la punción para tratar",
+   "Hemocultivos y dexametasona 10 mg antes o junto con el antibiótico",
+   "Ceftriaxona 2 g más vancomicina",
+   "Agrega ampicilina por Listeria, por ser mayor de 50 años"
+  ],
+  "modelo": "Hemocultivos, dexametasona 10 mg EV y de inmediato ceftriaxona 2 g cada 12 horas, vancomicina y ampicilina 2 g cada 4 horas por Listeria. Después TC, porque está confuso, y punción lumbar.",
+  "fresco": "Meningitis: el antibiótico no espera la TC. Mayor de 50, suma ampicilina.",
+  "fuente": {
+   "t": "Manual UCSF, meningitis bacteriana",
+   "u": "https://hospitalhandbook.ucsf.edu/node/741"
+  }
+ },
+ {
+  "id": "g-neutropenia",
+  "caso": "Mujer de 45 años, 10 días después de quimioterapia por cáncer de mama. T° 38,6, PA 104/62, FC 116. Neutrófilos 180.",
+  "pregunta": "Se siente «bien, solo con fiebre». ¿Qué haces en la próxima hora?",
+  "pauta": [
+   "Reconoce neutropenia febril como urgencia",
+   "Hemocultivos, periféricos y del catéter si tiene",
+   "Antibiótico contra Pseudomonas dentro de 60 minutos, como cefepime 2 g o piperacilina-tazobactam",
+   "La hospitaliza, sin tacto rectal ni invasiones innecesarias"
+  ],
+  "modelo": "Es una urgencia aunque se vea bien. Hemocultivos y, dentro de una hora, cefepime 2 g cada 8 horas o piperacilina con tazobactam. Vancomicina solo si hay inestabilidad, foco de piel, catéter o neumonía. Hospitalizar y avisar a oncología.",
+  "fresco": "Neutropenia febril: antibiótico contra Pseudomonas antes de 60 minutos.",
+  "fuente": {
+   "t": "Guía IDSA de neutropenia febril",
+   "u": "https://academic.oup.com/cid/article/52/4/e56/382256"
+  }
+ },
+ {
+  "id": "g-estatus",
+  "caso": "Hombre de 40 años con epilepsia. Lleva 7 minutos convulsionando sin parar. HGT 104, SatO₂ 91%.",
+  "pregunta": "¿Qué das primero, y qué viene si no para?",
+  "pauta": [
+   "Reconoce estado epiléptico, sobre 5 minutos",
+   "Benzodiacepina ya: lorazepam 4 mg EV o midazolam 10 mg IM",
+   "Oxígeno y vía aérea",
+   "Segunda línea: levetiracetam, valproato o fenitoína en carga"
+  ],
+  "modelo": "Ya es estado epiléptico. Lorazepam 4 mg EV, repetible una vez, o midazolam 10 mg intramuscular si no hay vía. Oxígeno, vía aérea y monitor. Si sigue: carga de levetiracetam 60 mg/kg, valproato 40 mg/kg o fenitoína 20 mg/kg. Si no cede, intubar y sedar.",
+  "fresco": "Convulsión de más de 5 minutos: benzodiacepina ya, en dosis completa.",
+  "fuente": {
+   "t": "Manual UCSF, estado epiléptico",
+   "u": "https://hospitalhandbook.ucsf.edu/node/936"
+  }
+ },
+ {
+  "id": "g-infarto",
+  "caso": "Hombre de 57 años, fuma. Una hora de dolor opresivo en el pecho con sudor frío. ECG: supradesnivel de ST en V1 a V4. El hospital con hemodinamia está a 3 horas.",
+  "pregunta": "¿Qué haces aquí y ahora?",
+  "pauta": [
+   "Infarto con supradesnivel de ST, de cara anterior",
+   "Trombolisis, porque la angioplastía tardaría más de 120 minutos",
+   "Aspirina 300 mg, clopidogrel 300 mg y enoxaparina",
+   "Lo traslada de inmediato a un centro con hemodinamia"
+  ],
+  "modelo": "Infarto con supradesnivel anterior. Si la angioplastía no se logra en 120 minutos, trombolisis cuanto antes, si no hay contraindicaciones; tenecteplasa es la preferida. Aspirina 300 mg, clopidogrel 300 mg y enoxaparina. Trasladar de inmediato para coronariografía. En Chile es una patología GES.",
+  "fresco": "Infarto con ST: si la angioplastía tarda más de 120 min, tromboliza.",
+  "fuente": {
+   "t": "Guía clínica británica CGO de infarto con ST",
+   "u": "https://cgo.mod.uk/clinical-guidelines-for-operations/treatment-guidelines/general-medicine/stemi/"
+  }
+ },
+ {
+  "id": "g-eap",
+  "caso": "Mujer de 70 años, hipertensa. Disnea brusca de madrugada, sentada, con espuma rosada. PA 210/118, FR 36, SatO₂ 82%, crepitaciones hasta los vértices.",
+  "pregunta": "Tienes cinco minutos. ¿Tres medidas, en orden?",
+  "pauta": [
+   "Edema pulmonar agudo hipertensivo",
+   "Oxígeno con ventilación no invasiva, sentada",
+   "Nitroglicerina EV para bajar la poscarga",
+   "Furosemida EV, cerca de 40 mg"
+  ],
+  "modelo": "Edema pulmonar agudo hipertensivo. Sentarla y partir ventilación no invasiva. Nitroglicerina EV, subiendo rápido la dosis según la presión. Furosemida 40 mg EV. Después, ECG y troponina para buscar el gatillo.",
+  "fresco": "Edema pulmonar con presión alta: ventila, vasodilata y después diurético.",
+  "fuente": {
+   "t": "Manual MSD, edema pulmonar",
+   "u": "https://merckmanuals.com/professional/cardiovascular-disorders/heart-failure/pulmonary-edema"
+  }
+ }
+]

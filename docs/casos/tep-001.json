@@ -1,0 +1,334 @@
+{
+ "id": "tep-001",
+ "area": "Respiratorio",
+ "tema": "tep",
+ "titulo": "Tromboembolismo pulmonar",
+ "imagen": "box-tomas",
+ "gancho": "En el box 4 hay un hombre de 61 años que se ahoga. Lo dejé para ti.",
+ "estado": "estable por ahora",
+ "paciente": {
+  "nombre": "Tomás",
+  "edad": 61,
+  "peso": 80
+ },
+ "consulta": "Disnea súbita desde hoy, dolor torácico al inspirar y un casi desmayo. Sin fiebre, tos ni sangrados.",
+ "antecedentes": "Hipertensión, usa enalapril. Bota por fractura de tobillo izquierdo hace 9 días, sin cirugía.",
+ "vitales": [
+  [
+   "PA",
+   "112/70",
+   0
+  ],
+  [
+   "FC",
+   "118",
+   1
+  ],
+  [
+   "FR",
+   "28",
+   1
+  ],
+  [
+   "SatO₂",
+   "88%",
+   1
+  ],
+  [
+   "T°",
+   "37,1",
+   0
+  ],
+  [
+   "HGT",
+   "110",
+   0
+  ]
+ ],
+ "examen": "Vigil y orientado. Yugulares ingurgitadas. Murmullo pulmonar conservado, sin ruidos agregados. Pierna izquierda hinchada y dolorosa.",
+ "diferenciales": [
+  {
+   "n": "Tromboembolismo pulmonar",
+   "pro": "inmovilización, pierna hinchada, inicio súbito y pulmones limpios.",
+   "contra": "nada importante."
+  },
+  {
+   "n": "Neumotórax",
+   "pro": "disnea súbita y dolor al inspirar.",
+   "contra": "murmullo conservado en ambos lados."
+  },
+  {
+   "n": "Síndrome coronario agudo",
+   "pro": "dolor torácico y casi desmayo a los 61 años con hipertensión.",
+   "contra": "el dolor aumenta al inspirar."
+  },
+  {
+   "n": "Neumonía",
+   "pro": "disnea y dolor pleurítico.",
+   "contra": "sin fiebre, tos ni crepitaciones."
+  },
+  {
+   "n": "Disección aórtica",
+   "pro": "dolor torácico e hipertensión.",
+   "contra": "no hay dolor desgarrante ni asimetría de pulsos descrita."
+  }
+ ],
+ "resultados": [
+  [
+   "Gases",
+   "pH 7,48 · pCO₂ 30 · pO₂ 54 · HCO₃ 22",
+   1
+  ],
+  [
+   "Troponina",
+   "62 (hasta 20)",
+   1
+  ],
+  [
+   "proBNP",
+   "1.900 (hasta 125)",
+   1
+  ],
+  [
+   "Creatinina",
+   "0,9",
+   0
+  ],
+  [
+   "Hemograma",
+   "Hb 14, plaquetas 240.000",
+   0
+  ],
+  [
+   "ECG",
+   "Taquicardia sinusal, T negativas V1 a V4",
+   1
+  ],
+  [
+   "Radiografía",
+   "Sin condensación ni neumotórax",
+   0
+  ],
+  [
+   "AngioTC",
+   "TEP bilateral, ventrículo derecho dilatado",
+   1
+  ]
+ ],
+ "pauta": {
+  "q1": [
+   [
+    "Insuficiencia respiratoria aguda como síndrome",
+    4
+   ],
+   [
+    "TEP como primera sospecha",
+    4
+   ],
+   [
+    "Fundamenta el TEP con inmovilización, pierna hinchada o pulmones limpios",
+    4
+   ],
+   [
+    "Al menos otros dos diferenciales, como síndrome coronario, neumotórax, neumonía o disección",
+    5
+   ],
+   [
+    "Da argumentos a favor o en contra de los diferenciales",
+    3
+   ]
+  ],
+  "q2": [
+   [
+    "AngioTC de tórax para confirmar",
+    4
+   ],
+   [
+    "ECG y radiografía, para buscar otras causas",
+    3
+   ],
+   [
+    "Gases, troponina y proBNP, para medir gravedad",
+    3
+   ],
+   [
+    "Función renal, hemograma y coagulación, antes de contraste y anticoagulante",
+    2
+   ],
+   [
+    "Anticoagula sin esperar la imagen y da oxígeno",
+    3
+   ]
+  ],
+  "q3": [
+   [
+    "TEP bilateral confirmado por imagen",
+    3
+   ],
+   [
+    "Sobrecarga del ventrículo derecho: imagen, T negativas y proBNP",
+    3
+   ],
+   [
+    "Daño miocárdico por troponina elevada",
+    2
+   ],
+   [
+    "Hipoxemia con alcalosis respiratoria",
+    2
+   ]
+  ],
+  "q4": [
+   [
+    "TEP agudo de riesgo intermedio-alto",
+    4
+   ],
+   [
+    "Lo justifica: presión normal, ventrículo derecho dilatado y troponina alta",
+    3
+   ],
+   [
+    "Insuficiencia respiratoria hipoxémica",
+    2
+   ],
+   [
+    "Probable trombosis venosa profunda izquierda",
+    1
+   ]
+  ],
+  "q5": [
+   [
+    "Unidad monitorizada, UTI o UCI",
+    3
+   ],
+   [
+    "Porque puede descompensarse en las primeras horas",
+    2
+   ]
+  ],
+  "q6": [
+   [
+    "Reposo y régimen definidos",
+    2
+   ],
+   [
+    "Monitorización continua, con presión y conciencia",
+    3
+   ],
+   [
+    "Oxígeno con meta de 90% o más",
+    3
+   ],
+   [
+    "Enoxaparina 1 mg/kg cada 12 horas subcutánea, 80 mg",
+    5
+   ],
+   [
+    "No indica trombolisis de rutina mientras siga estable",
+    2
+   ]
+  ],
+  "q7": [
+   [
+    "Reconoce TEP de alto riesgo o shock obstructivo",
+    3
+   ],
+   [
+    "Reperfusión con trombolisis sistémica: alteplasa 100 mg en 2 horas",
+    3
+   ],
+   [
+    "Revisa contraindicaciones, como ACV previo, cirugía reciente o sangrado activo",
+    2
+   ],
+   [
+    "Noradrenalina si lo requiere, y evita cargar mucho volumen",
+    1
+   ],
+   [
+    "Alternativa si está contraindicada: catéter o embolectomía",
+    1
+   ]
+  ]
+ },
+ "modelo": {
+  "q1": "Insuficiencia respiratoria aguda y dolor torácico pleurítico. Primero TEP: inmovilización, signos de trombosis en la pierna y pulmones limpios. Diferenciales: síndrome coronario agudo, neumotórax, neumonía y disección aórtica.",
+  "q2": "AngioTC de tórax, ECG, radiografía, gases, troponina, proBNP, hemograma, coagulación y función renal. Con sospecha clínica alta se anticoagula de inmediato y se da oxígeno, sin esperar la imagen.",
+  "q3": "TEP bilateral con sobrecarga del ventrículo derecho (imagen, T negativas de V1 a V4, proBNP) y daño miocárdico (troponina). Hipoxemia con alcalosis respiratoria por hiperventilación. La función renal permite usar enoxaparina.",
+  "q4": "TEP agudo de riesgo intermedio-alto: está estable, pero tiene ventrículo derecho dilatado y troponina elevada. Insuficiencia respiratoria hipoxémica. Probable trombosis venosa profunda izquierda.",
+  "q5": "UTI: es una unidad monitorizada, y en las primeras horas puede pasar a shock.",
+  "q6": "Reposo, régimen liviano hiposódico, monitorización continua, oxígeno para saturar 90% o más y enoxaparina 80 mg subcutánea cada 12 horas. Suspender enalapril mientras haya riesgo de hipotensión. Sin trombolisis mientras esté estable.",
+  "q7": "Pasó a TEP de alto riesgo, con shock obstructivo. Revisar contraindicaciones e indicar alteplasa 100 mg en 2 horas, con noradrenalina si persiste hipotenso y sin cargar mucho volumen. Si está contraindicada: tratamiento por catéter o embolectomía."
+ },
+ "pistas": {
+  "q1": "mira la pierna y lo limpios que están los pulmones.",
+  "q2": "piensa qué confirma, qué descarta y qué mide gravedad.",
+  "q3": "fíjate en qué lado del corazón está sufriendo.",
+  "q4": "¿la presión está normal? Entonces clasifica el riesgo con el corazón.",
+  "q5": "imagina que en cuatro horas le baja la presión. ¿Quién se da cuenta?",
+  "q6": "pesa 80 kilos. No es un dato decorativo.",
+  "q7": "lo que lo tenía estable ya no alcanza. Hay que abrir ese vaso."
+ },
+ "evento": {
+  "cuando": "Seis horas después",
+  "titulo": "Tomás está confuso",
+  "etiqueta": "Presión arterial, hace 20 minutos",
+  "valor": "78/50",
+  "pregunta": "¿Qué cambió, qué haces ahora y qué revisas antes?"
+ },
+ "unidad": [
+  "UTI",
+  "UCI"
+ ],
+ "errores": {
+  "reprueba": [
+   "No anticoagular, o esperar la angioTC para hacerlo."
+  ],
+  "mitad": [
+   [
+    "q6",
+    "Indicar trombolisis de entrada, con el paciente estable."
+   ],
+   [
+    "q7",
+    "No plantear reperfusión con el paciente en shock."
+   ]
+  ],
+  "extra": [
+   "Calcula el score de Wells (9 puntos).",
+   "Menciona PESI, sPESI u otra escala de riesgo.",
+   "Plantea eco cardíaca al lado de la cama si está inestable."
+  ]
+ },
+ "frase": "La presión decide la trombolisis.",
+ "fresco": [
+  "Enoxaparina 1 mg/kg SC cada 12 horas.",
+  "Sospecha alta: anticoagula de inmediato.",
+  "PA bajo 90 que persiste: riesgo alto."
+ ],
+ "repasos": [
+  {
+   "p": "Sospecha alta de TEP y la angioTC demora dos horas. ¿Qué haces mientras tanto?",
+   "r": "Anticoagular de inmediato si no hay contraindicación, dar oxígeno y monitorizar."
+  },
+  {
+   "p": "TEP con presión normal, ventrículo derecho dilatado y troponina alta. ¿Qué riesgo es y trombolizas?",
+   "r": "Riesgo intermedio-alto. No de rutina: se anticoagula, se monitoriza y se reserva la reperfusión para el deterioro."
+  },
+  {
+   "p": "Dime tres contraindicaciones de trombolisis en un TEP.",
+   "r": "ACV hemorrágico previo, ACV isquémico en los últimos 6 meses, tumor cerebral, trauma o cirugía mayor en las últimas 3 semanas, sangrado activo."
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "Guía ESC 2019 de TEP (revisión)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7467952"
+  },
+  {
+   "t": "Guía AHA/ACC 2026 de TEP",
+   "u": "https://professional.heart.org/en/science-news/2026-guideline-for-the-evaluation-and-management-of-acute-pulmonary-embolism/top-things-to-know"
+  }
+ ],
+ "origen": "revisado"
+}

@@ -1,0 +1,332 @@
+{
+ "id": "hda-001",
+ "area": "Gastroenterología",
+ "tema": "hda-ulcera",
+ "titulo": "Hemorragia digestiva alta por úlcera",
+ "imagen": "box",
+ "gancho": "Hernán, 66 años, dice que su deposición «salió negra». Y casi se desmaya en el baño.",
+ "estado": "pálido",
+ "paciente": {
+  "nombre": "Hernán",
+  "edad": 66,
+  "peso": 78
+ },
+ "consulta": "Dos días de deposiciones negras y de mal olor. Hoy un vómito oscuro, como borra de café, y casi un desmayo al pararse.",
+ "antecedentes": "Infarto hace 3 años con un stent; toma aspirina 100 mg y bisoprolol. Hace 10 días usa naproxeno por lumbago. No bebe alcohol.",
+ "vitales": [
+  [
+   "PA",
+   "96/58",
+   1
+  ],
+  [
+   "FC",
+   "104",
+   1
+  ],
+  [
+   "FR",
+   "20",
+   0
+  ],
+  [
+   "SatO₂",
+   "96%",
+   0
+  ],
+  [
+   "T°",
+   "36,4",
+   0
+  ],
+  [
+   "HGT",
+   "128",
+   0
+  ]
+ ],
+ "examen": "Vigil, pálido y sudoroso. Sin ictericia, ascitis ni telangiectasias. Abdomen blando, sensible en epigastrio, sin irritación peritoneal. Tacto rectal con melena.",
+ "diferenciales": [
+  {
+   "n": "Úlcera péptica",
+   "pro": "naproxeno más aspirina, dolor epigástrico, melena.",
+   "contra": "nada importante."
+  },
+  {
+   "n": "Gastritis o duodenitis erosiva",
+   "pro": "uso de antiinflamatorios.",
+   "contra": "suele sangrar menos y con menos compromiso de la presión."
+  },
+  {
+   "n": "Várices esofágicas",
+   "pro": "hematemesis y melena.",
+   "contra": "sin alcohol ni signos de daño hepático."
+  },
+  {
+   "n": "Cáncer gástrico",
+   "pro": "edad y sangrado; en Chile siempre se piensa.",
+   "contra": "sin baja de peso ni síntomas previos descritos."
+  },
+  {
+   "n": "Mallory-Weiss",
+   "pro": "hematemesis.",
+   "contra": "la melena apareció antes del vómito."
+  }
+ ],
+ "resultados": [
+  [
+   "Hemoglobina",
+   "7,4 (hace 6 meses 14,1)",
+   1
+  ],
+  [
+   "Plaquetas",
+   "228.000",
+   0
+  ],
+  [
+   "INR",
+   "1,0",
+   0
+  ],
+  [
+   "BUN",
+   "58",
+   1
+  ],
+  [
+   "Creatinina",
+   "1,1",
+   0
+  ],
+  [
+   "Lactato",
+   "2,9",
+   1
+  ],
+  [
+   "Pruebas hepáticas",
+   "Normales",
+   0
+  ],
+  [
+   "ECG",
+   "Taquicardia sinusal, sin cambios de isquemia",
+   0
+  ],
+  [
+   "Troponina",
+   "Normal",
+   0
+  ]
+ ],
+ "pauta": {
+  "q1": [
+   [
+    "Hemorragia digestiva alta como síndrome",
+    5
+   ],
+   [
+    "Compromiso hemodinámico o hipovolemia",
+    3
+   ],
+   [
+    "Úlcera péptica por antiinflamatorios como primera causa",
+    4
+   ],
+   [
+    "Al menos otros dos diferenciales, como gastritis erosiva, várices, cáncer gástrico o Mallory-Weiss",
+    5
+   ],
+   [
+    "Da argumentos a favor o en contra",
+    3
+   ]
+  ],
+  "q2": [
+   [
+    "Hemograma con hemoglobina, y grupo con pruebas cruzadas",
+    4
+   ],
+   [
+    "Coagulación, función renal y BUN",
+    3
+   ],
+   [
+    "Endoscopía alta, para diagnóstico y tratamiento",
+    4
+   ],
+   [
+    "ECG y troponina, por su enfermedad coronaria",
+    2
+   ],
+   [
+    "Dos vías gruesas y cristaloides mientras llegan",
+    2
+   ]
+  ],
+  "q3": [
+   [
+    "Anemia aguda grave: cayó casi 7 puntos",
+    3
+   ],
+   [
+    "BUN alto con creatinina normal: apoya origen alto",
+    3
+   ],
+   [
+    "Lactato elevado: hipoperfusión",
+    2
+   ],
+   [
+    "Coagulación y pruebas hepáticas normales: alejan várices",
+    1
+   ],
+   [
+    "Sin isquemia miocárdica por ahora",
+    1
+   ]
+  ],
+  "q4": [
+   [
+    "Hemorragia digestiva alta, probable úlcera péptica por naproxeno y aspirina",
+    5
+   ],
+   [
+    "Shock hipovolémico inicial o compromiso hemodinámico",
+    3
+   ],
+   [
+    "Anemia aguda en paciente coronario",
+    2
+   ]
+  ],
+  "q5": [
+   [
+    "UTI o unidad monitorizada",
+    3
+   ],
+   [
+    "Por inestabilidad, riesgo de resangrado y enfermedad coronaria",
+    2
+   ]
+  ],
+  "q6": [
+   [
+    "Régimen cero y monitorización con control de hemoglobina seriado",
+    3
+   ],
+   [
+    "Transfunde glóbulos rojos, con umbral de 8 por ser coronario",
+    4
+   ],
+   [
+    "Omeprazol EV en dosis alta, por ejemplo 80 mg en bolo",
+    3
+   ],
+   [
+    "Endoscopía dentro de 24 horas, ya reanimado",
+    3
+   ],
+   [
+    "Suspende naproxeno, y bisoprolol mientras esté hipotenso",
+    2
+   ]
+  ],
+  "q7": [
+   [
+    "Reconoce resangrado",
+    3
+   ],
+   [
+    "Reanima de nuevo: volumen y glóbulos rojos",
+    2
+   ],
+   [
+    "Repite la endoscopía con tratamiento",
+    3
+   ],
+   [
+    "Si falla: embolización por radiología o cirugía",
+    2
+   ]
+  ]
+ },
+ "modelo": {
+  "q1": "Hemorragia digestiva alta con compromiso hemodinámico. Primero úlcera péptica por naproxeno más aspirina. Diferenciales: gastritis erosiva, cáncer gástrico, várices (poco probable, sin signos de daño hepático) y Mallory-Weiss.",
+  "q2": "Hemograma, grupo y pruebas cruzadas, coagulación, función renal, electrolitos, pruebas hepáticas, lactato, ECG y troponina. Endoscopía alta. Mientras tanto: dos vías venosas gruesas, cristaloides, monitor y omeprazol EV.",
+  "q3": "Anemia aguda grave. BUN elevado con creatinina normal, por digestión de sangre: apoya origen alto. Lactato alto por hipoperfusión. INR y pruebas hepáticas normales alejan várices. Aún sin isquemia.",
+  "q4": "Hemorragia digestiva alta con shock hipovolémico inicial, probablemente por úlcera péptica asociada a naproxeno y aspirina. Anemia aguda grave en paciente coronario.",
+  "q5": "UTI: está hipotenso, puede volver a sangrar y tiene enfermedad coronaria. Con un Blatchford alto no se maneja en forma ambulatoria.",
+  "q6": "Régimen cero, reposo, monitor, dos vías gruesas y cristaloides. Transfundir glóbulos rojos: el umbral habitual es 7, y en enfermedad cardiovascular se usa 8. Omeprazol 80 mg EV y luego 40 mg cada 12 horas. Endoscopía dentro de 24 horas, después de reanimar. Suspender naproxeno. La aspirina se retoma pronto, porque la usa como prevención secundaria.",
+  "q7": "Resangró. Volumen, glóbulos rojos y nueva endoscopía con tratamiento. Si vuelve a fallar, embolización arterial o cirugía. Después: mantener el inhibidor de bomba en dosis alta por 3 días, buscar y erradicar Helicobacter pylori."
+ },
+ "pistas": {
+  "q1": "revisa qué empezó a tomar hace diez días.",
+  "q2": "antes de mirar adentro, asegura que tenga sangre con qué vivir.",
+  "q3": "compara el BUN con la creatinina.",
+  "q4": "no olvides cómo está su presión, ni su stent.",
+  "q5": "¿y si vuelve a sangrar a las tres de la mañana?",
+  "q6": "el umbral para transfundir cambia si el corazón está enfermo.",
+  "q7": "la primera endoscopía no siempre es la última."
+ },
+ "evento": {
+  "cuando": "Al día siguiente, después de tratar la úlcera",
+  "titulo": "Hernán vomita sangre roja",
+  "etiqueta": "Presión arterial y pulso",
+  "valor": "84/50 · 126",
+  "pregunta": "¿Qué está pasando y cuáles son tus pasos, en orden?"
+ },
+ "unidad": [
+  "UTI",
+  "UCI"
+ ],
+ "errores": {
+  "reprueba": [
+   "Mandar a endoscopía o a la casa sin reanimar primero."
+  ],
+  "mitad": [
+   [
+    "q6",
+    "Mantener el naproxeno."
+   ],
+   [
+    "q6",
+    "No plantear transfusión con hemoglobina de 7,4 en un paciente coronario."
+   ]
+  ],
+  "extra": [
+   "Usa el score de Glasgow-Blatchford.",
+   "Plantea estudiar y erradicar Helicobacter pylori.",
+   "Explica por qué la aspirina se retoma pronto en prevención secundaria.",
+   "Menciona eritromicina EV antes de la endoscopía."
+  ]
+ },
+ "frase": "Primero estabilizar, después endoscopía.",
+ "fresco": [
+  "Blatchford 0 a 1: puede irse a la casa.",
+  "Transfunde bajo 7; bajo 8 si es coronario.",
+  "Endoscopía dentro de 24 horas, ya reanimado."
+ ],
+ "repasos": [
+  {
+   "p": "Hemorragia digestiva alta, estable, Blatchford 0. ¿Lo hospitalizas?",
+   "r": "No es necesario: con 0 o 1 punto se puede estudiar en forma ambulatoria."
+  },
+  {
+   "p": "¿Qué te dice un BUN de 60 con creatinina normal en alguien con melena?",
+   "r": "Apoya que el sangrado es alto, por absorción de la sangre digerida y menor perfusión renal."
+  },
+  {
+   "p": "Úlcera tratada por endoscopía que vuelve a sangrar. ¿Qué sigue?",
+   "r": "Reanimar y repetir la endoscopía. Si falla, embolización o cirugía."
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "Guía ACG 2021 de hemorragia digestiva alta",
+   "u": "https://www.mdcalc.com/guidelines/10362/acg/upper-gastrointestinal-ulcer-bleeding"
+  }
+ ],
+ "origen": "revisado"
+}

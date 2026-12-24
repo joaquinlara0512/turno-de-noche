@@ -1,0 +1,326 @@
+{
+ "id": "epoc-001",
+ "area": "Respiratorio",
+ "tema": "epoc",
+ "titulo": "EPOC exacerbado con hipercapnia",
+ "imagen": "box",
+ "gancho": "Elena, 69 años, habla de a dos palabras. Yo aprovecharía de escucharla.",
+ "estado": "con fatiga respiratoria",
+ "paciente": {
+  "nombre": "Elena",
+  "edad": 69,
+  "peso": 58
+ },
+ "consulta": "Cuatro días de más disnea, más tos y desgarro que pasó de blanco a verde. Hoy no puede terminar una frase.",
+ "antecedentes": "EPOC por tabaco, 45 paquetes-año, aún fuma. Dos exacerbaciones este año. Usa salbutamol a demanda y tiotropio irregular.",
+ "vitales": [
+  [
+   "PA",
+   "142/84",
+   0
+  ],
+  [
+   "FC",
+   "112",
+   1
+  ],
+  [
+   "FR",
+   "32",
+   1
+  ],
+  [
+   "SatO₂",
+   "83%",
+   1
+  ],
+  [
+   "T°",
+   "37,6",
+   0
+  ],
+  [
+   "HGT",
+   "134",
+   0
+  ]
+ ],
+ "examen": "Vigil, orientada, usa musculatura accesoria. Murmullo disminuido en ambos campos, espiración larga y sibilancias difusas. Sin edema ni signos de trombosis en las piernas.",
+ "diferenciales": [
+  {
+   "n": "EPOC exacerbado",
+   "pro": "más disnea, más desgarro y más purulencia, con sibilancias.",
+   "contra": "nada importante."
+  },
+  {
+   "n": "Neumonía",
+   "pro": "fiebre baja y desgarro purulento.",
+   "contra": "no hay crepitaciones ni matidez; se decide con radiografía."
+  },
+  {
+   "n": "Neumotórax",
+   "pro": "EPOC y disnea aguda.",
+   "contra": "el murmullo está disminuido en ambos lados por igual."
+  },
+  {
+   "n": "Tromboembolismo pulmonar",
+   "pro": "disnea y taquicardia; puede gatillar una exacerbación.",
+   "contra": "hay una causa infecciosa clara y piernas normales."
+  },
+  {
+   "n": "Insuficiencia cardíaca descompensada",
+   "pro": "disnea y sibilancias a los 69 años.",
+   "contra": "sin edema ni crepitaciones."
+  }
+ ],
+ "resultados": [
+  [
+   "Gases arteriales",
+   "pH 7,29 · pCO₂ 64 · pO₂ 49 · HCO₃ 30",
+   1
+  ],
+  [
+   "Hemograma",
+   "Leucocitos 13.200, Hb 16,4",
+   1
+  ],
+  [
+   "PCR",
+   "58",
+   1
+  ],
+  [
+   "Creatinina",
+   "0,8 · K 3,9",
+   0
+  ],
+  [
+   "proBNP",
+   "210",
+   0
+  ],
+  [
+   "Radiografía",
+   "Hiperinsuflación, sin condensación ni neumotórax",
+   0
+  ],
+  [
+   "ECG",
+   "Taquicardia sinusal, P pulmonar",
+   1
+  ],
+  [
+   "Panel viral",
+   "Influenza A positivo",
+   1
+  ]
+ ],
+ "pauta": {
+  "q1": [
+   [
+    "Insuficiencia respiratoria aguda, con síndrome bronquial obstructivo",
+    4
+   ],
+   [
+    "EPOC exacerbado como primera sospecha",
+    4
+   ],
+   [
+    "Lo fundamenta con los tres síntomas: disnea, volumen y purulencia del desgarro",
+    4
+   ],
+   [
+    "Al menos otros dos diferenciales, como neumonía, neumotórax, TEP o insuficiencia cardíaca",
+    5
+   ],
+   [
+    "Da argumentos a favor o en contra",
+    3
+   ]
+  ],
+  "q2": [
+   [
+    "Gases arteriales, para medir pCO₂ y pH",
+    4
+   ],
+   [
+    "Radiografía de tórax, para neumonía o neumotórax",
+    3
+   ],
+   [
+    "Hemograma, PCR, función renal y electrolitos",
+    2
+   ],
+   [
+    "ECG y estudio viral",
+    2
+   ],
+   [
+    "Oxígeno controlado con meta 88 a 92% y broncodilatador, sin esperar",
+    4
+   ]
+  ],
+  "q3": [
+   [
+    "Insuficiencia respiratoria global o hipercápnica",
+    3
+   ],
+   [
+    "Acidosis respiratoria aguda sobre crónica, con bicarbonato alto",
+    3
+   ],
+   [
+    "Cumple criterio de ventilación no invasiva: pH bajo 7,35 con pCO₂ sobre 45",
+    2
+   ],
+   [
+    "Sin neumonía ni neumotórax; influenza como gatillo",
+    2
+   ]
+  ],
+  "q4": [
+   [
+    "EPOC exacerbado grave",
+    4
+   ],
+   [
+    "Insuficiencia respiratoria hipercápnica con acidosis respiratoria",
+    4
+   ],
+   [
+    "Influenza A, con posible sobreinfección bacteriana",
+    2
+   ]
+  ],
+  "q5": [
+   [
+    "UTI o UCI",
+    3
+   ],
+   [
+    "Por ventilación no invasiva y riesgo de intubación",
+    2
+   ]
+  ],
+  "q6": [
+   [
+    "Oxígeno controlado con meta de 88 a 92%",
+    4
+   ],
+   [
+    "Ventilación no invasiva",
+    4
+   ],
+   [
+    "Salbutamol más ipratropio nebulizados",
+    2
+   ],
+   [
+    "Corticoide: prednisona 40 mg al día por 5 días, o equivalente EV",
+    2
+   ],
+   [
+    "Antibiótico por purulencia y necesidad de ventilación, y oseltamivir",
+    3
+   ]
+  ],
+  "q7": [
+   [
+    "Hipercapnia agravada por exceso de oxígeno",
+    3
+   ],
+   [
+    "Baja el oxígeno a meta de 88 a 92%, sin suspenderlo",
+    3
+   ],
+   [
+    "Optimiza la ventilación no invasiva y repite gases en 30 a 60 minutos",
+    2
+   ],
+   [
+    "Intubación si empeora, no protege la vía aérea o no responde",
+    2
+   ]
+  ]
+ },
+ "modelo": {
+  "q1": "Insuficiencia respiratoria aguda con síndrome bronquial obstructivo. Primero EPOC exacerbado: aumentaron la disnea, el volumen y la purulencia del desgarro. Diferenciales: neumonía, neumotórax, TEP e insuficiencia cardíaca.",
+  "q2": "Gases arteriales, radiografía, hemograma, PCR, función renal, electrolitos, ECG y panel viral. Mientras llegan: oxígeno controlado para saturar 88 a 92%, salbutamol con ipratropio y corticoide.",
+  "q3": "Insuficiencia respiratoria global. Acidosis respiratoria aguda sobre crónica: el bicarbonato alto delata retención previa. pH 7,29 con pCO₂ 64: tiene indicación de ventilación no invasiva. Radiografía sin neumonía ni neumotórax. Influenza A como gatillo.",
+  "q4": "EPOC exacerbado grave, gatillado por influenza A con posible sobreinfección bacteriana. Insuficiencia respiratoria hipercápnica con acidosis respiratoria aguda sobre crónica.",
+  "q5": "UTI: necesita ventilación no invasiva, gases seriados y vigilancia por si hay que intubar.",
+  "q6": "Reposo semisentada, régimen cero mientras se adapta a la ventilación. Oxígeno para 88 a 92%. Ventilación no invasiva y gases en 30 a 60 minutos. Salbutamol 2,5 mg con ipratropio 0,5 mg nebulizados. Prednisona 40 mg al día por 5 días, o corticoide EV si no traga. Antibiótico, por ejemplo amoxicilina con ácido clavulánico, y oseltamivir. Tromboprofilaxis y aislamiento por gotitas.",
+  "q7": "Le dieron demasiado oxígeno: empeoró la hipercapnia. Se baja la FiO₂ hasta saturar 88 a 92%, sin quitarlo de golpe, se vuelve a la ventilación no invasiva con más soporte y se repiten gases en 30 a 60 minutos. Si no mejora, no despierta o no protege la vía aérea, se intuba."
+ },
+ "pistas": {
+  "q1": "pregúntate qué cambió en el desgarro.",
+  "q2": "la saturación no te muestra el CO₂.",
+  "q3": "el bicarbonato te cuenta si esto viene de antes.",
+  "q4": "nombra la enfermedad, el gatillo y la falla.",
+  "q5": "¿dónde le pueden poner una máscara de ventilación y vigilarla?",
+  "q6": "más oxígeno no siempre es mejor.",
+  "q7": "revisa qué mascarilla le pusieron en el traslado."
+ },
+ "evento": {
+  "cuando": "Después de un traslado con mascarilla de alto flujo",
+  "titulo": "Elena cuesta que despierte",
+  "etiqueta": "SatO₂ 99% · pCO₂ 82",
+  "valor": "pH 7,21",
+  "pregunta": "¿Qué pasó, qué corriges primero y cuándo intubas?"
+ },
+ "unidad": [
+  "UTI",
+  "UCI"
+ ],
+ "errores": {
+  "reprueba": [
+   "Dejar oxígeno alto sin meta en una paciente que retiene CO₂."
+  ],
+  "mitad": [
+   [
+    "q6",
+    "No indicar ventilación no invasiva con pH 7,29 y pCO₂ 64."
+   ],
+   [
+    "q7",
+    "Suspender el oxígeno de golpe."
+   ]
+  ],
+  "extra": [
+   "Nombra contraindicaciones de ventilación no invasiva.",
+   "Plantea dejar de fumar, vacunas y ajustar inhaladores antes del alta.",
+   "Explica por qué el oxígeno en exceso sube el CO₂."
+  ]
+ },
+ "frase": "En EPOC, el oxígeno también tiene techo.",
+ "fresco": [
+  "EPOC: satura 88 a 92%, no más.",
+  "pH bajo 7,35 con pCO₂ alta: ventilación no invasiva.",
+  "Prednisona 40 mg al día por 5 días."
+ ],
+ "repasos": [
+  {
+   "p": "EPOC exacerbado con pH 7,30 y pCO₂ 60. ¿Qué agregas al tratamiento?",
+   "r": "Ventilación no invasiva, con control de gases en 30 a 60 minutos."
+  },
+  {
+   "p": "¿Cuándo das antibiótico en un EPOC exacerbado?",
+   "r": "Con más disnea, volumen y purulencia; con dos de ellos si uno es la purulencia; o si necesita ventilación."
+  },
+  {
+   "p": "Dime tres contraindicaciones de la ventilación no invasiva.",
+   "r": "Paro respiratorio, no poder proteger la vía aérea o cooperar, inestabilidad hemodinámica, secreciones abundantes."
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "Manual UCSF de EPOC exacerbado, según GOLD",
+   "u": "https://hospitalhandbook.ucsf.edu/node/3006"
+  },
+  {
+   "t": "Manual MSD, exacerbación de EPOC",
+   "u": "https://www.merckmanuals.com/professional/pulmonary-disorders/chronic-obstructive-pulmonary-disease-and-related-disorders/treatment-of-acute-copd-exacerbation"
+  }
+ ],
+ "origen": "revisado"
+}

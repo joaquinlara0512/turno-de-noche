@@ -1,0 +1,326 @@
+{
+ "id": "sepsis-001",
+ "area": "Infecciosas",
+ "tema": "urosepsis",
+ "titulo": "Shock séptico urinario obstructivo",
+ "imagen": "box",
+ "gancho": "Carolina, 48 años, llegó con «un cólico». Tiritaba tanto que movía la camilla.",
+ "estado": "grave",
+ "paciente": {
+  "nombre": "Carolina",
+  "edad": 48,
+  "peso": 70
+ },
+ "consulta": "Dolor lumbar derecho tipo cólico hace dos días. Desde hoy fiebre, escalofríos intensos y mareo.",
+ "antecedentes": "Cálculos renales conocidos. Sin otras enfermedades ni alergias. No usa fármacos.",
+ "vitales": [
+  [
+   "PA",
+   "84/46",
+   1
+  ],
+  [
+   "FC",
+   "128",
+   1
+  ],
+  [
+   "FR",
+   "26",
+   1
+  ],
+  [
+   "SatO₂",
+   "95%",
+   0
+  ],
+  [
+   "T°",
+   "39,4",
+   1
+  ],
+  [
+   "HGT",
+   "142",
+   0
+  ]
+ ],
+ "examen": "Vigil, ansiosa, algo confusa en la fecha. Piel caliente, llene capilar 4 segundos. Puñopercusión derecha muy dolorosa. Abdomen blando. Pulmones limpios.",
+ "diferenciales": [
+  {
+   "n": "Pielonefritis obstructiva con sepsis",
+   "pro": "cólico previo, cálculos, fiebre y puñopercusión positiva.",
+   "contra": "nada importante."
+  },
+  {
+   "n": "Pielonefritis aguda sin obstrucción",
+   "pro": "fiebre y puñopercusión.",
+   "contra": "el cólico y los cálculos obligan a descartar obstrucción."
+  },
+  {
+   "n": "Colecistitis o colangitis",
+   "pro": "fiebre y dolor en lado derecho.",
+   "contra": "el dolor es lumbar, sin ictericia ni dolor en hipocondrio."
+  },
+  {
+   "n": "Neumonía basal derecha",
+   "pro": "fiebre, polipnea y dolor posterior.",
+   "contra": "pulmones limpios y buena saturación."
+  },
+  {
+   "n": "Apendicitis complicada",
+   "pro": "fiebre y dolor derecho; un apéndice retrocecal puede doler en la zona lumbar.",
+   "contra": "abdomen blando."
+  }
+ ],
+ "resultados": [
+  [
+   "Lactato",
+   "4,6",
+   1
+  ],
+  [
+   "Hemograma",
+   "Leucocitos 22.300, plaquetas 104.000",
+   1
+  ],
+  [
+   "PCR",
+   "286",
+   1
+  ],
+  [
+   "Creatinina",
+   "1,9 (basal 0,7)",
+   1
+  ],
+  [
+   "Gases venosos",
+   "pH 7,31 · HCO₃ 16",
+   1
+  ],
+  [
+   "Bilirrubina e INR",
+   "0,9 y 1,2",
+   0
+  ],
+  [
+   "Orina",
+   "Nitritos positivos, piuria abundante",
+   1
+  ],
+  [
+   "TC",
+   "Cálculo de 9 mm en uréter derecho, hidronefrosis",
+   1
+  ]
+ ],
+ "pauta": {
+  "q1": [
+   [
+    "Shock séptico o sepsis con hipotensión",
+    5
+   ],
+   [
+    "Foco urinario: pielonefritis",
+    4
+   ],
+   [
+    "Sospecha obstrucción por cálculo",
+    4
+   ],
+   [
+    "Al menos otros dos diferenciales, como colecistitis o colangitis, neumonía, apendicitis o pielonefritis simple",
+    4
+   ],
+   [
+    "Da argumentos a favor o en contra",
+    3
+   ]
+  ],
+  "q2": [
+   [
+    "Dos hemocultivos y urocultivo, antes del antibiótico si no lo retrasa",
+    4
+   ],
+   [
+    "Lactato, hemograma, función renal, gases, bilirrubina y coagulación",
+    4
+   ],
+   [
+    "Imagen para buscar obstrucción: TC o ecografía",
+    3
+   ],
+   [
+    "Antibiótico EV dentro de la primera hora y cristaloides sin esperar",
+    4
+   ]
+  ],
+  "q3": [
+   [
+    "Lactato de 4,6: hipoperfusión",
+    2
+   ],
+   [
+    "Daño de órganos: riñón, plaquetas y conciencia",
+    3
+   ],
+   [
+    "Foco urinario confirmado por orina",
+    2
+   ],
+   [
+    "Cálculo ureteral con hidronefrosis: necesita drenaje",
+    3
+   ]
+  ],
+  "q4": [
+   [
+    "Shock séptico de foco urinario, o sepsis grave con hipotensión",
+    4
+   ],
+   [
+    "Pielonefritis obstructiva por cálculo ureteral",
+    3
+   ],
+   [
+    "Falla renal aguda",
+    2
+   ],
+   [
+    "Acidosis láctica o trombocitopenia por sepsis",
+    1
+   ]
+  ],
+  "q5": [
+   [
+    "UCI o UTI",
+    3
+   ],
+   [
+    "Por hipotensión, eventual vasopresor y falla de órganos",
+    2
+   ]
+  ],
+  "q6": [
+   [
+    "Cristaloides 30 mL/kg en 3 horas, unos 2.100 mL",
+    3
+   ],
+   [
+    "Antibiótico EV de amplio espectro, como ceftriaxona 2 g o un carbapenem",
+    4
+   ],
+   [
+    "Descompresión urgente: pielostomía o catéter doble J",
+    4
+   ],
+   [
+    "Noradrenalina si no sube la presión, meta PAM 65",
+    2
+   ],
+   [
+    "Control de lactato, diuresis y presión; régimen cero para el procedimiento",
+    2
+   ]
+  ],
+  "q7": [
+   [
+    "Shock séptico que no respondió a volumen",
+    2
+   ],
+   [
+    "Parte noradrenalina, incluso por vía periférica, con meta PAM 65",
+    3
+   ],
+   [
+    "Exige drenaje urgente: sin eso el antibiótico no basta",
+    3
+   ],
+   [
+    "Reevalúa volumen y lactato, y revisa la cobertura antibiótica",
+    2
+   ]
+  ]
+ },
+ "modelo": {
+  "q1": "Shock séptico probable, de foco urinario, con sospecha de pielonefritis obstructiva por el cólico y los cálculos previos. Diferenciales: pielonefritis sin obstrucción, colangitis o colecistitis, neumonía basal y apendicitis retrocecal.",
+  "q2": "Hemocultivos y urocultivo, lactato, hemograma, función renal, electrolitos, gases, bilirrubina, coagulación, orina y TC sin contraste o ecografía. Sin esperar: antibiótico EV dentro de la primera hora y cristaloides.",
+  "q3": "Lactato alto, creatinina elevada, plaquetas bajas y confusión: sepsis con daño de órganos. La orina confirma el foco. El cálculo con hidronefrosis significa pus bajo presión: hay que drenar.",
+  "q4": "Shock séptico de foco urinario por pielonefritis obstructiva derecha. Falla renal aguda. Trombocitopenia y acidosis láctica por sepsis.",
+  "q5": "UCI: está hipotensa, puede necesitar noradrenalina y tiene falla de varios órganos.",
+  "q6": "Régimen cero, monitor, sonda vesical para medir diuresis. Cristaloide balanceado 30 mL/kg en 3 horas, cerca de 2.100 mL. Ceftriaxona 2 g EV, o carbapenem si hay riesgo de bacterias resistentes. Llamar a urología para drenaje urgente, idealmente dentro de 6 horas. Noradrenalina si no alcanza PAM 65. Repetir lactato. Tromboprofilaxis según plaquetas y procedimiento.",
+  "q7": "No respondió a volumen: noradrenalina ya, por vía periférica si hace falta, con meta PAM 65. Drenar el riñón de inmediato con pielostomía o doble J. Repetir lactato, reevaluar volumen y ampliar el antibiótico si hay riesgo de resistencia. El cálculo se saca después, cuando pase la sepsis."
+ },
+ "pistas": {
+  "q1": "un cólico con fiebre no es solo un cólico.",
+  "q2": "hay algo que debe partir en la primera hora, y no es la TC.",
+  "q3": "si hay pus y no puede salir, ¿qué falta?",
+  "q4": "nombra el shock, el foco y el tapón.",
+  "q5": "¿dónde se puede usar noradrenalina?",
+  "q6": "el antibiótico solo no atraviesa un cálculo.",
+  "q7": "ya le diste el volumen. ¿Qué sigue para la presión, y qué sigue para la causa?"
+ },
+ "evento": {
+  "cuando": "Dos horas después, con 2 litros pasados",
+  "titulo": "Carolina sigue hipotensa",
+  "etiqueta": "Presión arterial (PAM 57)",
+  "valor": "80/45",
+  "pregunta": "Urología dice que la ve mañana. ¿Qué haces y qué le respondes?"
+ },
+ "unidad": [
+  "UCI",
+  "UTI"
+ ],
+ "errores": {
+  "reprueba": [
+   "No indicar antibiótico, o esperar la imagen o los cultivos para darlo."
+  ],
+  "mitad": [
+   [
+    "q6",
+    "No plantear drenaje de la vía urinaria."
+   ],
+   [
+    "q7",
+    "Seguir solo con volumen, sin vasopresor."
+   ]
+  ],
+  "extra": [
+   "Usa SOFA, NEWS2 u otra escala de gravedad.",
+   "Prefiere cristaloides balanceados y lo justifica.",
+   "Aclara que el cálculo se resuelve después de controlar la sepsis."
+  ]
+ },
+ "frase": "El antibiótico no atraviesa un cálculo: hay que drenar.",
+ "fresco": [
+  "Shock séptico: antibiótico dentro de 1 hora.",
+  "Cristaloides 30 mL/kg en las primeras 3 horas.",
+  "Noradrenalina primero, con meta de PAM 65."
+ ],
+ "repasos": [
+  {
+   "p": "Shock séptico: ¿cuánto volumen y en cuánto tiempo?",
+   "r": "Al menos 30 mL/kg de cristaloide en las primeras 3 horas, reevaluando para no sobrecargar."
+  },
+  {
+   "p": "Pielonefritis con cálculo e hidronefrosis. ¿Qué agregas al antibiótico?",
+   "r": "Drenaje urgente de la vía urinaria: pielostomía o catéter doble J, idealmente dentro de 6 horas."
+  },
+  {
+   "p": "¿Cuál es el primer vasopresor en shock séptico y qué meta usas?",
+   "r": "Noradrenalina, con PAM inicial de 65. En mayores de 65 años se acepta 60 a 65."
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "Surviving Sepsis Campaign 2026",
+   "u": "https://survivingsepsis.org/survivingsepsiscampaign/guidelines-and-resources/surviving-sepsis-campaign-adult-guidelines"
+  },
+  {
+   "t": "Guía IDSA de infección urinaria complicada",
+   "u": "https://www.aafp.org/afp/2026/1200/practice-guidelines-complicated-uti"
+  }
+ ],
+ "origen": "revisado"
+}

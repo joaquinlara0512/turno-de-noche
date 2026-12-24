@@ -1,0 +1,53 @@
+{
+ "casos": [
+  {
+   "fecha": "2026-12-24",
+   "id": "tep-001",
+   "area": "Respiratorio",
+   "tema": "tep",
+   "gancho": "En el box 4 hay un hombre de 61 años que se ahoga. Lo dejé para ti."
+  },
+  {
+   "fecha": "2026-12-25",
+   "id": "cad-001",
+   "area": "Diabetes y nutrición",
+   "tema": "cad",
+   "gancho": "Antonia, 23 años, vomita y respira como si corriera una maratón. Ve a mirarla."
+  },
+  {
+   "fecha": "2026-12-26",
+   "id": "hda-001",
+   "area": "Gastroenterología",
+   "tema": "hda-ulcera",
+   "gancho": "Hernán, 66 años, dice que su deposición «salió negra». Y casi se desmaya en el baño."
+  },
+  {
+   "fecha": "2026-12-27",
+   "id": "aki-001",
+   "area": "Nefrología",
+   "tema": "hiperkalemia",
+   "gancho": "Luis, 74 años, no orina hace un día. Su ECG tampoco me gusta."
+  },
+  {
+   "fecha": "2026-12-28",
+   "id": "acv-001",
+   "area": "Neurología",
+   "tema": "acv",
+   "gancho": "Sergio, 67 años, quiere hablar y no puede. El reloj sí corre."
+  },
+  {
+   "fecha": "2026-12-29",
+   "id": "sepsis-001",
+   "area": "Infecciosas",
+   "tema": "urosepsis",
+   "gancho": "Carolina, 48 años, llegó con «un cólico». Tiritaba tanto que movía la camilla."
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "epoc-001",
+   "area": "Respiratorio",
+   "tema": "epoc",
+   "gancho": "Elena, 69 años, habla de a dos palabras. Yo aprovecharía de escucharla."
+  }
+ ]
+}

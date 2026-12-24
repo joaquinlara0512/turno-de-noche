@@ -1,0 +1,335 @@
+{
+ "id": "cad-001",
+ "area": "Diabetes y nutrición",
+ "tema": "cad",
+ "titulo": "Cetoacidosis diabética",
+ "imagen": "box",
+ "gancho": "Antonia, 23 años, vomita y respira como si corriera una maratón. Ve a mirarla.",
+ "estado": "deshidratada",
+ "paciente": {
+  "nombre": "Antonia",
+  "edad": 23,
+  "peso": 60
+ },
+ "consulta": "Dos días de náuseas, vómitos y dolor abdominal difuso. Mucha sed y orina a cada rato. Hoy está decaída.",
+ "antecedentes": "Diabetes tipo 1 desde los 15 años. Hace dos días dejó la insulina porque «no estaba comiendo».",
+ "vitales": [
+  [
+   "PA",
+   "98/60",
+   1
+  ],
+  [
+   "FC",
+   "124",
+   1
+  ],
+  [
+   "FR",
+   "30",
+   1
+  ],
+  [
+   "SatO₂",
+   "98%",
+   0
+  ],
+  [
+   "T°",
+   "36,8",
+   0
+  ],
+  [
+   "HGT",
+   "HI",
+   1
+  ]
+ ],
+ "examen": "Vigil, algo lenta para responder. Mucosas secas, llene capilar 3 segundos. Respiración profunda y rápida, aliento frutal. Abdomen blando, sensible en forma difusa, sin irritación peritoneal.",
+ "diferenciales": [
+  {
+   "n": "Cetoacidosis diabética",
+   "pro": "diabetes tipo 1 sin insulina, poliuria, vómitos y respiración de Kussmaul.",
+   "contra": "nada importante."
+  },
+  {
+   "n": "Estado hiperosmolar",
+   "pro": "hiperglicemia y deshidratación.",
+   "contra": "es más propio de diabetes tipo 2 mayor, y aquí domina la acidosis."
+  },
+  {
+   "n": "Abdomen agudo (apendicitis o pancreatitis)",
+   "pro": "dolor abdominal y vómitos; además puede ser el gatillo.",
+   "contra": "abdomen blando, sin irritación peritoneal."
+  },
+  {
+   "n": "Gastroenteritis aguda",
+   "pro": "vómitos y dolor abdominal.",
+   "contra": "no explica la polipnea profunda ni la poliuria."
+  },
+  {
+   "n": "Sepsis",
+   "pro": "taquicardia, hipotensión y polipnea.",
+   "contra": "sin fiebre ni foco claro, pero hay que buscarla."
+  }
+ ],
+ "resultados": [
+  [
+   "Glicemia",
+   "486 mg/dL",
+   1
+  ],
+  [
+   "Gases venosos",
+   "pH 7,08 · pCO₂ 20 · HCO₃ 6",
+   1
+  ],
+  [
+   "Cetonas",
+   "β-hidroxibutirato 6,8",
+   1
+  ],
+  [
+   "Sodio y cloro",
+   "Na 131 · Cl 97",
+   1
+  ],
+  [
+   "Potasio",
+   "3,1",
+   1
+  ],
+  [
+   "Creatinina",
+   "1,3 · BUN 32",
+   1
+  ],
+  [
+   "Hemograma",
+   "Leucocitos 14.500, PCR 6",
+   1
+  ],
+  [
+   "ECG",
+   "Taquicardia sinusal, ondas U",
+   1
+  ],
+  [
+   "Test de embarazo",
+   "Negativo",
+   0
+  ]
+ ],
+ "pauta": {
+  "q1": [
+   [
+    "Cetoacidosis diabética como primera sospecha",
+    5
+   ],
+   [
+    "Síndromes: hiperglicémico con deshidratación, y acidosis o polipnea",
+    4
+   ],
+   [
+    "Identifica la suspensión de insulina como gatillo",
+    3
+   ],
+   [
+    "Al menos otros dos diferenciales, como estado hiperosmolar, abdomen agudo, gastroenteritis o sepsis",
+    5
+   ],
+   [
+    "Da argumentos a favor o en contra",
+    3
+   ]
+  ],
+  "q2": [
+   [
+    "Glicemia, gases venosos y cetonas, para confirmar",
+    5
+   ],
+   [
+    "Electrolitos con potasio antes de la insulina",
+    4
+   ],
+   [
+    "Función renal, hemograma y ECG",
+    2
+   ],
+   [
+    "Busca el gatillo: foco infeccioso, test de embarazo u otros",
+    2
+   ],
+   [
+    "Parte con cristaloides mientras llegan",
+    2
+   ]
+  ],
+  "q3": [
+   [
+    "Acidosis metabólica con anión gap alto (28)",
+    3
+   ],
+   [
+    "Cetonemia e hiperglicemia: confirma cetoacidosis",
+    2
+   ],
+   [
+    "Hipokalemia de 3,1, con déficit corporal mayor",
+    3
+   ],
+   [
+    "Falla renal prerrenal por deshidratación",
+    1
+   ],
+   [
+    "Leucocitosis que puede ser por estrés, sin infección clara",
+    1
+   ]
+  ],
+  "q4": [
+   [
+    "Cetoacidosis diabética grave o moderada a grave",
+    4
+   ],
+   [
+    "Hipokalemia, que cambia el orden del tratamiento",
+    3
+   ],
+   [
+    "Deshidratación con falla renal prerrenal",
+    2
+   ],
+   [
+    "Gatillo: suspensión de insulina",
+    1
+   ]
+  ],
+  "q5": [
+   [
+    "UTI o unidad monitorizada",
+    3
+   ],
+   [
+    "Por insulina en infusión, controles seguidos y riesgo de arritmia por potasio",
+    2
+   ]
+  ],
+  "q6": [
+   [
+    "Cristaloides EV, 500 a 1.000 mL por hora al inicio",
+    3
+   ],
+   [
+    "Repone potasio ANTES de partir la insulina, hasta pasar 3,5",
+    5
+   ],
+   [
+    "Después, insulina EV 0,1 U/kg por hora, unas 6 U por hora",
+    3
+   ],
+   [
+    "Régimen cero y control de glicemia cada 1 a 2 horas",
+    2
+   ],
+   [
+    "Controla potasio y gases cada 2 a 4 horas, y diuresis",
+    2
+   ]
+  ],
+  "q7": [
+   [
+    "No suspende la insulina: la acidosis sigue",
+    4
+   ],
+   [
+    "Agrega suero glucosado al 5 o 10%",
+    3
+   ],
+   [
+    "Baja la infusión a cerca de 0,05 U/kg por hora",
+    2
+   ],
+   [
+    "Sigue hasta resolver: pH 7,3 o más, o bicarbonato 18 o más, con cetonas bajo 0,6",
+    1
+   ]
+  ]
+ },
+ "modelo": {
+  "q1": "Síndrome hiperglicémico agudo con deshidratación y polipnea por probable acidosis. Primero cetoacidosis diabética, gatillada por suspender la insulina. Diferenciales: estado hiperosmolar, abdomen agudo, gastroenteritis y sepsis.",
+  "q2": "Glicemia, gases venosos, cetonas, electrolitos, función renal, hemograma, PCR, orina, ECG y test de embarazo. Mientras llegan: vía venosa, cristaloides y monitor. La insulina espera al potasio.",
+  "q3": "Acidosis metabólica con anión gap de 28, cetonas altas e hiperglicemia: cetoacidosis. El potasio está bajo a pesar de la acidosis, así que el déficit real es grande. La creatinina y el BUN sugieren falla prerrenal. La leucocitosis puede ser por estrés.",
+  "q4": "Cetoacidosis diabética grave, con cetonas sobre 6 y bicarbonato bajo 10. Hipokalemia. Deshidratación con falla renal prerrenal. Gatillo: suspensión de insulina.",
+  "q5": "UTI: necesita insulina en infusión, controles cada 1 a 2 horas y monitor por el riesgo de arritmia.",
+  "q6": "Régimen cero, monitor, control de diuresis. Cristaloide 500 a 1.000 mL por hora las primeras horas. Potasio EV primero, cerca de 10 mEq por hora; cuando pase 3,5, insulina cristalina 0,1 U/kg por hora. Glicemia cada 1 a 2 horas, potasio y gases cada 2 a 4 horas. Sin bicarbonato, porque el pH es mayor de 7,0.",
+  "q7": "La glicemia baja antes que la acidosis. Se agrega suero glucosado al 5 o 10%, se baja la insulina a 0,05 U/kg por hora y se sigue hasta resolver la cetosis. La insulina subcutánea se pone 1 a 2 horas antes de cortar la infusión."
+ },
+ "pistas": {
+  "q1": "el aliento y la forma de respirar te están contando algo.",
+  "q2": "hay un ion que manda antes de la insulina.",
+  "q3": "calcula el anión gap. Y mira dos veces el potasio.",
+  "q4": "nombra también el problema que te obliga a cambiar el orden.",
+  "q5": "¿quién le va a medir la glicemia cada hora?",
+  "q6": "si pones insulina ahora, ¿para dónde se va el potasio?",
+  "q7": "¿qué estás tratando: el azúcar o las cetonas?"
+ },
+ "evento": {
+  "cuando": "Seis horas después",
+  "titulo": "La glicemia ya bajó",
+  "etiqueta": "Glicemia 230 · K 4,2 · cetonas 3,9",
+  "valor": "pH 7,19",
+  "pregunta": "La enfermera pregunta si suspende la insulina. ¿Qué respondes y qué cambias?"
+ },
+ "unidad": [
+  "UTI",
+  "UCI"
+ ],
+ "errores": {
+  "reprueba": [
+   "Partir la insulina con potasio de 3,1, sin reponer antes."
+  ],
+  "mitad": [
+   [
+    "q7",
+    "Suspender la insulina porque la glicemia bajó."
+   ],
+   [
+    "q6",
+    "Indicar bicarbonato de rutina con pH sobre 7,0."
+   ]
+  ],
+  "extra": [
+   "Calcula el sodio corregido por glicemia.",
+   "Explica el traslape: insulina subcutánea 1 a 2 horas antes de cortar la infusión.",
+   "Educa: con diabetes tipo 1 nunca se suspende la insulina basal."
+  ]
+ },
+ "frase": "Primero mira el potasio, después pon la insulina.",
+ "fresco": [
+  "Potasio bajo 3,5: repón antes de la insulina.",
+  "Insulina EV 0,1 U/kg por hora.",
+  "Glicemia bajo 250: agrega suero glucosado."
+ ],
+ "repasos": [
+  {
+   "p": "Cetoacidosis con potasio de 3,0. ¿Qué va primero?",
+   "r": "Reponer potasio y dar cristaloides. La insulina espera hasta que el potasio pase de 3,5."
+  },
+  {
+   "p": "¿Cuándo consideras resuelta una cetoacidosis?",
+   "r": "Cetonas bajo 0,6 y pH 7,3 o más, o bicarbonato 18 o más. No basta con la glicemia."
+  },
+  {
+   "p": "¿Cómo pasas de insulina en infusión a subcutánea?",
+   "r": "Se pone la subcutánea y se mantiene la infusión 1 a 2 horas más antes de cortarla."
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "Consenso ADA/EASD 2024 de crisis hiperglicémicas",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11343900"
+  }
+ ],
+ "origen": "revisado"
+}
