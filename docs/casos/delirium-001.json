@@ -1,0 +1,328 @@
+{
+ "area": "Geriatría",
+ "tema": "delirium",
+ "titulo": "Delirium en persona mayor hospitalizada",
+ "gancho": "Víctor dice que las enfermeras le cambiaron la cama de lugar para robarle los zapatos. Anoche estaba impecable.",
+ "estado": "desorientado y agitado",
+ "paciente": {
+  "nombre": "Víctor",
+  "edad": 82,
+  "peso": 68
+ },
+ "consulta": "Segundo día postoperatorio de artroplastia total de cadera no complicada. Durante la madrugada comenzó con lenguaje incoherente, agitación psicomotora, intentos reiterados de bajarse de la cama y alucinaciones visuales.",
+ "antecedentes": "Hipertensión arterial y artrosis severa de cadera. Vive con su esposa, independiente para las actividades de la vida diaria, sin quejas cognitivas previas. Usa enalapril 10 mg al día, paracetamol y desde la cirugía tramadol 50 mg cada 8 horas. Tuvo sonda Foley que se retiró ayer en la tarde. No consume alcohol.",
+ "vitales": [
+  [
+   "PA",
+   "144/86",
+   1
+  ],
+  [
+   "FC",
+   "98",
+   0
+  ],
+  [
+   "FR",
+   "18",
+   0
+  ],
+  [
+   "SatO₂",
+   "94%",
+   0
+  ],
+  [
+   "T°",
+   "37,7",
+   1
+  ],
+  [
+   "HGT",
+   "116",
+   0
+  ]
+ ],
+ "examen": "Inquieto en la cama, mirada desatenta, incapaz de enumerar los meses hacia atrás. Lenguaje disgregado, acusa que hay personas bajo su camilla. Abdomen blando, pero destaca masa hipogástrica redondeada, mate y dolorosa a la palpación profunda. Herida quirúrgica limpia, con apósito seco y sin eritema. Sin signos meníngeos ni déficit motor focal.",
+ "diferenciales": [
+  {
+   "n": "Delirium mixto desencadenado por retención urinaria e ITU",
+   "pro": "inicio agudo, curso fluctuante, inatención cardinal, uso de opioides, globo vesical y retiro reciente de sonda.",
+   "contra": "ninguno importante."
+  },
+  {
+   "n": "Deterioro neurocognitivo mayor o demencia descompensada",
+   "pro": "edad sobre 80 años y desorientación.",
+   "contra": "el inicio fue de un día para otro en un paciente previamente autovalente sin quejas cognitivas formales."
+  },
+  {
+   "n": "Accidente cerebrovascular agudo",
+   "pro": "cambio neurológico brusco en paciente hipertenso de edad avanzada.",
+   "contra": "no presenta focalidad motora, sensitiva ni signos de paresia focal; TAC sin lesiones agudas."
+  },
+  {
+   "n": "Psicosis tardía o debut psiquiátrico",
+   "pro": "presencia de delirios de perjuicio y alucinaciones visuales.",
+   "contra": "debut a los 82 años sin historia psiquiátrica previa, con curso fluctuante e inatención."
+  },
+  {
+   "n": "Encefalopatía metabólica o farmacológica pura",
+   "pro": "uso de tramadol postoperatorio y elevación leve de creatinina.",
+   "contra": "si bien contribuyen, no explican por sí solas el cuadro sin considerar el globo vesical y la infección urinaria."
+  }
+ ],
+ "resultados": [
+  [
+   "Hemograma",
+   "Leucocitos 12.800, 78% neutrófilos, sin desviación izquierda",
+   1
+  ],
+  [
+   "PCR",
+   "46 mg/L",
+   1
+  ],
+  [
+   "Creatinina",
+   "1,4 mg/dL (basal de hace 2 semanas 0,9)",
+   1
+  ],
+  [
+   "BUN",
+   "28 mg/dL",
+   1
+  ],
+  [
+   "Sodio plasmático",
+   "133 mEq/L",
+   1
+  ],
+  [
+   "Potasio plasmático",
+   "4,2 mEq/L",
+   0
+  ],
+  [
+   "Sedimento de orina",
+   "Leucocitos >50 por campo, nitritos positivos, bacterias abundantes",
+   1
+  ],
+  [
+   "Ecografía vesical bedside",
+   "Volumen vesical estimado de 680 mL",
+   1
+  ],
+  [
+   "TAC de cerebro",
+   "Atrofia cortical acorde a la edad, sin hemorragia ni isquemia aguda",
+   0
+  ]
+ ],
+ "pauta": {
+  "q1": [
+   [
+    "Identifica síndrome confusional agudo o delirium",
+    5
+   ],
+   [
+    "Aplica o nombra criterios de CAM: inicio agudo y fluctuante, inatención, más pensamiento desorganizado o conciencia alterada",
+    5
+   ],
+   [
+    "Plantea primera causa: retención aguda de orina e ITU asociada a opioides y retiro de sonda",
+    4
+   ],
+   [
+    "Nombra al menos dos diferenciales como demencia, ACV o debut psiquiátrico",
+    4
+   ],
+   [
+    "Entrega argumentos clínicos a favor o en contra de los diferenciales",
+    2
+   ]
+  ],
+  "q2": [
+   [
+    "Examen de orina completa y urocultivo, junto a ultrasonido o cateterismo vesical",
+    4
+   ],
+   [
+    "Laboratorio general: hemograma, PCR, función renal y electrolitos plasmáticos",
+    3
+   ],
+   [
+    "Revisión de fármacos y suspensión inmediata de tramadol u otros anticolinérgicos",
+    3
+   ],
+   [
+    "Medidas no farmacológicas inmediatas: orientación ambiental, luz día/noche y acompañamiento familiar",
+    3
+   ],
+   [
+    "Evitar contención física y contraindicar benzodiacepinas de entrada",
+    2
+   ]
+  ],
+  "q3": [
+   [
+    "Globo vesical confirmado con residuo de 680 mL",
+    3
+   ],
+   [
+    "Infección del tracto urinario activa por sedimento francamente inflamatorio",
+    3
+   ],
+   [
+    "Injuria renal aguda probablemente obstructiva y prerrenal",
+    2
+   ],
+   [
+    "Leucocitosis y PCR elevada que confirman proceso infeccioso intercurrente",
+    1
+   ],
+   [
+    "Neuroimagen que descarta evento vascular agudo",
+    1
+   ]
+  ],
+  "q4": [
+   [
+    "Delirium mixto o hiperactivo desencadenado por retención urinaria e ITU",
+    5
+   ],
+   [
+    "Factores precipitantes adicionales: uso de tramadol, hiponatremia leve y postoperatorio de cadera",
+    3
+   ],
+   [
+    "Injuria renal aguda postrenal corregible",
+    2
+   ]
+  ],
+  "q5": [
+   [
+    "Sala de hospitalización básica o cuidados medios",
+    3
+   ],
+   [
+    "La UTI aumenta el delirium por ruido, privación de sueño y aislamiento familiar; no requiere soporte intensivo",
+    2
+   ]
+  ],
+  "q6": [
+   [
+    "Cateterismo vesical para descompresión inmediata, dejando sonda Foley transitoria a caída libre",
+    3
+   ],
+   [
+    "Antibioticoterapia dirigida a ITU como ceftriaxona 1 g EV al día",
+    3
+   ],
+   [
+    "Suspender tramadol y ajustar analgesia con paracetamol horario",
+    3
+   ],
+   [
+    "Protocolo no farmacológico completo: reloj visible, calendario, acompañamiento por familiar, hidratación y movilización",
+    3
+   ],
+   [
+    "Manejo farmacológico de agitación solo si hay riesgo vital o de retiro de accesos, con haloperidol 0,5 a 1 mg, nunca benzodiacepinas",
+    3
+   ]
+  ],
+  "q7": [
+   [
+    "Rechaza enfáticamente el uso de lorazepam o benzodiacepinas",
+    4
+   ],
+   [
+    "Explica el riesgo de agitación paradójica, caídas y empeoramiento cognitivo",
+    3
+   ],
+   [
+    "Indica desescalar con contención verbal y familiar; si hay riesgo grave, autoriza haloperidol 0,5 mg oral o EV en dosis mínima",
+    3
+   ]
+  ]
+ },
+ "modelo": {
+  "q1": "El paciente cursa con un delirium o síndrome confusional agudo, evaluado mediante CAM positivo por inicio agudo y fluctuante, inatención y pensamiento desorganizado. La primera causa es una retención aguda de orina asociada a una infección urinaria, favorecida por el uso de tramadol postoperatorio y el retiro de la sonda. Los diferenciales son un deterioro cognitivo mayor previo descompensado, un ACV (alejado por la ausencia de focalidad motora y el TAC normal), y una psicosis tardía, improbable a esta edad y sin antecedentes.",
+  "q2": "Solicito sedimento de orina y urocultivo, ultrasonido vesical o cateterismo para medir residuo urinario, hemograma, PCR, función renal y electrolitos. Mientras llegan los resultados: instalar catéter vesical de alivio ante la sospecha de globo, suspender el tramadol, asegurar analgesia con paracetamol, promover el acompañamiento de un familiar, mantener iluminación diurna adecuada, evitar ataduras físicas y no administrar benzodiacepinas.",
+  "q3": "El ultrasonido confirma globo vesical con 680 mL y el sedimento demuestra una infección urinaria aguda. Hay leucocitosis, elevación de PCR y una injuria renal aguda secundaria a la uropatía obstructiva baja. La hiponatremia leve es un cotrigger metabólico. El TAC cerebral descarta sangrado o infartos de gran vaso, confirmando el origen sistémico del cuadro.",
+  "q4": "Delirium mixto desencadenado por retención aguda de orina e infección del tracto urinario en el contexto de analgesia con tramadol y postoperatorio de artroplastia de cadera. Presenta además una injuria renal aguda postrenal corregible.",
+  "q5": "Sala básica o cuidados medios. No presenta inestabilidad hemodinámica ni falla ventilatoria. Ingresarlo a UTI agravaría el delirium por privación de sueño, ruido ambiental constante y restricción del acompañamiento familiar.",
+  "q6": "Reposo relativo asistido con movilización en cama. Régimen común asistido con adecuada hidratación oral. Descompresión vesical con sonda Foley a caída libre por 24 a 48 horas. Iniciar ceftriaxona 1 g EV al día por la ITU. Suspender tramadol; dejar paracetamol 1 g cada 8 horas oral. Aplicar paquete no farmacológico: permitir presencia continua de su esposa, colocar reloj de pared y calendario visibles, evitar sujeciones físicas, mantener audífonos o anteojos si los usa. Si presenta agitación con riesgo vital inminente, usar haloperidol 0,5 a 1 mg oral o EV como rescate puntual, nunca benzodiacepinas.",
+  "q7": "Rechazo la indicación de lorazepam. Las benzodiacepinas empeoran el delirium, pueden generar agitación paradójica y triplican el riesgo de caídas. El plan es intentar contención verbal y ambiental con apoyo de su acompañante. Si existe riesgo crítico para su seguridad física o de la prótesis que no cede a medidas ambientales, indico haloperidol 0,5 mg por vía oral o intramuscular, monitorizando el intervalo QT y la respuesta clínica."
+ },
+ "pistas": {
+  "q1": "revisa si antes de la cirugía era autovalente y qué órgano palpable molesta en la pelvis.",
+  "q2": "antes de culpar al cerebro, busca qué líquido lleva horas atrapado.",
+  "q3": "mira el volumen de la orina residual y la función renal previa.",
+  "q4": "integra el hallazgo hipogástrico con el fármaco analgésico que inició hace 48 horas.",
+  "q5": "¿le conviene el ruido y las alarmas de una unidad intensiva a un cerebro confundido?",
+  "q6": "el mejor tratamiento analgésico no siempre viene de un frasco de tramadol.",
+  "q7": "las pastillas para dormir a veces despiertan monstruos en una persona mayor."
+ },
+ "evento": {
+  "cuando": "A las 23:30 del mismo día",
+  "titulo": "Enfermera insiste en administrar lorazepam",
+  "etiqueta": "Agitación nocturna",
+  "valor": "Muy combativo",
+  "pregunta": "¿Aceptas indicar lorazepam? Justifica tu decisión y define la conducta exacta."
+ },
+ "unidad": [
+  "Sala"
+ ],
+ "errores": {
+  "reprueba": [
+   "Indicar benzodiacepinas como sedación de primera línea para el delirium sin privación etílica."
+  ],
+  "mitad": [
+   [
+    "q6",
+    "Prescribir contención física mecánica como primera medida ante la agitación psicomotora."
+   ],
+   [
+    "q2",
+    "Solicitar TAC de cerebro de urgencia antes de evaluar globo vesical, fármacos y causa infecciosa evidente."
+   ]
+  ],
+  "extra": [
+   "Menciona los 4 criterios del CAM (Confusion Assessment Method).",
+   "Utiliza la mnemotecnia PINCHES (Pain, Infection, Nutrition, Constipation, Hydration, Electrolytes, Surgery/Sleep) para causas reversibles.",
+   "Aclara que los antipsicóticos no reducen la duración del delirium ni la mortalidad, solo se usan por seguridad inmediata."
+  ]
+ },
+ "frase": "En el delirium, la mejor intervención suele ser una ventana, un reloj y un familiar.",
+ "fresco": [
+  "CAM positivo: inicio agudo y fluctuante, inatención, y pensamiento o conciencia alterada.",
+  "Las benzodiacepinas prolongan el delirium y elevan el riesgo de caídas y broncoaspiración.",
+  "Revisa siempre retención urinaria, fecaloma y analgésicos opioides recién agregados."
+ ],
+ "repasos": [
+  {
+   "p": "¿Cuáles son los cuatro criterios diagnósticos del CAM y cómo se define positivo?",
+   "r": "Inicio agudo con curso fluctuante e inatención (ambos obligatorios), más pensamiento desorganizado o alteración del nivel de conciencia (al menos uno)."
+  },
+  {
+   "p": "¿En qué única situación clínica está indicado el uso de benzodiacepinas en delirium?",
+   "r": "En el delirium por síndrome de privación de alcohol (delirium tremens) o privación aguda de benzodiacepinas."
+  },
+  {
+   "p": "¿Cuál es la dosis inicial de haloperidol en una persona mayor con agitación refractaria?",
+   "r": "0,5 a 1 mg por vía oral, intramuscular o intravenosa lenta, usando la menor dosis posible y reevaluando."
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "Guía de Práctica Clínica Prevención y Manejo de Delirium en Personas Mayores, Minsal Chile 2017"
+  },
+  {
+   "t": "SIGN 157: Risk reduction and management of delirium, Scottish Intercollegiate Guidelines Network 2019"
+  }
+ ],
+ "id": "delirium-001",
+ "imagen": "box",
+ "origen": "ia"
+}

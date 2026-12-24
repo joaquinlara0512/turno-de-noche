@@ -1,0 +1,317 @@
+{
+ "area": "Reumatología",
+ "tema": "artritis-septica",
+ "titulo": "Artritis séptica",
+ "gancho": "Patricio, 56 años, dice que la pierna le arde como brasa y que el peso de la sábana lo hace llorar desde anoche.",
+ "estado": "febril y adolorido",
+ "paciente": {
+  "nombre": "Patricio",
+  "edad": 56,
+  "peso": 84
+ },
+ "consulta": "Dolor intenso, hinchazón y calor progresivo en la extremidad inferior derecha desde hace 24 horas, asociado a calofríos.",
+ "antecedentes": "Hipertensión en tratamiento con enalapril 10 mg al día. Episodio autolimitado de dolor y eritema en el primer ortejo derecho hace dos años, sin controles posteriores ni fármacos habituales. Niega traumatismo reciente.",
+ "vitales": [
+  [
+   "PA",
+   "134/82",
+   0
+  ],
+  [
+   "FC",
+   "104",
+   1
+  ],
+  [
+   "FR",
+   "18",
+   0
+  ],
+  [
+   "SatO₂",
+   "97%",
+   0
+  ],
+  [
+   "T°",
+   "38,7",
+   1
+  ],
+  [
+   "HGT",
+   "114",
+   0
+  ]
+ ],
+ "examen": "Vigil, sudoroso, quejumbroso por dolor. Rodilla derecha con aumento de volumen evidente, eritema periarticular, choque rotuliano positivo y marcada hipertermia local. Impotencia funcional total para flexoextensión activa y pasiva por dolor. Resto articular sin sinovitis. Sin tofos.",
+ "diferenciales": [
+  {
+   "n": "Artritis séptica",
+   "pro": "monoartritis aguda febril con gran impotencia funcional, taquicardia y fiebre alta.",
+   "contra": "antecedente de podagra previa sugiere artritis por microcristales."
+  },
+  {
+   "n": "Artritis por microcristales (Gota)",
+   "pro": "antecedente de podagra previa, inicio súbito e hiperuricemia potencial.",
+   "contra": "fiebre alta y compromiso sistémico orientan primero a infección; pueden coexistir."
+  },
+  {
+   "n": "Artritis por pirofosfato de calcio (Seudogota)",
+   "pro": "monoartritis aguda que afecta con frecuencia articulaciones grandes como la rodilla.",
+   "contra": "edad menor a la habitual y fiebre elevada."
+  },
+  {
+   "n": "Artritis reactiva",
+   "pro": "monoartritis aguda en extremidades inferiores en adultos.",
+   "contra": "sin antecedente de diarrea, uretritis ni clínica axial previa."
+  }
+ ],
+ "resultados": [
+  [
+   "Leucocitos",
+   "17.200 (89% neutrófilos)",
+   1
+  ],
+  [
+   "Proteína C reactiva",
+   "226",
+   1
+  ],
+  [
+   "VHS",
+   "84",
+   1
+  ],
+  [
+   "Creatinina",
+   "0,9",
+   0
+  ],
+  [
+   "Ácido úrico plasmático",
+   "8,3",
+   1
+  ],
+  [
+   "Líquido sinovial: aspecto",
+   "Turbio y purulento",
+   1
+  ],
+  [
+   "Líquido sinovial: leucocitos",
+   "88.000 (93% PMN)",
+   1
+  ],
+  [
+   "Líquido sinovial: cristales",
+   "Negativo para cristales",
+   0
+  ],
+  [
+   "Líquido sinovial: Gram",
+   "Cocos grampositivos en racimos",
+   1
+  ],
+  [
+   "Hemocultivos (2 frascos)",
+   "En incubación",
+   0
+  ]
+ ],
+ "pauta": {
+  "q1": [
+   [
+    "Define síndrome de monoartritis aguda inflamatoria febril",
+    5
+   ],
+   [
+    "Plantea artritis séptica como primera sospecha y emergencia médica",
+    5
+   ],
+   [
+    "Menciona al menos otros dos diferenciales: gota y pirofosfato",
+    5
+   ],
+   [
+    "Argumenta a favor y en contra de cada diferencial",
+    5
+   ]
+  ],
+  "q2": [
+   [
+    "Indica artrocentesis diagnóstica urgente antes de iniciar antibióticos",
+    5
+   ],
+   [
+    "Solicita estudio del líquido: citoquímico, recuento celular, Gram, cultivo y cristales",
+    4
+   ],
+   [
+    "Solicita hemocultivos, hemograma, PCR, función renal y ácido úrico",
+    3
+   ],
+   [
+    "Manejo sintomático con analgesia EV, régimen cero y reposo mientras llegan exámenes",
+    3
+   ]
+  ],
+  "q3": [
+   [
+    "Líquido purulento con leucocitos sobre 50.000 y predominio PMN compatible con infección",
+    3
+   ],
+   [
+    "Gram muestra cocos grampositivos en racimos: sugiere Staphylococcus aureus",
+    3
+   ],
+   [
+    "Reactantes de fase aguda marcadamente elevados con leucocitosis",
+    2
+   ],
+   [
+    "Ausencia de microcristales aleja gota en este episodio, pese al ácido úrico elevado",
+    2
+   ]
+  ],
+  "q4": [
+   [
+    "Artritis séptica de rodilla derecha por probable Staphylococcus aureus",
+    6
+   ],
+   [
+    "Sin shock ni disfunción orgánica evidente",
+    2
+   ],
+   [
+    "Hiperuricemia asintomática con antecedente de gota intercrítica",
+    2
+   ]
+  ],
+  "q5": [
+   [
+    "Hospitalizar en Sala básica o cuidados medios",
+    3
+   ],
+   [
+    "Requiere tratamiento endovenoso, evaluación traumatológica urgente y reposo estricto",
+    2
+   ]
+  ],
+  "q6": [
+   [
+    "Cefazolina 2 g EV cada 8 horas (o cloxacilina 2 g EV cada 4 horas)",
+    4
+   ],
+   [
+    "Evaluación por Traumatología para lavado y drenaje articular urgente",
+    4
+   ],
+   [
+    "Reposo en cama con extremidad en descarga y analgesia reglada",
+    3
+   ],
+   [
+    "Régimen cero e hidratación parenteral para eventual aseo quirúrgico en pabellón",
+    2
+   ],
+   [
+    "No iniciar alopurinol durante el cuadro infeccioso agudo",
+    2
+   ]
+  ],
+  "q7": [
+   [
+    "Reconoce falla de respuesta o drenaje insuficiente al tercer día",
+    3
+   ],
+   [
+    "Indica reevaluación traumatológica para nuevo lavado articular quirúrgico o artroscópico",
+    4
+   ],
+   [
+    "Ajusta antibiótico según antibiograma definitivo del cultivo",
+    3
+   ]
+  ]
+ },
+ "modelo": {
+  "q1": "Monoartritis aguda febril de rodilla. Mi primera sospecha es artritis séptica, por su gravedad y necesidad de manejo urgente. Diferenciales: crisis de gota (favorecida por historia de podagra previa, pero la fiebre alta obliga a descartar infección), artritis por pirofosfato de calcio y artritis reactiva.",
+  "q2": "Lo prioritario es la artrocentesis de rodilla derecha antes de cualquier antibiótico. En el líquido sinovial solicito citoquímico con recuento de leucocitos, tinción de Gram, cultivo corriente y búsqueda de cristales con luz polarizada. En sangre: hemocultivos x2, hemograma, PCR, VHS, creatinina y electrolitos. Mientras espero resultados: reposo articular, analgesia endovenosa y mantener en régimen cero por eventual cirugía.",
+  "q3": "El líquido sinovial es francamente purulento, con 88.000 leucocitos y 93% de neutrófilos. La tinción de Gram confirma cocos grampositivos en racimos compatibles con Staphylococcus aureus. La ausencia de cristales descarta gota como causa de este episodio, a pesar del ácido úrico plasmático alto. Hay intensa respuesta inflamatoria sistémica.",
+  "q4": "Artritis séptica de rodilla derecha por cocos grampositivos en racimos (probable Staphylococcus aureus sensible a meticilina según comunidad). Hiperuricemia en paciente con probable gota previa no complicada.",
+  "q5": "Hospitalizar en Sala de agudos (o camas medias). Está hemodinámicamente estable sin criterios de shock séptico, pero requiere antibióticos parenterales, vigilancia estricta y drenaje articular urgente.",
+  "q6": "Régimen cero e hidratación parenteral, en preparación para aseo quirúrgico en pabellón. Reposo absoluto en cama con rodilla en posición funcional. Analgesia con paracetamol 1 g cada 8 horas EV más tramadol de rescate. Cefazolina 2 g EV cada 8 horas (o cloxacilina 2 g cada 4 horas EV). Interconsulta urgente a Traumatología para aseo y drenaje articular en pabellón. No iniciar alopurinol.",
+  "q7": "Al tercer día con persistencia de fiebre y derrame a tensión hay fracaso del drenaje inicial. Solicito reevaluación inmediata por Traumatología para nuevo lavado quirúrgico o artroscópico y reviso el antibiograma del cultivo para ajustar la terapia antibiótica."
+ },
+ "pistas": {
+  "q1": "una articulación roja y caliente con fiebre es una emergencia hasta demostrar lo contrario.",
+  "q2": "jamás pongas la aguja del antibiótico antes que la del líquido.",
+  "q3": "mira el recuento leucocitario y la tinción rápida del líquido.",
+  "q4": "combina el germen probable con la articulación comprometida.",
+  "q5": "el paciente no está en shock, pero no puede irse a su casa.",
+  "q6": "el tratamiento de la artritis séptica tiene dos pilares: antibiótico y cirujano.",
+  "q7": "si la articulación se llena de nuevo, la solución vuelve a estar en el pabellón."
+ },
+ "evento": {
+  "cuando": "A las 72 horas del lavado inicial y antibióticos",
+  "titulo": "Persiste fiebre y derrame articular",
+  "etiqueta": "Temperatura y examen articular",
+  "valor": "38,4 °C · a tensión",
+  "pregunta": "¿Cuál es tu conducta diagnóstica y terapéutica frente a esta evolución?"
+ },
+ "unidad": [
+  "Sala",
+  "UTI"
+ ],
+ "errores": {
+  "reprueba": [
+   "Iniciar antibióticos empíricos antes de realizar o intentar la artrocentesis diagnóstica."
+  ],
+  "mitad": [
+   [
+    "q2",
+    "Asumir crisis de gota solo por el antecedente de podagra y no punzar la articulación."
+   ],
+   [
+    "q6",
+    "Omitir la interconsulta a traumatología para drenaje y lavado articular, confiando solo en el antibiótico."
+   ]
+  ],
+  "extra": [
+   "Menciona que la presencia de cristales no excluye por completo una infección coexistente.",
+   "Indica que no se debe iniciar hipouricemiantes durante el episodio agudo.",
+   "Detalla la cobertura empírica orientada a Staphylococcus aureus meticilino-sensible según la epidemiología local chilena."
+  ]
+ },
+ "frase": "Artritis con fiebre se punza de inmediato: el antibiótico espera al frasco.",
+ "fresco": [
+  "Más de 50.000 leucocitos en líquido sinovial es séptico hasta probar lo contrario.",
+  "La artrocentesis siempre va antes de la primera dosis de antibiótico.",
+  "El drenaje articular completo es tan determinante como el antibiótico."
+ ],
+ "repasos": [
+  {
+   "p": "¿Por qué un ácido úrico normal o alto en sangre no confirma ni descarta gota en agudo?",
+   "r": "Durante el estrés agudo el ácido úrico plasmático puede descender o mantenerse, y el diagnóstico definitivo exige ver cristales en el líquido sinovial."
+  },
+  {
+   "p": "¿Cuál es la bacteria más frecuente en artritis séptica del adulto no gonocócica?",
+   "r": "Staphylococcus aureus, responsable de la mayoría de los casos tanto comunitarios como nosocomiales."
+  },
+  {
+   "p": "¿Qué hacer si una artritis séptica sigue con derrame y fiebre tras 48 a 72 horas de aseo quirúrgico?",
+   "r": "Reevaluar por traumatología para nuevo lavado articular quirúrgico y verificar sensibilidad en el antibiograma."
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "BSR guideline for the management of the hot swollen joint in adults 2006"
+  },
+  {
+   "t": "UpToDate: Septic arthritis in adults 2023"
+  }
+ ],
+ "id": "artritis-septica-001",
+ "imagen": "box",
+ "origen": "ia"
+}

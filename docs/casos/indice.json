@@ -69,6 +69,34 @@
    "area": "Hemato-oncología",
    "tema": "compresion-medular",
    "gancho": "Jorge, de 67 años, dice que le duelen las piernas y que «se le durmió la guata hacia abajo». Y hoy no pudo orinar."
+  },
+  {
+   "fecha": "2027-01-03",
+   "id": "artritis-septica-001",
+   "area": "Reumatología",
+   "tema": "artritis-septica",
+   "gancho": "Patricio, 56 años, dice que la pierna le arde como brasa y que el peso de la sábana lo hace llorar desde anoche."
+  },
+  {
+   "fecha": "2027-01-04",
+   "id": "scasest-001",
+   "area": "Cardiología",
+   "tema": "scasest",
+   "gancho": "Gonzalo culpa al frío de la mañana, pero lleva dos horas apretándose el pecho y pálido como papel."
+  },
+  {
+   "fecha": "2027-01-05",
+   "id": "hda-variceal-001",
+   "area": "Gastroenterología",
+   "tema": "hda-variceal",
+   "gancho": "Claudio dice que el vino tinto ya no le sienta bien, pero vomitó medio litro de sangre y se le apagó la tele."
+  },
+  {
+   "fecha": "2027-01-06",
+   "id": "delirium-001",
+   "area": "Geriatría",
+   "tema": "delirium",
+   "gancho": "Víctor dice que las enfermeras le cambiaron la cama de lugar para robarle los zapatos. Anoche estaba impecable."
   }
  ]
 }

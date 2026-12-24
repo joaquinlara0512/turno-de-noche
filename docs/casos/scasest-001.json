@@ -1,0 +1,321 @@
+{
+ "area": "Cardiología",
+ "tema": "scasest",
+ "titulo": "Síndrome coronario agudo sin supradesnivel de ST",
+ "gancho": "Gonzalo culpa al frío de la mañana, pero lleva dos horas apretándose el pecho y pálido como papel.",
+ "estado": "angustiado",
+ "paciente": {
+  "nombre": "Gonzalo",
+  "edad": 63,
+  "peso": 79
+ },
+ "consulta": "Dolor opresivo retroesternal que comenzó en reposo hace dos horas, intensidad 8/10, irradiado a cuello y hombro izquierdo, con náuseas y sudor frío.",
+ "antecedentes": "Hipertensión arterial y dislipidemia en tratamiento irregular con losartán y atorvastatina. Tabaquismo activo con 20 paquetes-año.",
+ "vitales": [
+  [
+   "PA",
+   "152/94",
+   1
+  ],
+  [
+   "FC",
+   "84",
+   0
+  ],
+  [
+   "FR",
+   "17",
+   0
+  ],
+  [
+   "SatO₂",
+   "96%",
+   0
+  ],
+  [
+   "T°",
+   "36,5",
+   0
+  ],
+  [
+   "HGT",
+   "138",
+   0
+  ]
+ ],
+ "examen": "Vigil, orientado, pálido y diaforético, quejumbroso. Yugulares no ingurgitadas a 45°. Ritmo regular en dos tiempos, sin soplos ni R3. Murmullo pulmonar simétrico, sin ruidos agregados. Pulsos periféricos simétricos, sin edemas.",
+ "diferenciales": [
+  {
+   "n": "Infarto agudo al miocardio sin supradesnivel de ST",
+   "pro": "dolor opresivo típico de reposo, cortejo neurovegetativo, tabaquismo y cambios isquémicos con curva enzimática.",
+   "contra": "ausencia de supradesnivel persistente del segmento ST en el trazado inicial."
+  },
+  {
+   "n": "Angina inestable",
+   "pro": "dolor torácico anginoso de reposo y factores de riesgo cardiovascular.",
+   "contra": "la elevación dinámica de troponinas confirma necrosis miocárdica."
+  },
+  {
+   "n": "Disección aórtica aguda",
+   "pro": "dolor torácico de inicio súbito e intensidad severa en paciente hipertenso.",
+   "contra": "dolor opresivo no desgarrante, pulsos simétricos en las cuatro extremidades y sin soplo aórtico."
+  },
+  {
+   "n": "Tromboembolismo pulmonar",
+   "pro": "inicio brusco de dolor torácico con sudoración.",
+   "contra": "sin tope pleurítico, sin disnea ni taquipnea, hemodinamia estable y saturación normal."
+  },
+  {
+   "n": "Pericarditis aguda",
+   "pro": "dolor precordial en hombre adulto.",
+   "contra": "no varía con la respiración ni la postura, sin frote pericárdico y sin supradesnivel cóncavo difuso de ST."
+  }
+ ],
+ "resultados": [
+  [
+   "ECG de ingreso",
+   "Ritmo sinusal, infradesnivel de ST de 1,5 mm en V4-V6 e inversión de onda T en DI y aVL",
+   1
+  ],
+  [
+   "Troponina T us al ingreso",
+   "38 ng/L (corte normal < 14)",
+   1
+  ],
+  [
+   "Troponina T us a las 2 horas",
+   "96 ng/L (ascenso significativo)",
+   1
+  ],
+  [
+   "Creatinina",
+   "0,88 mg/dL",
+   0
+  ],
+  [
+   "BUN",
+   "16 mg/dL",
+   0
+  ],
+  [
+   "Potasio",
+   "4,2 mEq/L",
+   0
+  ],
+  [
+   "Hemoglobina",
+   "14,5 g/dL",
+   0
+  ],
+  [
+   "Plaquetas",
+   "230.000 /uL",
+   0
+  ],
+  [
+   "Radiografía de tórax",
+   "Silueta cardíaca normal, mediastino no ensanchado, campos pulmonares limpios",
+   0
+  ]
+ ],
+ "pauta": {
+  "q1": [
+   [
+    "Identifica síndrome coronario agudo o dolor torácico de origen coronario",
+    5
+   ],
+   [
+    "Plantea infarto agudo al miocardio sin supradesnivel de ST como primera sospecha",
+    5
+   ],
+   [
+    "Menciona al menos otros dos diferenciales: angina inestable, disección aórtica, TEP o pericarditis",
+    5
+   ],
+   [
+    "Entrega fundamentos clínicos a favor y en contra de las alternativas",
+    5
+   ]
+  ],
+  "q2": [
+   [
+    "Solicita ECG de 12 derivaciones antes de 10 minutos desde el ingreso",
+    4
+   ],
+   [
+    "Pide troponinas ultrasensibles seriadas con protocolo validado (0-1 h o 0-2 h)",
+    3
+   ],
+   [
+    "Solicita exámenes generales: función renal, electrolitos, hemograma, coagulación y radiografía de tórax",
+    3
+   ],
+   [
+    "Indica reposo absoluto, monitorización continua y vía venosa periférica",
+    3
+   ],
+   [
+    "Administra aspirina 250 a 300 mg masticada y analgesia mientras espera resultados",
+    2
+   ]
+  ],
+  "q3": [
+   [
+    "Reconoce isquemia miocárdica activa por infradesnivel de ST anterolateral",
+    3
+   ],
+   [
+    "Interpreta curva de troponinas en ascenso como necrosis miocárdica aguda",
+    3
+   ],
+   [
+    "Constata función renal normal para uso de contraste endovenoso y fármacos",
+    2
+   ],
+   [
+    "Valora radiografía que descarta ensanchamiento mediastínico y congestión pulmonar",
+    2
+   ]
+  ],
+  "q4": [
+   [
+    "Diagnóstico de Infarto agudo al miocardio sin supradesnivel de ST",
+    5
+   ],
+   [
+    "Estratifica como alto riesgo isquémico (troponinas elevadas, cambios del ST o GRACE mayor a 140)",
+    3
+   ],
+   [
+    "Clasifica en Killip y Kimball I por ausencia de signos clínicos de falla cardíaca",
+    2
+   ]
+  ],
+  "q5": [
+   [
+    "Indica hospitalización en UTI o Unidad Coronaria",
+    3
+   ],
+   [
+    "Fundamenta por alto riesgo isquémico, monitorización continua de arritmias y coronariografía invasiva",
+    2
+   ]
+  ],
+  "q6": [
+   [
+    "Reposo absoluto, régimen cero por eventual pabellón y no aportar oxígeno si SatO₂ es mayor a 90%",
+    2
+   ],
+   [
+    "Aspirina 100 mg al día vía oral tras la dosis de carga inicial",
+    2
+   ],
+   [
+    "Segundo antiagregante plaquetario: ticagrelor 180 mg carga o clopidogrel 300 mg carga",
+    3
+   ],
+   [
+    "Anticoagulación parenteral: enoxaparina 1 mg/kg cada 12 horas subcutánea",
+    3
+   ],
+   [
+    "Atorvastatina 80 mg al día y betabloqueador precoz por vía oral si la hemodinamia es estable",
+    2
+   ],
+   [
+    "Programa estudio invasivo con coronariografía dentro de las primeras 24 horas",
+    3
+   ]
+  ],
+  "q7": [
+   [
+    "Reconoce transición a muy alto riesgo por dolor torácico refractario e inestabilidad hemodinámica",
+    5
+   ],
+   [
+    "Indica coronariografía invasiva urgente e inmediata dentro de 2 horas",
+    5
+   ]
+  ]
+ },
+ "modelo": {
+  "q1": "Síndrome coronario agudo. Mi principal sospecha es un infarto agudo al miocardio sin supradesnivel de ST por dolor retroesternal opresivo, irradiado y neurovegetativo en paciente con factores de riesgo cardiovascular mayores. Diferenciales: angina inestable (clínica idéntica pero sin necrosis bioquímica), disección aórtica (dolor desgarrante con pulsos asimétricos, ausentes acá) y TEP (asocia taquipnea y disnea súbita, no presentes).",
+  "q2": "ECG de 12 derivaciones en menos de 10 minutos y troponinas ultrasensibles seriadas a las 0 y 2 horas. Pido función renal, electrolitos, hemograma, coagulación y radiografía de tórax. Mientras espero: reposo absoluto en cama, monitor continuo, vía periférica, aspirina 250 mg masticada y analgesia con nitroglicerina sublingual si la presión lo permite.",
+  "q3": "El ECG demuestra isquemia miocárdica subendocárdica con infradesnivel de ST anterolateral. Las troponinas confirman daño miocárdico agudo con delta positivo significativo. Función renal y electrolitos normales permiten usar contraste y fármacos con seguridad. Radiografía descarta signos de disección aórtica o congestión pulmonar.",
+  "q4": "Infarto agudo al miocardio sin supradesnivel de ST, Killip I, estratificado en alto riesgo cardiovascular por elevación de troponinas y cambios electrocardiográficos dinámicos.",
+  "q5": "UTI o Unidad Coronaria. Requiere monitorización electrocardiográfica estricta por riesgo de arritmias ventriculares graves, vigilancia hemodinámica y preparación para angiografía coronaria invasiva precoz.",
+  "q6": "Reposo absoluto, régimen cero y sin oxígeno pues satura 96%. Continuar aspirina 100 mg al día; asociar carga de ticagrelor 180 mg vía oral; enoxaparina 1 mg/kg cada 12 horas subcutánea; atorvastatina 80 mg al día y bisoprolol oral. Coronariografía invasiva planificada dentro de las primeras 24 horas.",
+  "q7": "Gonzalo evolucionó a la categoría de muy alto riesgo por angina refractaria persistente y caída de la presión arterial. Corresponde suspender vasodilatadores, estabilizar con volumen y trasladar de inmediato a pabellón de hemodinamia para coronariografía urgente antes de 2 horas."
+ },
+ "pistas": {
+  "q1": "un dolor de pecho opresivo de reposo con diaforesis en un hipertenso fumador orienta directo al árbol coronario.",
+  "q2": "tienes diez minutos para registrar la actividad eléctrica y una pastilla clave para masticar de inmediato.",
+  "q3": "revisa la cinética enzimática entre las dos muestras y fíjate en las derivaciones precordiales.",
+  "q4": "establece el tipo de infarto, descarta congestión pulmonar y asigna la categoría de riesgo.",
+  "q5": "un corazón isquémico inestable requiere monitorización continua de arritmias antes del pabellón.",
+  "q6": "indica doble antiagregación, anticoagulación terapéutica y define el plazo máximo para la coronariografía.",
+  "q7": "si el dolor persiste y la presión arterial se desploma, la ventana de 24 horas ya no sirve."
+ },
+ "evento": {
+  "cuando": "A las tres horas del ingreso a la unidad",
+  "titulo": "Angina refractaria con caída de presión",
+  "etiqueta": "Presión arterial y pulso",
+  "valor": "86/54 · 98 lpm",
+  "pregunta": "Gonzalo refiere dolor 9/10 que no cede a nitratos y su presión arterial cae. ¿A qué categoría de riesgo pasa y qué conducta invasiva urgente debes coordinar?"
+ },
+ "unidad": [
+  "UTI",
+  "UCI"
+ ],
+ "errores": {
+  "reprueba": [
+   "Indicar trombolisis intravenosa en un infarto sin supradesnivel de ST."
+  ],
+  "mitad": [
+   [
+    "q6",
+    "Indicar oxigenoterapia suplementaria en un paciente con saturación arterial mayor a 90%."
+   ],
+   [
+    "q6",
+    "Programar la coronariografía invasiva más allá de las 24 horas en un paciente de alto riesgo."
+   ]
+  ],
+  "extra": [
+   "Calcula y fundamenta con score GRACE o TIMI.",
+   "Recuerda que el infarto al miocardio cuenta con Garantía Explícita en Salud (GES).",
+   "Menciona que la estrategia invasiva inmediata (< 2 h) se reserva para criterios de muy alto riesgo."
+  ]
+ },
+ "frase": "Troponina en ascenso e infra ST: doble antiagregación, anticoagulación y coronariografía en 24 horas.",
+ "fresco": [
+  "La trombolisis está contraindicada en el SCA sin supradesnivel de ST.",
+  "Oxígeno suplementario solo si la SatO₂ cae bajo 90% o hay hipoxemia.",
+  "Alto riesgo por enzimas o ECG exige coronariografía dentro de 24 horas."
+ ],
+ "repasos": [
+  {
+   "p": "¿Cuál es el plazo máximo para realizar coronariografía en un SCASEST de alto riesgo?",
+   "r": "Dentro de las primeras 24 horas desde el ingreso hospitalario."
+  },
+  {
+   "p": "¿Qué criterios clasifican a un SCASEST como de muy alto riesgo para coronariografía inmediata en menos de 2 horas?",
+   "r": "Inestabilidad hemodinámica, shock cardiogénico, dolor torácico refractario a tratamiento médico, arritmias ventriculares malignas o insuficiencia cardíaca aguda."
+  },
+  {
+   "p": "¿Por qué está contraindicada la fibrinolisis en el infarto sin supradesnivel de ST?",
+   "r": "Porque no confiere beneficio en oclusiones coronarias parciales y aumenta de forma significativa el riesgo de sangrado grave y mortalidad."
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "Guía ESC para el manejo de los síndromes coronarios agudos, 2023"
+  },
+  {
+   "t": "Guía Clínica Minsal: Infarto agudo del miocardio con y sin supradesnivel de ST, 2017"
+  }
+ ],
+ "id": "scasest-001",
+ "imagen": "box",
+ "origen": "ia"
+}
