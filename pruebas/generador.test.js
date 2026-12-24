@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { AREAS, PREGUNTAS, revisarCaso } from '../docs/motor.js';
 import { TEMAS, proximoTema } from '../generador/temas.mjs';
-import { ajustarPuntos, gasesCalzan, problemas, problemasGuardia } from '../generador/revision.mjs';
+import { ajustarPuntos, gasesCalzan, problemas, problemasGuardia, unidades } from '../generador/revision.mjs';
 import { crear, hoyChile } from '../generador/generar.mjs';
 const R = new URL('../docs/casos/', import.meta.url), lee = (f) => JSON.parse(readFileSync(new URL(f, R)));
 const casos = readdirSync(R).filter((f) => !['indice.json', 'guardia.json'].includes(f)).map(lee);
@@ -40,3 +40,7 @@ test('solo acepta lo que pasa la última revisión', async () => {
   let n = 0; assert.ok(await crear('', id, bien, pedir, async () => ({ problemas: n++ ? [] : [{ grave: true, que: 'dosis' }] }))); assert.equal(n, 2);
 });
 test('la fecha es la de Chile', () => { assert.equal(hoyChile(new Date('2026-12-25T02:00:00Z')), '2026-12-24'); });
+test('traduce los nombres de unidad que inventa la IA', () => {
+  assert.deepEqual(unidades(['UTI', 'Sala de Cuidados Medios']), ['UTI']); assert.deepEqual(unidades('Unidad de Cuidados Intensivos (UCI)'), ['UCI']);
+  assert.deepEqual(unidades(['Sala básica', 'Intermedio']), ['Sala', 'UTI']); assert.deepEqual(unidades(['Sala de Medicina Interna']), ['Sala']); assert.deepEqual(unidades(undefined), []);
+});

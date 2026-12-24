@@ -10,7 +10,7 @@ export async function pedirJSON(sistema, texto) {
           method: 'POST', signal: AbortSignal.timeout(240000), headers: { 'content-type': 'application/json', 'x-goog-api-key': process.env.GEMINI_API_KEY },
           body: JSON.stringify({ system_instruction: { parts: [{ text: sistema }] }, contents: [{ role: 'user', parts: [{ text: texto }] }], generationConfig: { responseMimeType: 'application/json', maxOutputTokens: 32000 } }),
         });
-        if (!r.ok) throw Object.assign(new Error((await r.text()).slice(0, 600)), { estado: r.status });
+        if (!r.ok) throw Object.assign(new Error((await r.text()).slice(0, 4000)), { estado: r.status });
         const s = ((await r.json()).candidates?.[0]?.content?.parts || []).filter((p) => !p.thought).map((p) => p.text || '').join('');
         const j = JSON.parse(s.slice(s.indexOf('{'), s.lastIndexOf('}') + 1));
         await dormir(8000);

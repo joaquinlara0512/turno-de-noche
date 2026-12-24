@@ -17,6 +17,11 @@ export function ajustarPuntos(c) {
   }
   return c;
 }
+/* La IA escribe «Unidad de Tratamiento Intermedio» o «Cuidados medios»: el juego solo ofrece Sala, UTI y UCI. */
+export function unidades(u) {
+  const cual = (x) => { const t = plano(x); return /\buci\b|cuidados? intensiv/.test(t) ? 'UCI' : /\buti\b|intermedi|cuidados? medio|tratamiento intensiv|coronaria|monitor/.test(t) ? 'UTI' : /sala|piso|basic|hospitaliza|medicina/.test(t) ? 'Sala' : null; };
+  return [...new Set((Array.isArray(u) ? u : [u]).map((x) => cual(x ?? '')).filter(Boolean))].slice(0, 2);
+}
 /* Henderson-Hasselbalch: los gases inventados deben calzar entre sí. */
 export function gasesCalzan(texto) {
   const t = String(texto).replace(/₂/g, '2').replace(/₃/g, '3'), de = (r) => { const m = t.match(r); return m && num(m[1]); };

@@ -2,15 +2,15 @@
  "area": "Cardiología",
  "tema": "ic-descompensada",
  "titulo": "Insuficiencia cardíaca descompensada",
- "gancho": "Raúl, de 71 años, abusó de las empanadas saladas en el fin de semana. Hoy siente que se ahoga si se acuesta plano.",
- "estado": "disneico y ortopneico",
+ "gancho": "Raúl, 71 años, celebró con empanadas y se olvidó de sus remedios. Anoche durmió sentado.",
+ "estado": "con ahogo",
  "paciente": {
   "nombre": "Raúl",
   "edad": 71,
   "peso": 82
  },
- "consulta": "Tres días de ahogo progresivo que hoy se presenta ante mínimos esfuerzos, acompañado de incapacidad para acostarse horizontalmente y aumento de volumen en ambas piernas.",
- "antecedentes": "Hipertensión arterial e infarto de miocardio previo con función sistólica reducida (FEVI 30%). Toma enalapril 10 mg cada 12 horas, carvedilol 12,5 mg cada 12 horas, espironolactona 25 mg al día y furosemida 40 mg al día. Suspendió medicamentos hace 3 días y realizó consumo excesivo de sal.",
+ "consulta": "Tres días de ahogo progresivo. Hoy aparece con mínimos esfuerzos, no puede acostarse plano y se le hincharon ambas piernas.",
+ "antecedentes": "Hipertensión e infarto previo, con FEVI de 30%. Usa enalapril 10 mg cada 12 horas, carvedilol 12,5 mg cada 12 horas, espironolactona 25 mg y furosemida 40 mg al día. Hace 3 días dejó todos los remedios. Nunca fumó.",
  "vitales": [
   [
    "PA",
@@ -43,27 +43,27 @@
    0
   ]
  ],
- "examen": "Paciente en distrés respiratorio, angustiado, sentado a 90°. Ingurgitación yugular a 45° y reflujo hepatoyugular positivo. Pulmones con crépitos húmedos bilaterales que se extienden hasta tercios medios. Cardíaco: ruidos rítmicos, galope por R3, soplo holosistólico II/VI en foco mitral. Extremidades inferiores con edema simétrico +++/++++ hasta rodillas, con fóvea. Piel tibia y llene capilar de 1,5 segundos.",
+ "examen": "Angustiado, sentado, con trabajo respiratorio. Yugulares ingurgitadas a 45°. Crépitos bilaterales hasta los tercios medios. Galope por R3 y soplo holosistólico suave en foco mitral. Edema con fóvea hasta las rodillas. Piel tibia, llene capilar de 1,5 segundos.",
  "diferenciales": [
   {
-   "n": "Insuficiencia cardíaca descompensada (Perfil B / Caliente y Húmedo)",
+   "n": "Insuficiencia cardíaca descompensada, perfil B (caliente y húmedo)",
    "pro": "ortopnea, edema bilateral, R3, ingurgitación yugular, crépitos bilaterales, transgresión alimentaria y abandono de fármacos.",
-   "contra": "ninguna relevante en este cuadro clínico."
+   "contra": "nada importante."
   },
   {
    "n": "Exacerbación de EPOC",
    "pro": "disnea aguda y taquipnea en paciente adulto mayor.",
-   "contra": "edema bilateral masivo, R3, ingurgitación yugular y ausencia de sibilancias o historia de tabaco."
+   "contra": "nunca fumó, no hay sibilancias, y sí R3, edema e ingurgitación yugular."
   },
   {
    "n": "Neumonía adquirida en la comunidad",
    "pro": "disnea y crepitaciones pulmonares.",
-   "contra": "afebril, crépitos bilaterales simétricos, sin soplo tubario ni expectoración mucopurulenta."
+   "contra": "sin fiebre ni desgarro purulento, y los crépitos son bilaterales y simétricos."
   },
   {
    "n": "Tromboembolismo pulmonar",
    "pro": "disnea de inicio agudo/subagudo y taquipnea.",
-   "contra": "edema simétrico en ambas extremidades y signos francos de sobrecarga hídrica sistémica e izquierda."
+   "contra": "edema simétrico y signos claros de congestión pulmonar y sistémica."
   }
  ],
  "resultados": [
@@ -184,7 +184,7 @@
   ],
   "q5": [
    [
-    "Elige UTI o Sala de Cuidados Medios",
+    "UTI o unidad con monitor",
     3
    ],
    [
@@ -194,105 +194,108 @@
   ],
   "q6": [
    [
-    "Indica reposo semisentado y régimen hiposódico con restricción hídrica a 1,5 L/día",
+    "Oxígeno con meta sobre 90%, y ventilación no invasiva si persiste el trabajo respiratorio",
+    3
+   ],
+   [
+    "Furosemida EV en bolo, 40 a 80 mg (igual o doble de su dosis oral)",
+    5
+   ],
+   [
+    "Mantiene o retoma el betabloqueador, porque está bien perfundido",
     2
    ],
    [
-    "Prescribe furosemida EV: 40 a 80 mg en bolo inicial (igual o doble de dosis habitual)",
-    4
-   ],
-   [
-    "Mantiene betabloqueador (carvedilol) por encontrarse bien perfundido (perfil caliente)",
+    "Control de diuresis horaria, peso, presión, función renal y potasio",
     3
    ],
    [
-    "Establece control de diuresis horaria y meta de balance hídrico negativo",
-    3
-   ],
-   [
-    "Planifica optimización a cuádruple terapia al alta (ARNI, BB, MRA, iSGLT2)",
-    3
+    "Régimen hiposódico, y plan de retomar y optimizar sus fármacos antes del alta",
+    2
    ]
   ],
   "q7": [
    [
-    "Reconoce resistencia a diuréticos o respuesta insuficiente inicial",
+    "Reconoce respuesta insuficiente al diurético: menos de 100 mL por hora",
     3
    ],
    [
-    "Aumenta la dosis de furosemida EV al doble del bolo inicial",
+    "Duplica la dosis de furosemida EV",
     4
    ],
    [
-    "Plantea bloqueo tubular secuencial agregando una tiazida (ej. hidroclorotiazida)",
-    3
+    "Si no basta, agrega una tiazida para bloqueo secuencial",
+    2
+   ],
+   [
+    "Revisa perfusión y soporte ventilatorio, porque sigue hipoxémico",
+    1
    ]
   ]
  },
  "modelo": {
-  "q1": "Raúl presenta un síndrome congestivo sobrecargado e insuficiencia respiratoria. La sospecha principal es una insuficiencia cardíaca descompensada desencadenada por abandono de fármacos y exceso de sodio. Diferenciales: neumonía (sin fiebre ni foco consolidated), TEP (sin dolor pleurítico ni asimetría de extremidades) y exacerbación de EPOC (sin sibilancias ni antecedente tabáquico).",
-  "q2": "Solicito NT-proBNP, radiografía de tórax, ECG, troponina, función renal, electrolitos y gases arteriales. Mientras llegan los exámenes: posicionamiento semisentado a 90°, oxigenoterapia por mascarilla para lograr SatO₂ > 90%, canalización de vía venosa periférica y monitorización continua.",
-  "q3": "El NT-proBNP de 6.800 pg/mL y la Rx de tórax confirman el edema pulmonar de origen cardíaco. Los gases muestran insuficiencia respiratoria hipoxémica (pO₂ 54 mmHg). Creatinina de 1,5 y BUN de 42 indican disfunción renal aguda tipo 1 (congestiva/prerrenal). ECG y troponina descartan un síndrome coronario agudo gatillante.",
-  "q4": "Insuficiencia cardíaca descompensada, perfil hemodinámico B (Caliente y Húmedo), desencadenada por abandono de tratamiento y transgresión alimentaria. Insuficiencia respiratoria aguda hipoxémica.",
-  "q5": "UTI o Cuidados Medios. Justificado por la insuficiencia respiratoria hipoxémica, requerimiento de oxigenoterapia y la necesidad de monitorizar la diuresis horaria para titular diuréticos endovenosos.",
-  "q6": "Reposo semisentado, régimen estricto sin sal e hídrico restringido a 1,5 L/día. Furosemida 40 a 80 mg EV en bolo inicial. Mantener carvedilol dada la buena perfusión distal (perfil caliente). Balance hídrico estricto con meta negativa. Al alta, proyectar el inicio de cuádruple terapia: traslape de enalapril a sacubitril/valsartán, mantener carvedilol y espironolactona, e iniciar dapagliflozina o empagliflozina.",
-  "q7": "Se trata de oliguria por resistencia inicial a diuréticos. La conducta consiste en duplicar la dosis de furosemida EV y, si la respuesta sigue siendo insatisfactoria, asociar hidroclorotiazida 25 a 50 mg vía oral para lograr bloqueo tubular secuencial."
+  "q1": "Síndrome congestivo con insuficiencia respiratoria aguda. Primero insuficiencia cardíaca descompensada, por abandono de fármacos y exceso de sal. Diferenciales: neumonía (sin fiebre ni foco), TEP (edema simétrico y congestión franca) y EPOC exacerbado (nunca fumó, sin sibilancias).",
+  "q2": "NT-proBNP, radiografía de tórax, ECG, troponina, función renal, electrolitos y gases. Mientras llegan: sentado, monitor, oxígeno para saturar sobre 90%, vía venosa y furosemida EV sin esperar el resultado.",
+  "q3": "NT-proBNP alto y radiografía con congestión: origen cardíaco. Gases con hipoxemia e hiperventilación. Creatinina y BUN elevados por congestión y bajo flujo renal. ECG y troponina sin evento coronario agudo.",
+  "q4": "Insuficiencia cardíaca con FEVI reducida descompensada, perfil B, caliente y húmedo, por abandono de fármacos y exceso de sal. Insuficiencia respiratoria aguda hipoxémica. Deterioro renal leve por congestión.",
+  "q5": "UTI: está hipoxémico y necesita monitor, control de diuresis hora a hora y posible ventilación no invasiva.",
+  "q6": "Reposo semisentado y régimen hiposódico. Oxígeno para saturar sobre 90%, y ventilación no invasiva si sigue con trabajo respiratorio. Furosemida 40 a 80 mg EV en bolo. Retomar carvedilol, porque está bien perfundido. Diuresis horaria, peso diario, función renal y potasio. Tromboprofilaxis. Antes del alta, completar los cuatro pilares: iniciar un iSGLT2 y, si se cambia enalapril por sacubitril/valsartán, dejar 36 horas sin enalapril.",
+  "q7": "Orinó menos de 100 mL por hora: respuesta insuficiente. Se duplica la furosemida EV y se controla diuresis o sodio urinario. Si no alcanza, se agrega una tiazida, vigilando sodio, potasio y función renal. Como sigue hipoxémico, se revisa la perfusión y se plantea ventilación no invasiva."
  },
  "pistas": {
-  "q1": "Revisa los antecedentes de la dieta y el uso incompleto de los remedios.",
+  "q1": "pregúntate qué dejó de tomar y qué comió de más.",
   "q2": "Asegura primero la oxigenación y el acceso venoso antes de mirar los exámenes.",
-  "q3": "El marcador biológico natriurético es determinante para confirmar la etiología pulmonar.",
+  "q3": "un examen de sangre y una placa te dicen de dónde viene el agua.",
   "q4": "Evalúa la temperatura de la piel para clasificar la letra del perfil hemodinámico.",
   "q5": "Necesitas un recinto con capacidad para medir la diuresis hora a hora.",
   "q6": "Si el paciente está caliente y bien perfundido, no debes retirar el betabloqueador.",
   "q7": "Si un solo segmento del túbulo renal no responde, combina mecanismos de acción diurética."
  },
  "evento": {
-  "cuando": "A las 4 horas del bolo diurético",
-  "titulo": "Raúl orinó 70 mL en 4h y sigue disneico",
-  "etiqueta": "Diuresis y SatO₂",
-  "valor": "70 mL/4h · SatO₂ 89%",
-  "pregunta": "¿Cuál es el diagnóstico funcional renal y la conducta diurética a seguir?"
+  "cuando": "Cuatro horas después del bolo de furosemida",
+  "titulo": "Raúl casi no ha orinado",
+  "etiqueta": "Diuresis en 4 horas. SatO₂ 89%",
+  "valor": "70 mL",
+  "pregunta": "¿Cómo interpretas esta respuesta y qué haces ahora?"
  },
  "unidad": [
   "UTI",
-  "Sala de Cuidados Medios"
+  "UCI"
  ],
  "errores": {
   "reprueba": [
-   "Administrar bolos de suero fisiológico para corregir la elevación de creatinina en un paciente con edema agudo de pulmón.",
-   "Suspender el betabloqueador en un paciente con perfil B (caliente y húmedo) sin signos de shock o hipoperfusión."
+   "Dar volumen EV para mejorar la creatinina en un paciente con edema pulmonar."
   ],
   "mitad": [
    [
     "q6",
-    "Indicar furosemida por vía oral en vez de endovenosa durante la fase de descompensación aguda."
+    "Indicar furosemida oral en vez de endovenosa."
    ],
    [
     "q6",
-    "Omitir la restricción hídrica y de sodio en las indicaciones iniciales de ingreso."
+    "Suspender el betabloqueador sin shock ni mala perfusión."
    ]
   ],
   "extra": [
-   "Evaluar el sodio urinario a las 2 horas de la primera dosis de furosemida EV (meta > 50-70 mEq/L).",
-   "Explicar el momento adecuado para el traslape de iECA a sacubitril/valsartán (ARNI) previo al alta.",
-   "Describir el concepto de bloqueo tubular secuencial utilizando diuréticos tiazídicos."
+   "Mide sodio urinario a las 2 horas de la furosemida, con meta sobre 50 a 70.",
+   "Recuerda dejar 36 horas entre enalapril y sacubitril/valsartán.",
+   "Explica el bloqueo secuencial del nefrón con tiazidas."
   ]
  },
- "frase": "Perfil B caliente y húmedo: descongestionar con diurético EV y mantener el betabloqueador.",
+ "frase": "Caliente y húmedo: sácale agua, no el betabloqueador.",
  "fresco": [
-  "Perfil B: caliente y húmedo. Diuréticos EV como pilar y mantener betabloqueador.",
-  "Dosis inicial furosemida EV: igual o el doble de la dosis oral habitual.",
-  "Cuádruple terapia al alta: ARNI/iECA, betabloqueador, MRA e iSGLT2."
+  "Furosemida EV: igual o doble de su dosis oral diaria.",
+  "Menos de 100 mL por hora: duplica la furosemida.",
+  "De enalapril a sacubitril/valsartán: 36 horas de pausa."
  ],
  "repasos": [
   {
-   "p": "¿Cuál es la dosis inicial recomendada de furosemida EV en una descompensación de IC?",
-   "r": "Una dosis equivalente a la dosis oral previa o de 1 a 2 veces dicha dosis administrada por vía endovenosa."
+   "p": "¿Con cuánta furosemida EV partes en alguien que ya usa 40 mg orales?",
+   "r": "Entre 40 y 80 mg EV: igual o el doble de su dosis oral diaria. Después se ajusta según la diuresis."
   },
   {
    "p": "¿Por qué no se debe suspender el betabloqueador en el perfil hemodinámico B?",
-   "r": "Porque suspenderlo aumenta la mortalidad y la perfusión está conservada; solo se retira si hay shock o hipoperfusión (perfil C o L)."
+   "r": "Porque está bien perfundido y suspenderlo empeora el pronóstico. Se reduce o suspende si hay shock o mala perfusión."
   },
   {
    "p": "¿Cuáles son los 4 pilares farmacológicos que reducen la mortalidad en IC con FEVI reducida?",
@@ -301,10 +304,11 @@
  ],
  "fuentes": [
   {
-   "t": "Guía ESC 2021 sobre el diagnóstico y tratamiento de la insuficiencia cardíaca aguda y crónica"
+   "t": "Revisión 2024 de diuresis guiada, con algoritmo ESC 2021",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11455821/"
   },
   {
-   "t": "Guía AHA/ACC/HFSA 2022 para el manejo de la insuficiencia cardíaca"
+   "t": "Guía AHA/ACC/HFSA 2022 de insuficiencia cardíaca"
   }
  ],
  "id": "ic-descompensada-001",

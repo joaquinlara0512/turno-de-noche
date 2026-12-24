@@ -3,7 +3,7 @@ import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { sumaDias } from '../docs/motor.js';
 import { proximoTema } from './temas.mjs';
-import { ajustarPuntos, problemas, problemasGuardia } from './revision.mjs';
+import { ajustarPuntos, problemas, problemasGuardia, unidades } from './revision.mjs';
 import { hayClave, pedirJSON } from './gemini.mjs';
 const RESERVA = 14, POR_CORRIDA = 4, GUARDIAS = 60;
 const CARPETA = process.env.CASOS_DIR || fileURLToPath(new URL('../docs/casos/', import.meta.url));
@@ -12,7 +12,7 @@ export const hoyChile = (d = new Date()) => new Intl.DateTimeFormat('en-CA', { t
 
 const AUTOR = `Escribes casos clínicos ficticios para un examen oral de Medicina Interna en Chile, dirigido a estudiantes que entran al internado. Eres un internista docente, preciso y actualizado.
 Reglas clínicas: sigue guías vigentes (chilenas del Minsal cuando existan, y las internacionales de referencia). Dosis, metas y tiempos exactos. Si una conducta depende de un dato, entrega ese dato. Todos los números deben ser coherentes entre sí: gases, anión gap, función renal, signos vitales y evolución. Si no estás seguro de una cifra, no la incluyas.
-Reglas de texto: español de Chile, tuteo, frases cortas y completas. Sin rayas largas, sin enlaces. Coma decimal. El paciente es inventado; no copies casos publicados. No uses opciones múltiples.
+Reglas de texto: español de Chile, tuteo, frases cortas y completas. Sin rayas largas, sin enlaces. Coma decimal. Di shock, no choque; desgarro, no esputo. Antecedentes no debe nombrar la enfermedad que se busca. El paciente es inventado; no copies casos publicados. No uses opciones múltiples.
 Responde solo JSON.`;
 const FORMATO = `Mismas claves que el ejemplo, con estas exigencias:
 - titulo: el diagnóstico. gancho: lo que dice el doctor para presentar al paciente, irónico y breve, máximo 130 letras, SIN revelar el diagnóstico. Tampoco lo reveles en consulta, antecedentes ni examen.
@@ -21,13 +21,13 @@ const FORMATO = `Mismas claves que el ejemplo, con estas exigencias:
 - diferenciales: 4 o 5, el diagnóstico correcto primero, cada uno con lo que va a favor (pro) y en contra (contra).
 - pauta: criterios cortos y comprobables, [texto, puntos]. Suman: q1 20, q2 15, q3 10, q4 10, q5 5, q6 15, q7 10. q1 siempre exige síndrome, primera sospecha fundamentada, al menos otros dos diferenciales y argumentos a favor o en contra. q2 incluye qué hacer mientras llegan los exámenes. q5 es la unidad (Sala, UTI o UCI) y su motivo. q6 son indicaciones: reposo, régimen, control, oxígeno, fármacos con dosis, qué suspender. q7 responde al evento.
 - modelo: respuesta ideal de cada pregunta, breve. pistas: una por pregunta, sin dar la respuesta.
-- evento: una complicación o decisión posterior plausible. cuando, titulo (máximo 42 letras), etiqueta, valor (máximo 20 letras) y pregunta.
-- unidad: lista, primero la mejor.
-- errores.reprueba: 1 o 2 errores que ponen en riesgo la vida. errores.mitad: 1 o 2 [pregunta, texto]. errores.extra: 3 puntos extra (score, matiz, GES).
+- evento: una complicación o decisión posterior plausible. cuando (cuánto tiempo después), titulo (qué le pasa al paciente, máximo 6 palabras), etiqueta (qué se midió), valor (máximo 20 letras) y pregunta.
+- unidad: lista de 1 o 2, solo con estas palabras exactas: "Sala", "UTI" o "UCI". Primero la mejor.
+- errores.reprueba: 1 error que inequívocamente pone en riesgo la vida; lo discutible va en mitad. errores.mitad: 1 o 2 [pregunta, texto]. errores.extra: 3 puntos extra (score, matiz, GES).
 - frase: una regla memorable. fresco: exactamente 3 datos útiles para el internado, máximo 85 letras cada uno. repasos: 3 preguntas orales {p, r} sobre el tema.
 - fuentes: 2 guías reales y vigentes, solo {t: nombre y año}.`;
 const REVISOR = `Eres un internista senior que revisa casos de examen antes de publicarlos. Buscas errores que perjudiquen a quien estudia. Sé estricto con lo clínico y no reclames por estilo. Responde solo JSON.`;
-const revisar = (x) => pedirJSON(REVISOR, `Revisa este material para el internado en Chile. Verifica una por una: dosis, vía y frecuencia ajustadas al peso y la función renal; metas y tiempos; contraindicaciones; coherencia entre historia, examen, resultados y diagnóstico; cálculos (gases, anión gap, scores, dosis totales); que la pauta y las respuestas modelo digan lo mismo; que lo marcado como error que reprueba de verdad lo sea; y que las guías citadas existan.\n\n${JSON.stringify(x)}\n\nResponde {"problemas": [{"grave": true o false, "que": "qué está mal y cómo debe quedar"}]}. Lista vacía si está correcto. "grave" es todo error que enseñaría una conducta equivocada o una cifra falsa.`);
+const revisar = (x) => pedirJSON(REVISOR, `Revisa este material para el internado en Chile. Verifica una por una: dosis, vía y frecuencia ajustadas al peso y la función renal; metas y tiempos; contraindicaciones; coherencia entre historia, examen, resultados y diagnóstico; cálculos (gases, anión gap, scores, dosis totales); que la pauta y las respuestas modelo digan lo mismo; que lo marcado como error que reprueba de verdad lo sea; y que las guías citadas existan; fármacos que no se pueden juntar o que exigen una pausa entre ellos; velocidad segura de corrección del sodio.\n\n${JSON.stringify(x)}\n\nResponde {"problemas": [{"grave": true o false, "que": "qué está mal y cómo debe quedar"}]}. Lista vacía si está correcto. "grave" es todo error que enseñaría una conducta equivocada o una cifra falsa.`);
 
 /* Escribe, corrige lo que falle y exige que la última revisión quede sin errores graves. */
 export async function crear(pedido, arregla, valida, pedir = pedirJSON, revisa = revisar) {
@@ -59,7 +59,7 @@ EJEMPLO de otro tema, solo para el formato y el nivel de detalle:
 ${JSON.stringify(ejemplo)}`;
   let n = previos.filter((c) => c.tema === t.tema).length + 1, id;
   do id = `${t.tema}-${String(n++).padStart(3, '0')}`; while (existsSync(`${CARPETA}/${id}.json`));
-  const fijar = (c) => ajustarPuntos({ ...c, id, area: t.area, tema: t.tema, imagen: 'box', origen: 'ia', fuentes: (Array.isArray(c.fuentes) ? c.fuentes : []).filter((f) => f?.t).map((f) => ({ t: String(f.t) })) });
+  const fijar = (c) => ajustarPuntos({ ...c, unidad: unidades(c.unidad), id, area: t.area, tema: t.tema, imagen: 'box', origen: 'ia', fuentes: (Array.isArray(c.fuentes) ? c.fuentes : []).filter((f) => f?.t).map((f) => ({ t: String(f.t) })) });
   return crear(pedido, fijar, (c) => problemas(c, previos.slice(-25)));
 }
 async function main() {

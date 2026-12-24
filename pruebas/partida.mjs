@@ -124,7 +124,7 @@ partes.push(async () => {
 partes.push(async () => {
   const j = await abrir('offline'); await j.p.evaluate(() => navigator.serviceWorker.ready); await j.p.reload(); await j.p.waitForSelector('.panel .btn'); await j.p.waitForTimeout(800); await j.ctx.setOffline(true); await j.p.reload(); await j.toca(/Tomar el turno/); await j.ve('Tomás, 61 años, 80 kg'); await j.foto('ingreso'); await j.ctx.close();
 });
-for (const dia of ['2026-12-25', '2026-12-27']) partes.push(async () => {
+for (const dia of ['2026-12-25', '2026-12-31', '2027-01-01']) partes.push(async () => {
   const j = await abrir(`chico-${dia}`, { ancho: 375, alto: 667, dia }); await j.foto('inicio'); await j.toca(/Tomar el turno/); await j.foto('ingreso'); await j.toca('Pasar a la sala'); await j.foto('sala'); await j.p.evaluate(() => { const e = JSON.parse(localStorage.getItem('turno-de-noche')); e.partida.etapa = 5; localStorage.setItem('turno-de-noche', JSON.stringify(e)); Storage.prototype.setItem = () => {}; }); await j.p.reload(); await j.toca('Seguir el turno'); await j.foto('enfermeria');
   await j.toca('Salir'); await j.toca('Progreso'); await j.foto('progreso'); await j.ctx.close();
 });
