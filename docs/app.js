@@ -51,7 +51,9 @@ function cab(i, n, t) {
   return h`<header class="cab"><div class="l1"><button class="ic" data-a="salir" aria-label="Salir del turno">${I.x}</button><span>HUAP · Box 4</span><span id="reloj" role="timer" class="${P().seg >= LIM ? 'tarde' : ''}">${relojTxt(P().seg)}</span></div>
 <ol class="pasos">${['Ingreso', 'Sala', 'Pizarra', 'Enfermería'].map((x, k) => h`<li class="${k === i ? 'on' : k < i ? 'ya' : ''}">${x}</li>`)}</ol>${n ? h`<p class="preg"><strong>Pregunta ${n} de 7</strong> · ${t}</p>` : ''}</header>`;
 }
-const banda = (t) => h`<div class="banda piz"><img src="img/piz.jpg" alt="" width="1170" height="441"><p>${t}</p></div>`;
+const banda = (t, k = 'piz') => h`<div class="banda ${k}"><img src="img/${k}.jpg" alt="" width="1170" height="441"><p aria-live="polite"><span class="quien">${E.aj.doctor}</span>${t}</p></div>`;
+/* Si la frase no cabe en el dibujo, baja a un globo donde se lee completa. */
+const acomoda = () => $app.querySelectorAll('.banda').forEach((b) => { b.classList.remove('largo'); const t = b.querySelector('p'), alto = b.querySelector('img').clientHeight; if (alto && t.offsetHeight > alto * 0.8) b.classList.add('largo'); });
 const campo = (id, ph, val, et) => h`<label class="ap" style="gap:6px"><span class="oro" style="font-weight:700;font-size:15px">${et}</span><textarea class="campo" id="${id}" data-c="${id}" placeholder="${ph}" autocapitalize="sentences">${val}</textarea></label>`;
 const dictar = () => (E.aj.modo === 'voz' ? 'Toca el micrófono del teclado para dictar' : 'Escribe tu respuesta');
 const pistaBtn = (q) => (P().pistasVistas[q] ? '' : P().pistas >= 3 ? '' : h`<button class="sec" data-a="pista" data-q="${q}">${I.luz}Pista (${3 - P().pistas})</button>`);
@@ -128,7 +130,7 @@ function abierta(q, enunciado, sig, extra = {}) {
   const f = ui.f || 'pregunta', d = ui.dice;
   const cta = E.aj.modo === 'voz' ? h`${I.mic}Responder hablando` : h`${I.lapiz}Responder`;
   if (f === 'pregunta') return { t: enunciado, c: h`${pistaVer(q)}${extra.antes || ''}<div class="empuja ap"><button class="btn" style="min-height:66px" data-a="responder">${cta}</button>${pistaBtn(q)}</div>` };
-  if (f === 'responde') return { t: d || frase('escucho'), c: h`${pistaVer(q)}${campo('r', dictar(), ui.r || '', ui.et || 'Tu respuesta')}${ui.espera ? pensando() : ''}<div class="empuja ap"><button class="btn" data-a="enviar" data-q="${q}" ${crudo(ui.espera ? 'disabled' : '')}>Enviar respuesta</button>${ui.espera ? '' : pistaBtn(q)}</div>${extra.antes || ''}` };
+  if (f === 'responde') return { t: d || frase('escucho'), c: h`${pistaVer(q)}${q === 'q3' ? h`<p class="nota"><strong>Te preguntó:</strong> ${d || enunciado}</p>` : ''}${campo('r', dictar(), ui.r || '', ui.et || 'Tu respuesta')}${ui.espera ? pensando() : ''}<div class="empuja ap"><button class="btn" data-a="enviar" data-q="${q}" ${crudo(ui.espera ? 'disabled' : '')}>Enviar respuesta</button>${ui.espera ? '' : pistaBtn(q)}</div>${extra.antes || ''}` };
   if (f === 'cuenta') return { t: '¿Cuántas enfermedades distintas nombraste como diferenciales?', c: h`<p class="nota"><strong>Dijiste:</strong> ${P().r[q]}</p><div class="empuja tres">${[1, 2, 3].map((n) => h`<button class="sec" data-a="cuenta" data-n="${n}">${n === 3 ? '3 o más' : n}</button>`)}</div>` };
   if (f === 'insiste') return { t: d, c: h`<p class="nota"><strong>Llevas:</strong> ${P().r[q]}</p><div class="empuja ap"><button class="btn" style="min-height:66px" data-a="responder">${E.aj.modo === 'voz' ? I.mic : I.lapiz}${ui.dif ? 'Agregar diferenciales' : 'Responder'}</button>${ui.dif ? h`<button class="lnk" data-a="basta">No se me ocurren más</button>` : pistaBtn(q)}</div>` };
   return { t: d, c: h`${ui.lista?.length ? h`<ol class="papel lista" aria-label="Tus diferenciales">${ui.lista.map((x, i) => h`<li><span><b>${i + 1}. ${x.n}</b>${x.por ? h`<small>${x.por}</small>` : ''}</span></li>`)}</ol>` : h`<p class="nota"><strong>Dijiste:</strong> ${P().r[q]}</p>`}<button class="btn empuja" data-a="etapa" data-n="${sig[0]}">${sig[1]}</button>` };
@@ -139,15 +141,15 @@ T[1] = () => {
   return h`${cab(1, 1, 'Síndromes y diferenciales')}<div class="escena"><img src="img/${cara}.jpg" alt="" width="1170" height="878"><span class="resp">Respeto ${E.respeto}</span></div><div class="cuerpo">${globo(a.t, true)}<div style="display:flex;justify-content:space-between;align-items:baseline"><span style="font-weight:600">Diferenciales</span><span class="b oro" style="font-size:18px">${Math.min(P().ndif || 0, 9)} de 3 o más</span></div>${a.c}</div>`;
 };
 T[2] = () => h`${cab(2, 2, 'Plan de estudio')}${banda(ui.dice || 'Cada examen con su motivo. No estamos de compras.')}<div class="cuerpo">${pistaVer('q2')}<section class="papel"><h1 style="font-size:22px">Pido, y por qué</h1>${P().ex.length ? h`<ul class="lista">${P().ex.map(([t, m], i) => h`<li><span><b>${t}</b>${m ? h`<small>${m}</small>` : h`<small class="falta">Falta el motivo</small>`}</span><button class="ic" data-a="exBorra" data-i="${i}" aria-label="Borrar ${t}">${I.x}</button></li>`)}</ul>` : h`<p style="margin-top:4px">Agrega los exámenes que necesitas. Puedes juntar varios con el mismo motivo.</p>`}</section>
-<form data-f="ex" class="ap" style="gap:8px"><input class="campo" id="ext" data-c="ext" value="${ui.ext || ''}" placeholder="Examen" aria-label="Examen" autocomplete="off" enterkeyhint="next" style="height:48px;padding:0 12px"><div class="fila"><input class="campo" id="exm" data-c="exm" value="${ui.exm || ''}" placeholder="¿Por qué lo pides?" aria-label="Motivo" autocomplete="off"><button class="mas" aria-label="Agregar examen">${I.mas}</button></div></form>
+<form data-f="ex" class="ap" style="gap:8px"><textarea class="campo linea" id="ext" data-c="ext" rows="1" placeholder="Examen" aria-label="Examen" enterkeyhint="next">${ui.ext || ''}</textarea><div class="fila"><textarea class="campo linea" id="exm" data-c="exm" rows="1" placeholder="¿Por qué lo pides?" aria-label="Motivo" enterkeyhint="done">${ui.exm || ''}</textarea><button class="mas" aria-label="Agregar examen">${I.mas}</button></div></form>
 <label class="ap" style="gap:6px"><span class="b" style="font-size:20px">Mientras llegan, ¿qué haces?</span><textarea class="campo" data-p="mientras" placeholder="Tu manejo inicial, sin esperar resultados" style="min-height:84px">${P().mientras}</textarea></label>
 <div class="empuja ap"><button class="btn" data-a="pedir">Pedir exámenes</button>${pistaBtn('q2')}</div>${fichaBreve()}</div>`;
 const tabla = () => h`<section class="papel"><h1 style="font-size:23px">Resultados</h1><dl class="res">${caso.resultados.map(([k, v, m]) => h`<div><dt>${k}</dt><dd class="${m ? 'mal' : ''}">${v}</dd></div>`)}</dl></section>`;
 T[3] = () => { const a = abierta('q3', 'Ahí está todo. Ahora dime qué significa.', [4, 'Cerrar el diagnóstico']); return h`${cab(2, 3, 'Interpreta los resultados')}${banda(a.t)}<div class="cuerpo">${tabla()}${a.c}</div>`; };
 T[4] = () => { const a = abierta('q4', 'Rara vez es una sola cosa. Dímelas en orden.', [5, 'Decidir el destino']); return h`${cab(2, 4, 'Diagnósticos definitivos')}${banda(a.t)}<div class="cuerpo">${a.c}<details class="papel" open><summary>Ver resultados</summary><dl class="res">${caso.resultados.map(([k, v, m]) => h`<div><dt>${k}</dt><dd class="${m ? 'mal' : ''}">${v}</dd></div>`)}</dl></details></div>`; };
 const IND = [['Reposo', 'Tipo de reposo'], ['Régimen', 'Qué puede comer'], ['Control', 'Qué vigilar y cada cuánto'], ['Oxígeno', 'Cómo y con qué meta'], ['Fármacos', 'Dosis, vía y frecuencia'], ['Suspender', 'Qué dejarías de dar'], ['Otras', 'Procedimientos, interconsultas']];
-T[5] = () => h`${cab(3, '5 y 6', 'Destino e indicaciones')}<div class="banda enf"><img src="img/enf.jpg" alt="" width="1170" height="441"><p>${ui.dice || '¿A dónde va, y con qué? Si no lo escribes, no existe.'}</p></div><div class="cuerpo">${pistaVer('q5')}${pistaVer('q6')}
-<fieldset><legend class="et">Destino</legend><div class="tres">${['Sala', 'UTI', 'UCI'].map((u) => h`<button class="sec" data-a="unidad" data-v="${u}" aria-pressed="${P().unidad === u}">${u}</button>`)}</div></fieldset><input class="campo" data-p="porque" value="${P().porque}" placeholder="¿Por qué esa unidad?" aria-label="Por qué esa unidad" autocomplete="off">
+T[5] = () => h`${cab(3, '5 y 6', 'Destino e indicaciones')}${banda(ui.dice || '¿A dónde va, y con qué? Si no lo escribes, no existe.', 'enf')}<div class="cuerpo">${pistaVer('q5')}${pistaVer('q6')}
+<fieldset><legend class="et">Destino</legend><div class="tres">${['Sala', 'UTI', 'UCI'].map((u) => h`<button class="sec" data-a="unidad" data-v="${u}" aria-pressed="${P().unidad === u}">${u}</button>`)}</div></fieldset><textarea class="campo linea" id="porque" data-p="porque" rows="1" placeholder="¿Por qué esa unidad?" aria-label="Por qué esa unidad">${P().porque}</textarea>
 <section class="papel"><h1 style="font-size:22px;margin-bottom:4px">Indicaciones</h1><div class="ind">${IND.map(([k, ph]) => h`<label for="i-${k}">${k}</label><textarea id="i-${k}" data-ind="${k}" rows="1" placeholder="${ph}">${P().ind[k] || ''}</textarea>`)}</div></section>
 <div class="empuja ap"><button class="btn" data-a="firmar">Firmar indicaciones</button>${P().pistasVistas.q5 ? pistaBtn('q6') : pistaBtn('q5')}</div><details class="papel"><summary>Ver ficha y resultados</summary><p style="margin:6px 0">${caso.antecedentes}</p><dl class="res">${caso.resultados.map(([k, v, m]) => h`<div><dt>${k}</dt><dd class="${m ? 'mal' : ''}">${v}</dd></div>`)}</dl></details></div>`;
 T[6] = () => { const v = caso.evento, a = abierta('q7', v.pregunta, [7, 'Terminar el turno']); return h`<div class="cuerpo rojo" style="padding-top:calc(var(--arriba) + 22px)"><p style="font-weight:700;font-size:18px">Pregunta 7 de 7 · ${v.cuando}</p><h1 style="font-size:38px;line-height:1.05">${v.titulo}</h1><div style="background:var(--tinta);border-radius:14px;padding:12px 16px"><p style="font-weight:600">${v.etiqueta}</p><p class="b oro" style="font-size:${v.valor.length > 12 ? 30 : 54}px;line-height:1.1">${v.valor}</p></div>${(ui.f || 'pregunta') === 'responde' ? h`<div style="height:20px"></div>` : h`<img src="img/urg.jpg" alt="" width="1170" height="936" style="width:100%;height:auto;aspect-ratio:350/250;object-fit:cover;object-position:50% 25%;border-radius:16px;box-shadow:0 0 0 3px var(--tinta)">`}${globo(a.t, (ui.f || 'pregunta') !== 'responde')}${a.c}</div>`; };
@@ -192,11 +194,12 @@ function pintar() {
   const clave = P() && vista === 'turno' ? `t${P().etapa}${ui.f || ''}${ui.k || ''}` : vista + (ui.ver ? 1 : '') + (ui.res ? 1 : '');
   const f = document.activeElement, foco = f && f.id && $app.contains(f) ? [f.id, f.selectionStart] : null, y = scrollY;
   $app.innerHTML = uno(vista === 'turno' ? T[P().etapa]() : V[vista]());
-  $app.querySelectorAll('.ind textarea').forEach(crece);
+  $app.querySelectorAll('textarea').forEach(crece); acomoda();
   if (clave !== anterior) { scrollTo(0, 0); $app.querySelector('.cuerpo,.pag,.panel')?.classList.add('entra'); } else { scrollTo(0, y); if (foco) { const x = document.getElementById(foco[0]); x?.focus(); try { x?.setSelectionRange(foco[1], foco[1]); } catch { /* campo sin selección */ } } }
   anterior = clave;
 }
 const crece = (t) => { t.style.height = 'auto'; t.style.height = `${t.scrollHeight}px`; };
+addEventListener('resize', acomoda); document.fonts?.ready.then(acomoda);
 const ir = (v, u = {}) => { vista = v; ui = u; pintar(); };
 
 /* ---------- reloj: solo corre con la app a la vista y durante las preguntas ---------- */
@@ -333,11 +336,16 @@ function agregarEx(callado) {
 }
 document.addEventListener('click', (e) => { const b = e.target.closest('[data-a]'); if (b && !b.disabled) A[b.dataset.a]?.(b.dataset); });
 document.addEventListener('submit', (e) => { e.preventDefault(); agregarEx(); pintar(); document.getElementById('ext')?.focus(); });
+document.addEventListener('keydown', (e) => {
+  if (e.key !== 'Enter' || e.isComposing || !['ext', 'exm'].includes(e.target.id)) return;
+  e.preventDefault(); if (e.target.id === 'ext') document.getElementById('exm').focus(); else e.target.form.requestSubmit();
+});
 document.addEventListener('input', (e) => {
   const t = e.target, d = t.dataset;
   if (d.c) ui[d.c] = t.value;
   if (d.p && P()) P()[d.p] = t.value;
-  if (d.ind && P()) { P().ind[d.ind] = t.value; crece(t); }
+  if (d.ind && P()) { P().ind[d.ind] = t.value; }
+  if (t.tagName === 'TEXTAREA') crece(t);
   if (d.g) { E.aj[d.g] = t.value.trim() || 'Dr. Casas'; guardar(); }
 });
 document.addEventListener('change', async (e) => {

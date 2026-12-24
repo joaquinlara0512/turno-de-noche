@@ -39,7 +39,8 @@ a{color:var(--oro)}
 .campo{width:100%;border:0;border-radius:14px;background:var(--crema);color:var(--tinta);padding:12px 14px;font-size:17px;line-height:1.4;-webkit-appearance:none}
 textarea.campo{resize:none;min-height:150px}
 .campo::placeholder{color:#4A5F86;opacity:1}
-.fila{display:flex;gap:7px}.fila .campo{flex:1;min-width:0;height:48px;padding:0 12px}
+textarea.linea{min-height:48px;overflow:hidden;display:block}
+.fila{display:flex;gap:7px;align-items:flex-start}.fila .campo{flex:1;min-width:0}
 .mas{width:48px;height:48px;flex:none;border:0;border-radius:14px;background:var(--azul);color:#fff;display:flex;align-items:center;justify-content:center}
 /* turno */
 .cab{background:var(--tinta);padding:calc(var(--arriba) + 4px) 16px 11px;display:flex;flex-direction:column;gap:6px;position:sticky;top:0;z-index:5}
@@ -62,6 +63,11 @@ textarea.campo{resize:none;min-height:150px}
 .banda p{position:absolute;top:50%;transform:translateY(-50%);margin:0;color:var(--tinta);font:600 17px/1.18 'Baloo 2',sans-serif}
 .banda.piz p{left:61%;right:3%}
 .banda.enf p{left:3.6%;right:59%;background:var(--crema);border-radius:16px;box-shadow:0 0 0 3px var(--tinta);padding:9px 11px}
+.banda .quien{display:none}
+.banda.largo{overflow:visible;border:0}
+.banda.largo img{border-bottom:4px solid var(--azul)}
+.banda.largo p{position:relative;top:0;left:0;right:0;transform:none;margin:-26px 20px 0;background:var(--crema);border-radius:16px;box-shadow:0 0 0 3px var(--tinta);padding:20px 14px 14px;font-size:19px;line-height:1.26;overflow-wrap:anywhere}
+.banda.largo .quien{display:block;position:absolute;left:10px;top:-20px;background:var(--oro);border-radius:16px;box-shadow:0 0 0 3px var(--tinta);font-weight:700;font-size:17px;line-height:1;padding:6px 10px 7px}
 .vit{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
 .vit div{background:var(--medio);border-radius:14px;padding:6px 10px;display:flex;justify-content:space-between;align-items:center;gap:4px}
 .vit dt{font-size:14px;font-weight:700}.vit dd{font:700 20px/1.15 'Baloo 2',sans-serif;white-space:nowrap}

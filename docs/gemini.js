@@ -53,6 +53,9 @@ const TONO = {
 };
 const fichaPublica = (c, conResultados) => ({ paciente: c.paciente, consulta: c.consulta, antecedentes: c.antecedentes, vitales: c.vitales.map((v) => v.slice(0, 2)), examen: c.examen, ...(conResultados ? { resultados: c.resultados.map((v) => v.slice(0, 2)) } : {}) });
 
+/* Si el doctor se alarga demasiado, corta al final de una frase, nunca a mitad de palabra. */
+export const entera = (t, max = 420) => { if (t.length <= max) return t; const c = t.slice(0, max), f = Math.max(...['.', '?', '!'].map((x) => c.lastIndexOf(x))); return f > 80 ? c.slice(0, f + 1) : `${c.slice(0, c.lastIndexOf(' '))}…`; };
+
 export async function reaccion(c, q, enunciado, respuesta, previo, puedeRepreguntar, aj) {
   const n = PREGUNTAS.findIndex((x) => x[0] === q);
   const sistema = `Eres ${aj.doctor}, médico jefe de Medicina Interna en Santiago de Chile, y tomas un examen oral a quien está por entrar al internado. ${TONO[aj.sarcasmo]} Español chileno culto, tuteo, sin garabatos. Usa género neutro para referirte a la persona.
@@ -62,7 +65,7 @@ Responde solo JSON.`;
   const texto = JSON.stringify({ ficha: fichaPublica(c, n >= 2), pregunta: enunciado, intercambio_previo: previo, respuesta })
     + `\n\nResponde {${extra} "repregunta": ${puedeRepreguntar ? 'true solo si la respuesta no trae fundamento, es ambigua o conviene pedir un «¿por qué?» o una dosis; si no, false' : 'false'}, "dice": "lo que le dices ahora, máximo 28 palabras. Si repregunta es true, termina con UNA pregunta concreta. Si es false, un comentario breve sin preguntas."}`;
   const r = await preguntar(RAPIDOS, aj.clave, sistema, texto, { ms: 14000, total: 24000, valida: (x) => typeof x.dice === 'string' && x.dice.trim() });
-  return { dice: r.dice.slice(0, 260), repregunta: puedeRepreguntar && r.repregunta === true, diferenciales: Number(r.diferenciales) || 0, lista: Array.isArray(r.lista) ? r.lista.filter((x) => x && x.n).slice(0, 8) : [] };
+  return { dice: entera(r.dice.trim()), repregunta: puedeRepreguntar && r.repregunta === true, diferenciales: Number(r.diferenciales) || 0, lista: Array.isArray(r.lista) ? r.lista.filter((x) => x && x.n).slice(0, 8) : [] };
 }
 
 export async function evaluar(c, respuestas, aj) {

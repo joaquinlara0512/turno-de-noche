@@ -41,6 +41,10 @@ async function abrir(nombre, { gemini, ancho = 390, alto = 844, dia = '2026-12-2
       const a = await p.evaluate(() => [document.documentElement.scrollWidth, innerWidth, [...document.querySelectorAll('button,input,textarea,p,h1,h2,span')].filter((e) => { const b = e.getBoundingClientRect(); return b.width && (b.right > innerWidth + 1 || b.left < -1); }).map((e) => e.outerHTML.slice(0, 80))]);
       if (a[0] > a[1]) fallas.push(`${nombre}/${n}: se desborda a lo ancho ${a[0]} > ${a[1]} ${a[2].slice(0, 2)}`);
       const est = await p.evaluate(() => [...document.images].filter((i) => i.complete && i.naturalWidth && getComputedStyle(i).objectFit === 'fill' && Math.abs(i.clientWidth / i.clientHeight - i.naturalWidth / i.naturalHeight) > 0.03).map((i) => i.src));
+      const tapado = await p.evaluate(() => { const t = document.querySelector('.banda p'); if (!t) return ''; const a = t.getBoundingClientRect(), b = t.closest('.banda').getBoundingClientRect(), i = t.parentElement.querySelector('img').getBoundingClientRect(); const fuera = a.top < b.top || a.bottom > b.bottom + 1 || a.right > innerWidth || (!t.parentElement.classList.contains('largo') && a.bottom > i.bottom); return fuera ? t.textContent : ''; });
+      if (tapado) fallas.push(`${nombre}/${n}: frase cortada en la pizarra: ${tapado.slice(0, 60)}`);
+      const corto = await p.evaluate(() => [...document.querySelectorAll('textarea')].filter((t) => t.scrollHeight > t.clientHeight + 2).map((t) => t.id || t.dataset.p));
+      if (corto.length) fallas.push(`${nombre}/${n}: texto escrito que no se ve entero: ${corto}`);
       if (est.length) fallas.push(`${nombre}/${n}: imagen deformada ${est}`);
       await p.waitForTimeout(350); await p.screenshot({ path: `${OUT}/${nombre}-${String(++captura).padStart(2, '0')}-${n}.jpg`, type: 'jpeg', quality: 80, fullPage: true });
     },
@@ -128,8 +132,20 @@ for (const dia of ['2026-12-25', '2026-12-31', '2027-01-01']) partes.push(async 
   const j = await abrir(`chico-${dia}`, { ancho: 375, alto: 667, dia }); await j.foto('inicio'); await j.toca(/Tomar el turno/); await j.foto('ingreso'); await j.toca('Pasar a la sala'); await j.foto('sala'); await j.p.evaluate(() => { const e = JSON.parse(localStorage.getItem('turno-de-noche')); e.partida.etapa = 5; localStorage.setItem('turno-de-noche', JSON.stringify(e)); Storage.prototype.setItem = () => {}; }); await j.p.reload(); await j.toca('Seguir el turno'); await j.foto('enfermeria');
   await j.toca('Salir'); await j.toca('Progreso'); await j.foto('progreso'); await j.ctx.close();
 });
+/* 5. El doctor habla largo: todo se debe leer, en tres tamaños de iPhone */
+for (const [ancho, alto] of [[375, 667], [393, 852], [440, 956]]) partes.push(async () => {
+  const LARGA = 'Hablas de sobrecarga del ventrículo derecho como quien describe el clima. Explícame qué hallazgo del electrocardiograma, cuál de la imagen y cuál del laboratorio lo sostienen, y por qué eso cambia el riesgo de este paciente esta noche, si su presión sigue normal ahora.';
+  let n = 0;
+  const j = await abrir(`largo-${ancho}`, { ancho, alto, gemini: () => (++n, { diferenciales: 3, lista: [{ n: 'TEP', por: 'pierna' }], repregunta: n === 2, dice: LARGA }) });
+  await j.p.evaluate(() => { localStorage.setItem('turno-de-noche', JSON.stringify({ aj: { clave: 'X' } })); Storage.prototype.setItem = () => {}; }); await j.p.reload();
+  await j.toca(/Tomar el turno/); await j.toca('Pasar a la sala'); await j.responde('TEP, infarto, neumonía'); await j.ve(/como quien describe/); await j.toca('Ir a la pizarra');
+  await j.p.fill('#ext', 'AngioTC de tórax con protocolo de tromboembolismo pulmonar'); await j.p.fill('#exm', 'Para confirmar el tromboembolismo, ver su extensión y medir la relación entre ventrículo derecho e izquierdo'); await j.foto('escribe'); await j.p.press('#exm', 'Enter');
+  await j.p.fill('[data-p=mientras]', 'Oxígeno, monitor, dos vías venosas y enoxaparina 80 mg subcutánea ahora mismo, sin esperar la imagen porque la sospecha clínica es alta y no veo contraindicaciones para anticoagular, además de avisar a la UTI y preparar noradrenalina por si se descompensa.'); await j.foto('pizarra'); await j.toca('Pedir exámenes');
+  await j.responde('Ventrículo derecho'); await j.ve(/como quien describe/); await j.foto('repregunta'); await j.toca(/^Responder/); await j.foto('respondiendo'); await j.p.fill('#r', 'T negativas'); await j.toca('Enviar respuesta'); await j.toca('Cerrar el diagnóstico'); await j.foto('corta');
+  await j.responde('TEP'); await j.ve(/sigue normal ahora\./); await j.foto('cierre'); await j.ctx.close();
+});
 partes.push(async () => { const j = await abrir('sincaso', { dia: '2027-03-01' }); await j.ve(/no llegó nadie nuevo/); await j.ctx.close(); });
 const cola = [...partes.entries()];
-await Promise.all([0, 1, 2].map(async () => { for (let x; (x = cola.shift());) try { await x[1](); } catch (e) { fallas.push(`parte ${x[0] + 1}: ${e.stack.slice(0, 500)}`); for (const [n, p] of paginas) if (!p.isClosed()) await p.screenshot({ path: `${OUT}/falla-${n}.png` }).catch(() => {}); } }));
+await Promise.all([0, 1, 2, 3].map(async () => { for (let x; (x = cola.shift());) try { await x[1](); } catch (e) { fallas.push(`parte ${x[0] + 1}: ${e.stack.slice(0, 500)}`); for (const [n, p] of paginas) if (!p.isClosed()) await p.screenshot({ path: `${OUT}/falla-${n}.png` }).catch(() => {}); } }));
 await nav.close(); srv.close();
 console.log(fallas.length ? `FALLAS:\n${fallas.join('\n')}` : 'Todo bien.'); process.exit(fallas.length ? 1 : 0);

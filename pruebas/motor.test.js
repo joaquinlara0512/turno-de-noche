@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import * as M from '../docs/motor.js';
+import { entera } from '../docs/gemini.js';
 const R = new URL('../docs/casos/', import.meta.url);
 const lee = (f) => JSON.parse(readFileSync(new URL(f, R)));
 const casos = readdirSync(R).filter((f) => !['indice.json', 'guardia.json'].includes(f)).map(lee);
@@ -40,4 +41,9 @@ test('semana de lunes a domingo y agenda del día', () => {
   assert.equal(M.lunes('2026-12-27'), '2026-12-21'); assert.equal(M.lunes('2026-12-28'), '2026-12-28');
   const i = { casos: [{ fecha: '2026-12-24', id: 'a' }, { fecha: '2026-12-25', id: 'b' }, { fecha: '2026-12-26', id: 'c' }] }, e = M.vacio();
   const a = M.agenda(i, e, '2026-12-25'); assert.equal(a.hoy.id, 'b'); assert.deepEqual(a.atrasados.map((x) => x.id), ['a']); assert.equal(M.agenda(i, e, '2027-01-05').hoy, undefined);
+});
+test('las frases del doctor nunca quedan a mitad de palabra', () => {
+  assert.equal(entera('Corta.'), 'Corta.');
+  assert.equal(entera(`${'Una frase completa. '.repeat(30)}`), 'Una frase completa. '.repeat(21).trim());
+  assert.match(entera('palabra '.repeat(80)), /palabra…$/);
 });
