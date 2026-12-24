@@ -48,6 +48,27 @@
    "area": "Respiratorio",
    "tema": "epoc",
    "gancho": "Elena, 69 años, habla de a dos palabras. Yo aprovecharía de escucharla."
+  },
+  {
+   "fecha": "2026-12-31",
+   "id": "ic-descompensada-001",
+   "area": "Cardiología",
+   "tema": "ic-descompensada",
+   "gancho": "Raúl, de 71 años, abusó de las empanadas saladas en el fin de semana. Hoy siente que se ahoga si se acuesta plano."
+  },
+  {
+   "fecha": "2027-01-01",
+   "id": "insuf-suprarrenal-001",
+   "area": "Endocrinología",
+   "tema": "insuf-suprarrenal",
+   "gancho": "Marcelo, 42 años, llega deshidratado y somnoliento tras vómitos. Tiene la presión por el suelo y las sales marcadamente alteradas."
+  },
+  {
+   "fecha": "2027-01-02",
+   "id": "compresion-medular-001",
+   "area": "Hemato-oncología",
+   "tema": "compresion-medular",
+   "gancho": "Jorge, de 67 años, dice que le duelen las piernas y que «se le durmió la guata hacia abajo». Y hoy no pudo orinar."
   }
  ]
 }

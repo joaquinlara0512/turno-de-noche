@@ -133,5 +133,21 @@
    "t": "Manual MSD, edema pulmonar",
    "u": "https://merckmanuals.com/professional/cardiovascular-disorders/heart-failure/pulmonary-edema"
   }
+ },
+ {
+  "caso": "Hombre de 68 años con enfermedad renal crónica etapa 4. Usa enalapril y espironolactona. Consulta por debilidad muscular extrema. Al examen: PA 102/64, FC 44, SatO₂ 96%. El ECG muestra ondas T picudas, ausencia de onda P y QRS ensanchado (130 ms). El laboratorio informa potasio sérico de 7,8 mEq/L.",
+  "pregunta": "¿Cuál es el primer fármaco a administrar, dosis y cuál es su objetivo?",
+  "pauta": [
+   "Gluconato de calcio al 10% (1 ampolla de 10 ml)",
+   "Vía endovenosa lenta (3 a 5 minutos)",
+   "Objetivo: estabilizar la membrana del miocito (cardioprotección)",
+   "No disminuye los niveles de potasio plasmático"
+  ],
+  "modelo": "Debes administrar gluconato de calcio al 10%, una ampolla (10 ml) vía endovenosa en 3 a 5 minutos. Su objetivo es estabilizar la membrana del miocito para prevenir arritmias letales. Es la medida inicial ante cambios electrocardiográficos, aunque no reduce el potasio sérico.",
+  "fresco": "Hiperkalemia grave: gluconato de calcio EV para estabilizar membrana y evitar paro.",
+  "fuente": {
+   "t": "AHA ACLS Guidelines 2020 / Manual de Nefrología Clínica PUC 2021"
+  },
+  "id": "g-2026-12-24"
  }
 ]

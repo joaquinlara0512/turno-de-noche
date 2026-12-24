@@ -1,0 +1,313 @@
+{
+ "area": "Endocrinología",
+ "tema": "insuf-suprarrenal",
+ "titulo": "Crisis suprarrenal aguda",
+ "gancho": "Marcelo, 42 años, llega deshidratado y somnoliento tras vómitos. Tiene la presión por el suelo y las sales marcadamente alteradas.",
+ "estado": "comprometido de conciencia, hipotenso y deshidratado",
+ "paciente": {
+  "nombre": "Marcelo",
+  "edad": 42,
+  "peso": 72
+ },
+ "consulta": "Ingresa llevado por su familia debido a somnolencia, debilidad extrema y mareos al intentar incorporarse. Presentó vómitos repetidos y diarrea líquida durante las últimas 48 horas.",
+ "antecedentes": "Diagnóstico de enfermedad endocrina crónica en terapia de reemplazo hormonal oral diaria. No ha podido tomar sus medicamentos desde hace dos días por intolerancia oral. No consume alcohol ni drogas.",
+ "vitales": [
+  [
+   "PA",
+   "72/40",
+   1
+  ],
+  [
+   "FC",
+   "116",
+   1
+  ],
+  [
+   "FR",
+   "24",
+   1
+  ],
+  [
+   "SatO₂",
+   "98%",
+   0
+  ],
+  [
+   "T°",
+   "37,6",
+   0
+  ],
+  [
+   "HGT",
+   "52",
+   1
+  ]
+ ],
+ "examen": "Somnoliente, responde a estímulos verbales. Mucosas muy secas, signo del pliegue positivo, llenado capilar de 4 segundos. Hiperpigmentación cutánea difusa en pliegues palmares y mucosa bucal. Abdomen blando, doloroso de forma difusa, sin irritación peritoneal.",
+ "diferenciales": [
+  {
+   "n": "Crisis suprarrenal aguda",
+   "pro": "hiperpigmentación, suspensión involuntaria de reemplazo esteroidal, hipotensión severa, hiponatremia, hiperkalemia e hipoglicemia.",
+   "contra": "ninguna relevante."
+  },
+  {
+   "n": "Shock hipovolémico por gastroenteritis aguda",
+   "pro": "vómitos, diarrea, deshidratación profunda y taquicardia.",
+   "contra": "la severidad del colapso hemodinámico y las alteraciones electrolíticas superan lo esperado por pérdidas gastrointestinales puras."
+  },
+  {
+   "n": "Shock séptico de origen gastrointestinal",
+   "pro": "gastroenteritis previa, hipotensión, taquicardia y lactato elevado.",
+   "contra": "la hiperkalemia y la hipoglicemia severas no forman parte de la presentación habitual de sepsis."
+  },
+  {
+   "n": "Cetoacidosis diabética",
+   "pro": "vómitos, deshidratación, acidosis metabólica y alteración del sensorio.",
+   "contra": "cursa con hipoglicemia marcada y no con hiperglicemia."
+  }
+ ],
+ "resultados": [
+  [
+   "Sodio plasmático",
+   "122 mEq/L",
+   1
+  ],
+  [
+   "Potasio plasmático",
+   "6,1 mEq/L",
+   1
+  ],
+  [
+   "Cloro plasmático",
+   "90 mEq/L",
+   0
+  ],
+  [
+   "Creatinina",
+   "1,7 mg/dL",
+   1
+  ],
+  [
+   "BUN",
+   "42 mg/dL",
+   1
+  ],
+  [
+   "Gases arteriales",
+   "pH 7,30 / pCO₂ 30 / pO₂ 94 / HCO₃ 15",
+   1
+  ],
+  [
+   "Lactato",
+   "2,8 mmol/L",
+   1
+  ],
+  [
+   "Cortisol plasmático",
+   "1,8 mcg/dL",
+   1
+  ],
+  [
+   "ACTH plasmática",
+   "210 pg/mL",
+   1
+  ]
+ ],
+ "pauta": {
+  "q1": [
+   [
+    "Síndrome de shock distributivo e hipovolémico con alteración metabólica e hidroelectrolítica",
+    5
+   ],
+   [
+    "Crisis suprarrenal aguda como primera hipótesis diagnóstica",
+    5
+   ],
+   [
+    "Plantea al menos dos diferenciales como shock hipovolémico puro y shock séptico",
+    5
+   ],
+   [
+    "Fundamenta con argumentos a favor y en contra según hallazgos clínicos y laboratorio",
+    5
+   ]
+  ],
+  "q2": [
+   [
+    "Solicita electrolitos plasmáticos, función renal, gases arteriales, glicemia, cortisol y ACTH",
+    4
+   ],
+   [
+    "Enfatiza NO esperar los resultados de cortisol para iniciar el tratamiento sustitutivo",
+    4
+   ],
+   [
+    "Indica bolo inmediato de hidrocortisona 100 mg EV",
+    4
+   ],
+   [
+    "Inicia reanimación con suero fisiológico 0,9% a goteo rápido y glucosa EV por hipoglicemia",
+    3
+   ]
+  ],
+  "q3": [
+   [
+    "Hiponatremia e hiperkalemia por déficit severo de mineralocorticoides",
+    3
+   ],
+   [
+    "Hipoglicemia por déficit de glucocorticoides y acidosis metabólica por hipoperfusión renal",
+    3
+   ],
+   [
+    "Cortisol sérico de 1,8 mcg/dL con ACTH elevada confirma la insuficiencia suprarrenal primaria",
+    4
+   ]
+  ],
+  "q4": [
+   [
+    "Crisis suprarrenal aguda desencadenada por gastroenteritis aguda",
+    4
+   ],
+   [
+    "Shock mixto (distributivo e hipovolémico)",
+    3
+   ],
+   [
+    "Trastorno hidroelectrolítico y metabólico severo (hiponatremia, hiperkalemia e hipoglicemia)",
+    3
+   ]
+  ],
+  "q5": [
+   [
+    "Unidad de Tratamiento Intensivo (UTI) o UCI",
+    3
+   ],
+   [
+    "Por inestabilidad hemodinámica refractaria, requerimiento de bolos esteroidales y monitoreo invasivo",
+    2
+   ]
+  ],
+  "q6": [
+   [
+    "Régimen cero, reposo absoluto y monitorización hemodinámica continua con HGT cada 2 horas",
+    2
+   ],
+   [
+    "Suero fisiológico 0,9% 1000 mL EV a pasar en 1 hora, continuando según respuesta hemodinámica",
+    3
+   ],
+   [
+    "Hidrocortisona 100 mg EV bolo inmediato, seguido de 50 mg EV cada 6 horas (o infusión de 200 mg/24h)",
+    4
+   ],
+   [
+    "Suero glucosado al 30% 40 a 50 mL EV directo para corrección inmediata de hipoglicemia",
+    2
+   ],
+   [
+    "Suspender fludrocortisona oral por saturación de receptores con hidrocortisona a altas dosis",
+    2
+   ],
+   [
+    "Identificar y manejar la causa desencadenante (gastroenteritis o sepsis sobreagregada)",
+    2
+   ]
+  ],
+  "q7": [
+   [
+    "Reconoce choque refractario a fluidos y corticoides",
+    3
+   ],
+   [
+    "Indica inicio de vasoactivos en infusión continua (noradrenalina)",
+    3
+   ],
+   [
+    "Solicita cultivos e inicia antibioterapia empírica por sospecha de sepsis concurrente",
+    4
+   ]
+  ]
+ },
+ "modelo": {
+  "q1": "Paciente en shock de patrón mixto (distributivo e hipovolémico). La principal hipótesis es una crisis suprarrenal aguda desencadenada por gastroenteritis y falta de absorción de su terapia esteroidal oral. Diferenciales: shock hipovolémico por gastroenteritis aguda y shock séptico de origen gastrointestinal.",
+  "q2": "Solicito electrolitos, función renal, gases arteriales, glicemia, cortisol y ACTH. Sin esperar el cortisol, indico de inmediato hidrocortisona 100 mg EV en bolo, suero fisiológico 0,9% a pasar 1000 mL en la primera hora y bolo de glucosa EV.",
+  "q3": "Los exámenes muestran hiponatremia e hiperkalemia por falta de aldosterona, hipoglicemia por falta de cortisol, y falla renal prerrenal con acidosis metabólica. El cortisol sérico de 1,8 mcg/dL con ACTH alta confirma el diagnóstico de insuficiencia suprarrenal primaria en crisis.",
+  "q4": "Crisis suprarrenal aguda desencadenada por gastroenteritis aguda, en shock mixto, asociada a hiponatremia, hiperkalemia e hipoglicemia severas.",
+  "q5": "UTI o UCI. Requiere monitorización hemodinámica estrecha, soporte volémico agresivo, drogas vasoactivas si persiste hipotenso y corticoides parenterales.",
+  "q6": "Régimen cero, reposo, monitorización continua. Suero fisiológico 0,9% 1000 mL EV en la primera hora. Glucosado 30% 40 mL EV estática. Hidrocortisona 100 mg EV en bolo, luego 50 mg EV cada 6 horas. Suspender fludrocortisona oral. Evaluar inicio de antibióticos empíricos si la fiebre persiste.",
+  "q7": "El paciente presenta shock refractario a volumen y corticoides. Iniciar infusión continua de noradrenalina, tomar hemocultivos e iniciar cobertura antibiótica empírica de amplio espectro por sepsis sobreagregada."
+ },
+ "pistas": {
+  "q1": "considera el antecedente de terapia diaria suspendida y la hiperpigmentación.",
+  "q2": "en este cuadro, esperar la confirmación hormonal de laboratorio es un error grave.",
+  "q3": "asocia la hiperkalemia y la hiponatremia con la falta de aldosterona.",
+  "q4": "combina la patología glandular de base, el gatillante y la alteración hidroelectrolítica.",
+  "q5": "el paciente está en shock y requiere monitorización continua de presiones y electrolitos.",
+  "q6": "recuerda que la hidrocortisona a altas dosis ya cubre el efecto mineralocorticoide.",
+  "q7": "si el esteroide y los fluidos no revierten la hipotensión, busca sepsis o vasoplejia."
+ },
+ "evento": {
+  "cuando": "A las 4 horas de iniciado el tratamiento",
+  "titulo": "Marcelo mantiene PA 76/44 con 2L de suero",
+  "etiqueta": "Presión arterial",
+  "valor": "76/44 mmHg",
+  "pregunta": "¿Cuál es tu sospecha diagnóstica adicional y tus conductas inmediatas?"
+ },
+ "unidad": [
+  "UTI",
+  "UCI"
+ ],
+ "errores": {
+  "reprueba": [
+   "Esperar los resultados de cortisol o ACTH para administrar la hidrocortisona EV.",
+   "Administrar soluciones hipotónicas o cloruro de potasio durante la reanimación inicial."
+  ],
+  "mitad": [
+   [
+    "q2",
+    "No indicar hidrocortisona EV en el manejo inmediato."
+   ],
+   [
+    "q6",
+    "Indicar fludrocortisona oral junto con dosis masivas de hidrocortisona EV."
+   ]
+  ],
+  "extra": [
+   "Menciona la regla de sick-day (duplicar/triplicar dosis de corticoide oral ante infecciones).",
+   "Explica que la hidrocortisona a 100 mg satura el receptor de mineralocorticoide.",
+   "Comenta la indicación de kit de hidrocortisona 100 mg IM de emergencia para el hogar."
+  ]
+ },
+ "frase": "Sospecha de crisis suprarrenal equivale a hidrocortisona EV inmediata: nunca esperes el cortisol.",
+ "fresco": [
+  "Hidrocortisona 100 mg EV en bolo es la prioridad absoluta ante la sospecha.",
+  "El cristaloides de elección es suero fisiológico 0,9% por la hiponatremia.",
+  "Hidrocortisona > 50 mg/día entrega cobertura mineralocorticoide suficiente."
+ ],
+ "repasos": [
+  {
+   "p": "¿Por qué no se administra fludrocortisona en la crisis suprarrenal aguda?",
+   "r": "Porque la hidrocortisona a dosis altas (≥100 mg/día) satura los receptores mineralocorticoides produciendo retención suficiente de sodio."
+  },
+  {
+   "p": "¿Cuál es el patrón característico de electrolitos en la crisis suprarrenal primaria?",
+   "r": "Hiponatremia e hiperkalemia, debidas a la deficiencia de aldosterona en la corteza adrenal."
+  },
+  {
+   "p": "¿Qué es la regla de días de enfermedad ('sick-day rule') en la insuficiencia suprarrenal?",
+   "r": "Es duplicar o triplicar la dosis de hidrocortisona oral ante fiebre o enfermedad intercurrente para prevenir una crisis."
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "Endocrine Society Clinical Practice Guideline: Management of Adrenal Insufficiency, 2016"
+  },
+  {
+   "t": "European Society of Endocrinology Clinical Practice Guideline on Adrenal Crisis, 2020"
+  }
+ ],
+ "id": "insuf-suprarrenal-001",
+ "imagen": "box",
+ "origen": "ia"
+}

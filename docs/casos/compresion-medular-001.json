@@ -1,0 +1,305 @@
+{
+ "area": "Hemato-oncología",
+ "tema": "compresion-medular",
+ "titulo": "Compresión medular por metástasis",
+ "gancho": "Jorge, de 67 años, dice que le duelen las piernas y que «se le durmió la guata hacia abajo». Y hoy no pudo orinar.",
+ "estado": "angustiado",
+ "paciente": {
+  "nombre": "Jorge",
+  "edad": 67,
+  "peso": 74
+ },
+ "consulta": "Hace tres semanas comenzó con dolor lumbar sordo que empeora en la noche. Desde hace dos días siente debilidad progresiva en las piernas y hoy notó pérdida de sensibilidad desde el ombligo hacia abajo e imposibilidad para orinar.",
+ "antecedentes": "Cáncer de próstata metastásico óseo diagnosticado hace dos años, en hormonoterapia con leuprolide. Hipertensión arterial en enalapril 10 mg cada 12 horas.",
+ "vitales": [
+  [
+   "PA",
+   "144/86",
+   1
+  ],
+  [
+   "FC",
+   "82",
+   0
+  ],
+  [
+   "FR",
+   "16",
+   0
+  ],
+  [
+   "SatO₂",
+   "98%",
+   0
+  ],
+  [
+   "T°",
+   "36,6",
+   0
+  ],
+  [
+   "HGT",
+   "108",
+   0
+  ]
+ ],
+ "examen": "Consciente y orientado. Destaca paraparesia de extremidades inferiores con fuerza 3/5 en derecha y 2/5 en izquierda. Nivel sensitivo T10 claro para sensibilidad táctil y dolorosa. Hiperreflexia patelar y aquiliana bilateral, con signo de Babinski bilateral. Globo vesical palpable y sensible a la palpación hipogástrica.",
+ "diferenciales": [
+  {
+   "n": "Compresión medular por metástasis",
+   "pro": "antecedente de cáncer prostático metastásico, dolor radicular/lumbar nocturno, paraparesia, nivel sensitivo T10, Babinski y retención urinaria.",
+   "contra": "ninguno relevante."
+  },
+  {
+   "n": "Síndrome de cauda equina",
+   "pro": "compromiso motor en piernas y retención urinaria.",
+   "contra": "el nivel sensitivo es T10 e hipereflexia con Babinski indican primera motoneurona, no cauda equina."
+  },
+  {
+   "n": "Mielopatía actínica",
+   "pro": "alteración medular en paciente oncológico.",
+   "contra": "no ha recibido radioterapia previa en la columna dorsal."
+  },
+  {
+   "n": "Hernia discal lumbar masiva",
+   "pro": "dolor lumbar y déficit motor en extremidades inferiores.",
+   "contra": "el nivel sensitivo es dorsal (T10) y presenta signos de primera neurona motora."
+  }
+ ],
+ "resultados": [
+  [
+   "Hemoglobina",
+   "11,8 g/dL",
+   1
+  ],
+  [
+   "Leucocitos",
+   "8.400 /mm³",
+   0
+  ],
+  [
+   "Creatinina",
+   "1,4 mg/dL",
+   1
+  ],
+  [
+   "BUN",
+   "26 mg/dL",
+   1
+  ],
+  [
+   "Calcio corregido",
+   "9,6 mg/dL",
+   0
+  ],
+  [
+   "Fosfatasa alcalina",
+   "310 U/L",
+   1
+  ],
+  [
+   "Residuo postmiccional por ecografía",
+   "680 mL",
+   1
+  ],
+  [
+   "RM columna total",
+   "Masa epidural en T9-T10 con colapso vertebral y compresión medular severa",
+   1
+  ]
+ ],
+ "pauta": {
+  "q1": [
+   [
+    "Síndrome de compresión medular",
+    5
+   ],
+   [
+    "Primera sospecha compresión medular por metástasis de cáncer de próstata",
+    5
+   ],
+   [
+    "Menciona al menos dos diferenciales como cauda equina o hernia discal",
+    5
+   ],
+   [
+    "Argumenta a favor y en contra con los signos de primera neurona y nivel T10",
+    5
+   ]
+  ],
+  "q2": [
+   [
+    "Resonancia magnética de columna completa de urgencia",
+    5
+   ],
+   [
+    "Iniciar dexametasona en dosis altas de inmediato, antes de la resonancia",
+    5
+   ],
+   [
+    "Instalación de sonda Foley y exámenes de laboratorio generales",
+    5
+   ]
+  ],
+  "q3": [
+   [
+    "Confirma lesión osteolítica/blástica T9-T10 con colapso y compromiso del canal epidural",
+    3
+   ],
+   [
+    "Menciona la leve falla renal por uropatía obstructiva secundaria al globo vesical",
+    3
+   ],
+   [
+    "Nivel T10 de la RM concuerda con el examen físico neurológico",
+    2
+   ],
+   [
+    "Calcio normal descarta hipercalcemia como causa de los síntomas",
+    2
+   ]
+  ],
+  "q4": [
+   [
+    "Compresión medular metastásica en T9-T10 secundaria a cáncer de próstata",
+    5
+   ],
+   [
+    "Síndrome paraparético agudo por compromiso medular",
+    3
+   ],
+   [
+    "Uropatía obstructiva baja neurogénica",
+    2
+   ]
+  ],
+  "q5": [
+   [
+    "Unidad de Cuidados Intermedios (UTI) o piso oncológico de alta complejidad",
+    3
+   ],
+   [
+    "Por necesidad de monitoreo neurológico frecuente y coordinación quirúrgica o de radioterapia urgente",
+    2
+   ]
+  ],
+  "q6": [
+   [
+    "Dexametasona 16 mg al día EV (ej. 10 mg en bolo y luego 4 mg cada 6 horas)",
+    4
+   ],
+   [
+    "Reposo absoluto en plano estricto hasta evaluar estabilidad de la columna",
+    3
+   ],
+   [
+    "Instalar sonda vesical a permanencia para descomprimir vejiga",
+    2
+   ],
+   [
+    "Evaluación urgente por Neurocirugía y Oncología / Radioterapia dentro de 24 horas",
+    4
+   ],
+   [
+    "Protección gástrica con inhibidor de bomba de protones y analgesia multimodal",
+    2
+   ]
+  ],
+  "q7": [
+   [
+    "Reconoce la progresión neurológica rápida a paraplejía",
+    3
+   ],
+   [
+    "Indica evaluación neuroquirúrgica inmediata para descompresión o radioterapia de urgencia",
+    4
+   ],
+   [
+    "Ajusta dosis de corticoides y mantiene inmovilización estricta",
+    3
+   ]
+  ]
+ },
+ "modelo": {
+  "q1": "Síndrome de compresión medular. Mi primera sospecha es compresión medular metastásica secundaria a cáncer de próstata. Como diferenciales considero síndrome de cauda equina (descartado por signos de primera neurona y nivel T10) y hernia discal lumbar (descartada por nivel sensitivo dorsal).",
+  "q2": "Solicito resonancia magnética de columna completa urgente. Inicio de inmediato dexametasona altas dosis sin esperar la imagen. Instalo sonda vesical y pido laboratorio con hemograma, función renal, electrolitos y calcio.",
+  "q3": "La resonancia confirma la compresión medular T9-T10 por metástasis. La creatinina y BUN elevados responden a la uropatía obstructiva por retención urinaria aguda. El calcio normal descarta confusión por hipercalcemia.",
+  "q4": "Compresión medular por metástasis de cáncer de próstata a nivel T9-T10, con paraparesia severa y vejiga neurogénica aguda.",
+  "q5": "UTI o Unidad de Cuidados Intermedios. Requiere monitoreo neurológico estrecho cada 2-4 horas y gestión urgente de radioterapia o cirugía descompresiva.",
+  "q6": "Reposo absoluto en plano. Dexametasona 16 mg/día EV (bolo de 10 mg y luego 4 mg cada 6 horas). Sonda vesical a permanencia. Omeprazol 20 mg EV cada 12 horas. Interconsulta urgente a Neurocirugía y Radioterapia para descompresión en menos de 24 horas.",
+  "q7": "Frente al deterioro rápido a paraplejía, indico neurocirugía de urgencia para descompresión quirúrgica inmediata o radioterapia de rescate en pocas horas, manteniendo dosis máximas de dexametasona."
+ },
+ "pistas": {
+  "q1": "revisa los signos de primera motoneurona y el nivel en el abdomen.",
+  "q2": "no esperes la imagen para dar el medicamento que salva la médula.",
+  "q3": "relaciona el volumen vesical con el nitrógeno ureico.",
+  "q4": "combina el diagnóstico estructural, la causa oncológica y la secuela funcional.",
+  "q5": "piensa en el riesgo de progresión rápida a plejía.",
+  "q6": "recuerda el corticoide de elección, la dosis inicial y qué hacer con la vejiga.",
+  "q7": "si la fuerza cae a cero, la ventana de tiempo se cierra rápido."
+ },
+ "evento": {
+  "cuando": "A las 6 horas de su ingreso",
+  "titulo": "Jorge presenta plejía en ambas piernas",
+  "etiqueta": "Fuerza muscular EEII",
+  "valor": "0/5 bilateral",
+  "pregunta": "¿Qué conducta terapéutica urgente debes gestionar de inmediato ante esta progresión?"
+ },
+ "unidad": [
+  "UTI",
+  "Intermedio neuroquirúrgico",
+  "Hospitalización Oncología / Medicina Interna"
+ ],
+ "errores": {
+  "reprueba": [
+   "Esperar el resultado de la resonancia magnética para recién iniciar la dexametasona.",
+   "Mandar al paciente a su casa con analgésicos sin tomar una resonancia magnética urgente."
+  ],
+  "mitad": [
+   [
+    "q6",
+    "No colocar sonda vesical en presencia de un globo vesical por vejiga neurogénica."
+   ],
+   [
+    "q6",
+    "Indicar deambulación o kinesioterapia motora sin evaluar la estabilidad de la columna."
+   ]
+  ],
+  "extra": [
+   "Identifica que la dexametasona reduce el edema vasogénico medular.",
+   "Explica el ensayo de Patchell para descompresión quirúrgica más radioterapia versus radioterapia sola.",
+   "Menciona que la resonancia debe ser de toda la columna porque existen lesiones en saltos hasta en 20% de los casos."
+  ]
+ },
+ "frase": "Ante sospecha de compresión medular, la dexametasona no espera a la resonancia.",
+ "fresco": [
+  "Dexametasona precoz: 10 a 16 mg EV inmediatos reduce el daño neurológico.",
+  "La resonancia magnética debe incluir toda la columna por metástasis múltiples.",
+  "La cirugía descompresiva seguida de radioterapia es superior en columna inestable."
+ ],
+ "repasos": [
+  {
+   "p": "¿Cuál es el síntoma inicial más frecuente de la compresión medular metastásica?",
+   "r": "El dolor lumbar o dorsal progresivo, que típicamente empeora con el decúbito y en la noche."
+  },
+  {
+   "p": "¿Por qué la resonancia magnética debe ser de toda la columna y no solo del nivel con dolor?",
+   "r": "Porque hasta un 20% de los pacientes tienen lesiones metastásicas asintomáticas en otros niveles."
+  },
+  {
+   "p": "¿Qué corticoide y qué dosis se recomienda al sospechar compresión medular?",
+   "r": "Dexametasona, con un bolo de 10 mg a 16 mg EV, seguido de 4 mg cada 6 horas."
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "ESMO Clinical Practice Guideline for Supportive and Palliative Care: Epidural Spinal Cord Compression 2023"
+  },
+  {
+   "t": "NCCN Clinical Practice Guidelines in Oncology: Prostate Cancer / Bone Metastases and Spinal Cord Compression 2023"
+  }
+ ],
+ "id": "compresion-medular-001",
+ "imagen": "box",
+ "origen": "ia"
+}
