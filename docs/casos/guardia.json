@@ -149,5 +149,21 @@
    "t": "AHA ACLS Guidelines 2020 / Manual de Nefrología Clínica PUC 2021"
   },
   "id": "g-2026-12-24"
+ },
+ {
+  "caso": "Hombre de 24 años, delgado, sin antecedentes. Presenta disnea brusca y dolor torácico súbito izquierdo hace 1 hora. Ingresa diaforético, cianótico. PA 74/42, FC 136, FR 32, SatO₂ 81% ambiental. Tráquea desviada a la derecha, abolición del murmullo pulmonar y timpanismo hemitórax izquierdo, con ingurgitación yugular.",
+  "pregunta": "¿Cuál es el diagnóstico clínico y tu conducta inmediata?",
+  "pauta": [
+   "Diagnóstico de neumotórax a tensión: clínico, no pedir radiografía",
+   "Descompresión torácica inmediata con catéter 14G o 16G en 2° espacio intercostal línea medioclavicular o 4°-5° espacio intercostal línea axilar anterior",
+   "Oxígeno por mascarilla de no reinhalación a 10-15 L/min",
+   "Instalación de tubo de drenaje pleural (pleurostomía) con trampa de agua definitiva"
+  ],
+  "modelo": "Es un neumotórax a tensión. No solicito radiografía. Instalo oxígeno a flujo alto y realizo de inmediato una descompresión torácica con aguja o catéter grueso 14G en el segundo espacio intercostal línea medioclavicular o en el cuarto a quinto espacio intercostal línea axilar anterior. Luego instalo una pleurostomía con trampa de agua como tratamiento definitivo.",
+  "fresco": "Neumotórax a tensión: no pidas radiografía, descomprime de inmediato con aguja.",
+  "fuente": {
+   "t": "Advanced Trauma Life Support (ATLS), 10ª edición, American College of Surgeons, 2018"
+  },
+  "id": "g-2026-12-25"
  }
 ]

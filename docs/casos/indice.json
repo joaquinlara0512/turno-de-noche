@@ -104,6 +104,13 @@
    "area": "Cardiología",
    "tema": "fa-rapida",
    "gancho": "Roberto siente aleteos en el pecho desde la mañana y cree que fue por pelear con el vecino."
+  },
+  {
+   "fecha": "2027-01-08",
+   "id": "nac-001",
+   "area": "Respiratorio",
+   "tema": "nac",
+   "gancho": "Ramón insistía en que solo le faltaba abrigo, hasta que empezó a hablar incoherentemente y a saturar 84%."
   }
  ]
 }

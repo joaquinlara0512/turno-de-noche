@@ -1,0 +1,318 @@
+{
+ "area": "Respiratorio",
+ "tema": "nac",
+ "titulo": "Neumonía adquirida en la comunidad grave",
+ "gancho": "Ramón insistía en que solo le faltaba abrigo, hasta que empezó a hablar incoherentemente y a saturar 84%.",
+ "estado": "comprometido",
+ "paciente": {
+  "nombre": "Ramón",
+  "edad": 71,
+  "peso": 76
+ },
+ "consulta": "Cuatro días con calofríos, tos con desgarro mucopurulento y puntada de costado derecha. Desde anoche la familia lo nota desorientado y con gran falta de aire al hablar.",
+ "antecedentes": "Hipertensión arterial en tratamiento con losartán 50 mg cada 12 horas. Diabetes mellitus 2 tratada con metformina 850 mg al día. Sin alergias conocidas a medicamentos.",
+ "vitales": [
+  [
+   "PA",
+   "84/50",
+   1
+  ],
+  [
+   "FC",
+   "116",
+   1
+  ],
+  [
+   "FR",
+   "32",
+   1
+  ],
+  [
+   "SatO₂",
+   "84%",
+   1
+  ],
+  [
+   "T°",
+   "39,1",
+   1
+  ],
+  [
+   "HGT",
+   "138",
+   0
+  ]
+ ],
+ "examen": "Soporoso, desorientado en tiempo y espacio, responde con monosílabos. Uso visible de musculatura accesoria intercostal. Piel fría y sudorosa distal con llene capilar de 4 segundos. Murmullo vesicular marcadamente disminuido en base derecha, crépitos intensos y soplo tubario ipsilateral. Taquicárdico, sin soplos cardíacos.",
+ "diferenciales": [
+  {
+   "n": "Neumonía adquirida en la comunidad grave",
+   "pro": "síndrome febril alto, tos con desgarro purulento, signos de condensación pulmonar y shock séptico.",
+   "contra": "ninguna relevante con este cuadro clínico."
+  },
+  {
+   "n": "Tromboembolismo pulmonar",
+   "pro": "disnea brusca, taquipnea, taquicardia, hipoxemia e hipotensión.",
+   "contra": "no explica la fiebre de 39,1 °C ni el foco condensante localizado con desgarro purulento."
+  },
+  {
+   "n": "Edema pulmonar agudo cardiogénico",
+   "pro": "dificultad respiratoria severa, hipoxemia marcada y crépitos pulmonares.",
+   "contra": "compromiso unilateral predominante, presencia de fiebre alta y ausencia de antecedentes cardiovasculares mayores."
+  },
+  {
+   "n": "Exacerbación infecciosa de EPOC",
+   "pro": "tos productiva y disnea progresiva en adulto mayor.",
+   "contra": "sin historia conocida de limitación al flujo aéreo; examen con condensación nítida y shock distributivo."
+  }
+ ],
+ "resultados": [
+  [
+   "Gases arteriales (FiO₂ 21%)",
+   "pH 7,47 · pCO₂ 29 · pO₂ 51 · HCO₃ 21",
+   1
+  ],
+  [
+   "Lactato venoso",
+   "3,1 mmol/L",
+   1
+  ],
+  [
+   "Hemograma",
+   "Leucocitos 21.300 (16% baciliformes), Hb 13,2",
+   1
+  ],
+  [
+   "BUN",
+   "34 mg/dL",
+   1
+  ],
+  [
+   "Creatinina",
+   "1,6 mg/dL",
+   1
+  ],
+  [
+   "PCR",
+   "245 mg/L",
+   1
+  ],
+  [
+   "Radiografía de tórax",
+   "Condensación alveolar basal derecha y língula",
+   1
+  ],
+  [
+   "Antígeno urinario S. pneumoniae",
+   "Positivo",
+   1
+  ]
+ ],
+ "pauta": {
+  "q1": [
+   [
+    "Síndrome de dificultad respiratoria aguda e infeccioso bajo",
+    5
+   ],
+   [
+    "Reconoce compromiso hemodinámico o shock séptico distributivo",
+    3
+   ],
+   [
+    "Plantea neumonía adquirida en la comunidad grave como primera sospecha",
+    4
+   ],
+   [
+    "Nombra al menos dos diagnósticos diferenciales como TEP, EPA o EPOC descompensada",
+    5
+   ],
+   [
+    "Entrega argumentos clínicos a favor y en contra",
+    3
+   ]
+  ],
+  "q2": [
+   [
+    "Gases arteriales, radiografía de tórax, hemograma y PCR",
+    4
+   ],
+   [
+    "BUN, creatinina plasmática, electrolitos y lactato",
+    3
+   ],
+   [
+    "Hemocultivos pareados y antígenos urinarios de neumococo y legionella",
+    4
+   ],
+   [
+    "Oxigenoterapia inmediata para saturar sobre 92%",
+    2
+   ],
+   [
+    "Acceso venoso con bolo de cristaloides a 30 ml/kg por hipotensión",
+    2
+   ]
+  ],
+  "q3": [
+   [
+    "Insuficiencia respiratoria aguda hipoxémica con PaFi menor a 250",
+    3
+   ],
+   [
+    "Injuria renal aguda con uremia y lactato alto por hipoperfusión",
+    3
+   ],
+   [
+    "Respuesta inflamatoria sistémica severa por infección bacteriana activa",
+    2
+   ],
+   [
+    "Radiografía con compromiso multilobar y confirmación etiológica por neumococo",
+    2
+   ]
+  ],
+  "q4": [
+   [
+    "Neumonía adquirida en la comunidad grave por Streptococcus pneumoniae",
+    5
+   ],
+   [
+    "CURB-65 de 5 puntos",
+    3
+   ],
+   [
+    "Shock séptico e insuficiencia respiratoria aguda asociada",
+    2
+   ]
+  ],
+  "q5": [
+   [
+    "UCI",
+    3
+   ],
+   [
+    "Cumple criterio de shock dependiente de soporte y más de 3 criterios menores ATS/IDSA",
+    2
+   ]
+  ],
+  "q6": [
+   [
+    "Reposo semisentado a 30 o 45 grados, régimen cero y monitorización continua",
+    2
+   ],
+   [
+    "Oxígeno de alto flujo con preparación de insumos para ventilación invasiva",
+    3
+   ],
+   [
+    "Ceftriaxona 2 g EV al día más claritromicina 500 mg cada 12 h EV antes de 1 hora",
+    4
+   ],
+   [
+    "Reanimación con cristaloides e inicio precoz de noradrenalina si PAM sigue bajo 65",
+    3
+   ],
+   [
+    "Suspender losartán y metformina de inmediato",
+    3
+   ]
+  ],
+  "q7": [
+   [
+    "Reconoce falla de tratamiento antibiótico a las 72 horas",
+    3
+   ],
+   [
+    "Solicita TAC de tórax con contraste para descartar empiema o complicación local",
+    3
+   ],
+   [
+    "Indica toracocentesis diagnóstica ante presencia de líquido pleural",
+    2
+   ],
+   [
+    "Revisa cultivos para evaluar resistencia y ajustar esquema antimicrobiano",
+    2
+   ]
+  ]
+ },
+ "modelo": {
+  "q1": "Insuficiencia respiratoria aguda y shock séptico de foco pulmonar. Primera sospecha: neumonía adquirida en la comunidad grave. Diferenciales: tromboembolismo pulmonar (cursa con disnea y shock pero sin fiebre de 39 °C ni condensación evidente), edema pulmonar agudo (da hipoxemia y crépitos pero sin síndrome febril infeccioso) y exacerbación de EPOC (hay tos productiva, pero la clínica muestra consolidación localizada y falla multiorgánica).",
+  "q2": "Gases arteriales, radiografía de tórax portátil, hemograma, BUN, creatinina, electrolitos, lactato venoso, hemocultivos por dos y antígenos urinarios. De inmediato: oxigenoterapia con mascarilla de no reinhalación para asegurar SatO₂ mayor a 92%, dos vías periféricas de grueso calibre y reanimación con bolo de cristaloides a 30 ml/kg.",
+  "q3": "Insuficiencia respiratoria aguda con PaFi de 243. Alcalosis respiratoria por polipnea severa. Shock séptico con hiperlactatemia e injuria renal aguda prerrenal por hipotensión. Leucocitosis marcada con desviación izquierda y PCR muy alta. La radiografía evidencia compromiso multilobar y el antígeno urinario confirma Streptococcus pneumoniae.",
+  "q4": "Neumonía adquirida en la comunidad grave por Streptococcus pneumoniae, complicada con shock séptico e insuficiencia respiratoria aguda hipoxémica. CURB-65 de 5 puntos.",
+  "q5": "UCI. Presenta shock séptico e insuficiencia respiratoria grave, además de cumplir 6 criterios menores de ATS/IDSA (confusión, FR mayor a 30, PaFi menor a 250, afección multilobar, BUN mayor a 20 e hipotensión refractaria inicial).",
+  "q6": "Reposo fowler 45°, régimen cero, monitorización hemodinámica invasiva. Cánula de alto flujo o evaluación de intubación orotraqueal según mecánica. Noradrenalina en infusión si la PAM persiste bajo 65 mmHg tras volumen. Ceftriaxona 2 g EV al día asociada a claritromicina 500 mg cada 12 horas EV antes de cumplir una hora del ingreso. Suspender losartán y metformina.",
+  "q7": "Falla precoz del tratamiento antibiótico. Debe solicitarse TAC de tórax con contraste para descartar derrame paraneumónico complicado, empiema o absceso pulmonar. Si hay derrame pleural significativo, realizar toracocentesis diagnóstica y terapéutica. Reevaluar hemocultivos para descartar cepas resistentes o microorganismos atípicos no cubiertos."
+ },
+ "pistas": {
+  "q1": "integra la fiebre alta, el desgarro mucopurulento y la presión arterial baja.",
+  "q2": "el paciente está chocado e hipoxémico, no puede esperar los resultados sin soporte.",
+  "q3": "calcula la PaFi y relaciona la uremia con la perfusión tisular.",
+  "q4": "suma los 5 puntos del score clínico de severidad para neumonía.",
+  "q5": "revisa cuántos criterios menores de la ATS/IDSA reúne este paciente.",
+  "q6": "en shock séptico de foco pulmonar, el tiempo hasta la primera dosis de antibiótico define pronóstico.",
+  "q7": "si la fiebre no cede al tercer día, busca colecciones en la pleura."
+ },
+ "evento": {
+  "cuando": "A las 72 horas de tratamiento antibiótico en UCI",
+  "titulo": "Fiebre persistente y aumento de disnea",
+  "etiqueta": "Temperatura y PaFi",
+  "valor": "38,7 °C · PaFi 165",
+  "pregunta": "¿Cómo interpretas esta evolución y qué pasos diagnósticos y terapéuticos tomas ahora?"
+ },
+ "unidad": [
+  "UCI"
+ ],
+ "errores": {
+  "reprueba": [
+   "Indicar manejo en sala básica sin oxígeno ni cobertura antibiótica combinada precoz."
+  ],
+  "mitad": [
+   [
+    "q6",
+    "Prescribir monoterapia con betalactámico en una neumonía que requiere UCI."
+   ],
+   [
+    "q6",
+    "Mantener losartán en presencia de shock séptico e hipotensión."
+   ]
+  ],
+  "extra": [
+   "Calcula puntaje CURB-65 de 5 puntos con precisión.",
+   "Detalla los criterios menores de ATS/IDSA para ingreso a UCI.",
+   "Explica los criterios de Light y cuándo un derrame paraneumónico requiere drenaje."
+  ]
+ },
+ "frase": "En neumonía grave, la primera dosis de antibiótico se administra dentro de la primera hora.",
+ "fresco": [
+  "CURB-65 con 3 o más puntos exige hospitalización en unidad crítica.",
+  "NAC en UCI requiere betalactámico más macrólido o fluoroquinolona.",
+  "Fiebre a las 72 horas obliga a descartar empiema mediante TAC de tórax."
+ ],
+ "repasos": [
+  {
+   "p": "¿Cuáles son los dos criterios mayores de ATS/IDSA para ingresar una NAC a UCI?",
+   "r": "Necesidad de ventilación mecánica invasiva y shock séptico dependiente de vasopresores."
+  },
+  {
+   "p": "¿Qué esquema antibiótico empírico recomienda la guía chilena para NAC grave en UCI?",
+   "r": "Ceftriaxona 2 g al día EV más un macrólido como claritromicina o azitromicina EV."
+  },
+  {
+   "p": "¿Qué hallazgo en el líquido pleural indica necesidad perentoria de drenar un derrame paraneumónico?",
+   "r": "pH menor a 7,20, glucosa menor a 40-60 mg/dL, LDH sobre 1.000 o tinción de Gram y cultivo positivo."
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "Guía ATS/IDSA para el manejo de neumonía adquirida en la comunidad, 2019"
+  },
+  {
+   "t": "Consenso Chileno de Neumonía Adquirida en la Comunidad en el Adulto, 2017"
+  }
+ ],
+ "id": "nac-001",
+ "imagen": "box",
+ "origen": "ia"
+}
