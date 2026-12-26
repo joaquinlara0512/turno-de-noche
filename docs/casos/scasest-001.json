@@ -155,7 +155,7 @@
     3
    ],
    [
-    "Manejo inicial: monitor, vía venosa y aspirina 250 a 300 mg",
+    "Manejo inicial: aspirina 250 a 300 mg y vía venosa",
     3
    ]
   ],
@@ -199,12 +199,8 @@
   ],
   "q6": [
    [
-    "Indicaciones generales: reposo absoluto, régimen cero y monitorización",
-    4
-   ],
-   [
     "Aspirina 100 mg al día",
-    2
+    3
    ],
    [
     "Segundo antiagregante: ticagrelor 180 mg o clopidogrel 300 mg de carga",
@@ -212,7 +208,7 @@
    ],
    [
     "Enoxaparina 1 mg/kg cada 12 horas subcutánea",
-    4
+    5
    ],
    [
     "Atorvastatina 80 mg al día y betabloqueador oral",
@@ -221,6 +217,10 @@
    [
     "Coronariografía dentro de 24 horas",
     4
+   ],
+   [
+    "Monitorización continua",
+    2
    ]
   ],
   "q7": [

@@ -152,7 +152,7 @@
     3
    ],
    [
-    "Manejo inicial: monitor y sonda vesical",
+    "Manejo inicial: sonda vesical, sin esperar los exámenes",
     3
    ]
   ],
@@ -200,16 +200,12 @@
   ],
   "q6": [
    [
-    "Indicaciones generales: reposo, régimen bajo en potasio y monitorización con diuresis",
-    4
-   ],
-   [
     "Gluconato de calcio 10%, 30 mL EV, primero",
-    5
+    6
    ],
    [
     "Insulina 10 U con 25 g de glucosa EV, o salbutamol nebulizado",
-    4
+    5
    ],
    [
     "Sonda vesical para desobstruir",
@@ -218,6 +214,10 @@
    [
     "Suspende enalapril, espironolactona e ibuprofeno",
     3
+   ],
+   [
+    "Monitorización continua, con control de diuresis",
+    2
    ]
   ],
   "q7": [

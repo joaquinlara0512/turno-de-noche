@@ -140,7 +140,7 @@
     3
    ],
    [
-    "Manejo inicial: monitor, vía venosa y evaluar estabilidad",
+    "Manejo inicial: evaluar estabilidad y vía venosa",
     3
    ]
   ],
@@ -180,20 +180,20 @@
   ],
   "q6": [
    [
-    "Indicaciones generales: reposo, régimen liviano y monitorización",
-    4
-   ],
-   [
     "Control de frecuencia con betabloqueador, con dosis",
-    7
+    8
    ],
    [
     "Calcula el CHA₂DS₂-VASc: 2 puntos",
-    3
+    4
    ],
    [
     "Anticoagulación: anticoagulante oral directo, o enoxaparina 1 mg/kg cada 12 horas",
     6
+   ],
+   [
+    "Monitorización continua",
+    2
    ]
   ],
   "q7": [

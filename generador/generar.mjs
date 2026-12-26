@@ -24,7 +24,7 @@ const FORMATO = `Mismas claves que el ejemplo, con estas exigencias:
   q2 plan de estudio: 2 o 3 criterios con los exámenes agrupados; "Justifica para qué pide cada examen"; "Manejo inicial: ..." con 1 o 2 medidas mientras llegan.
   q3 qué concluye de los resultados: solo las alteraciones importantes.
   q4 diagnósticos definitivos: la lista de diagnósticos, sin explicaciones ni conducta.
-  q6 indicaciones: el primer criterio es "Indicaciones generales: reposo, régimen y monitorización", con el tipo que corresponde, y vale 4. Después: oxígeno con meta solo si está hipoxémico; fármacos con dosis; procedimiento o interconsulta; fármacos que suspende; control de exámenes si es clave.
+  q6 indicaciones: fármacos con dosis; oxígeno con meta solo si está hipoxémico; procedimiento o interconsulta; fármacos que suspende; control de exámenes si es clave. Reposo y régimen NO dan puntos y no aparecen en la pauta. "Monitorización continua" va solo si el paciente está grave o inestable, como último criterio y con 2 puntos.
   q7 lo que pregunta el evento: qué pasó y la conducta.
   No pongas criterios de educación, prevención, plan de alta, mnemotecnias, nombres de estudios ni detalles de especialista. No pidas en ninguna parte a qué unidad va el paciente, tampoco en errores. Todo criterio debe poder responderse con la ficha y estar en la respuesta modelo.
 - modelo: respuesta ideal de cada pregunta, breve. pistas: una por pregunta, sin dar la respuesta. La pauta, el modelo y las pistas usan las claves q1, q2, q3, q4, q6 y q7.

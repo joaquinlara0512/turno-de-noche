@@ -152,7 +152,7 @@
     3
    ],
    [
-    "Manejo inicial: glicemia capilar, monitor y vía venosa",
+    "Manejo inicial: glicemia capilar y vía venosa",
     3
    ]
   ],
@@ -196,12 +196,8 @@
   ],
   "q6": [
    [
-    "Indicaciones generales: reposo, régimen cero y monitorización con control neurológico",
-    4
-   ],
-   [
     "Baja la presión a menos de 185/110, por ejemplo con labetalol EV",
-    5
+    6
    ],
    [
     "Trombolisis: tenecteplasa 0,25 mg/kg (19 mg) o alteplasa 0,9 mg/kg",
@@ -209,10 +205,14 @@
    ],
    [
     "Trombectomía mecánica",
-    3
+    4
    ],
    [
     "Sin aspirina ni anticoagulante por 24 horas",
+    2
+   ],
+   [
+    "Control seguido de presión y estado neurológico",
     2
    ]
   ],

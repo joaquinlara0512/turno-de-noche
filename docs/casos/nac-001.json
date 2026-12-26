@@ -197,16 +197,12 @@
   ],
   "q6": [
    [
-    "Indicaciones generales: reposo semisentado, régimen cero y monitorización",
+    "Oxígeno con meta sobre 92%, con alto flujo o soporte ventilatorio",
     4
    ],
    [
-    "Oxígeno con meta sobre 92%, con alto flujo o soporte ventilatorio",
-    3
-   ],
-   [
     "Ceftriaxona 2 g EV al día más claritromicina 500 mg cada 12 horas",
-    6
+    7
    ],
    [
     "Cristaloides, y noradrenalina si la PAM sigue bajo 65",
@@ -215,6 +211,10 @@
    [
     "Suspende losartán y metformina",
     3
+   ],
+   [
+    "Monitorización continua",
+    2
    ]
   ],
   "q7": [
