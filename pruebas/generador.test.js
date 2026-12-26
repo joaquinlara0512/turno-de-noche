@@ -40,6 +40,11 @@ test('solo acepta lo que pasa la última revisión', async () => {
   let n = 0; assert.ok(await crear('', id, bien, pedir, async () => ({ problemas: n++ ? [] : [{ grave: true, que: 'dosis' }] }))); assert.equal(n, 2);
 });
 test('la fecha es la de Chile', () => { assert.equal(hoyChile(new Date('2026-12-25T02:00:00Z')), '2026-12-24'); });
+test('la pauta solo pide lo del examen oral', () => {
+  const con = (f) => { const c = structuredClone(casos[0]); f(c); return problemas(c).join(); };
+  assert.match(con((c) => { c.pauta.q6[0][0] = 'Oxígeno'; }), /Indicaciones generales/);
+  assert.match(con((c) => { c.errores.mitad[0][1] = 'Dejarlo fuera de la UCI.'; }), /unidad/);
+});
 test('un caso sin destino es válido, y se quita si la IA lo escribe', () => {
   const c = sinDestino({ ...structuredClone(casos[0]), unidad: ['UTI'] });
   for (const k of ['pauta', 'modelo', 'pistas']) assert.equal(c[k].q5, undefined);

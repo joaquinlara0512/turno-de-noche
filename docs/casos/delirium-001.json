@@ -121,81 +121,73 @@
  "pauta": {
   "q1": [
    [
-    "Identifica síndrome confusional agudo o delirium",
+    "Síndrome confusional agudo o delirium",
+    6
+   ],
+   [
+    "Retención de orina e infección urinaria como primera causa, con tramadol",
     5
    ],
    [
-    "Aplica o nombra criterios de CAM: inicio agudo y fluctuante, inatención, más pensamiento desorganizado o conciencia alterada",
+    "Al menos otros dos diferenciales, como demencia, ACV o cuadro psiquiátrico",
     5
    ],
    [
-    "Plantea primera causa: retención aguda de orina e ITU asociada a opioides y retiro de sonda",
+    "Fundamenta con la historia y el examen físico",
     4
-   ],
-   [
-    "Nombra al menos dos diferenciales como demencia, ACV o debut psiquiátrico",
-    4
-   ],
-   [
-    "Entrega argumentos clínicos a favor o en contra de los diferenciales",
-    2
    ]
   ],
   "q2": [
    [
-    "Examen de orina completa y urocultivo, junto a ultrasonido o cateterismo vesical",
-    4
-   ],
-   [
-    "Laboratorio general: hemograma, PCR, función renal y electrolitos plasmáticos",
+    "Orina completa y urocultivo",
     3
    ],
    [
-    "Revisión de fármacos y suspensión inmediata de tramadol u otros anticolinérgicos",
+    "Ecografía vesical o medición del residuo",
     3
    ],
    [
-    "Medidas no farmacológicas inmediatas: orientación ambiental, luz día/noche y acompañamiento familiar",
+    "Hemograma, PCR, función renal y electrolitos",
     3
    ],
    [
-    "Evitar contención física y contraindicar benzodiacepinas de entrada",
-    2
+    "Justifica para qué pide cada examen",
+    3
+   ],
+   [
+    "Manejo inicial: vaciar la vejiga y suspender tramadol",
+    3
    ]
   ],
   "q3": [
    [
-    "Globo vesical confirmado con residuo de 680 mL",
+    "Globo vesical, con 680 mL",
     3
    ],
    [
-    "Infección del tracto urinario activa por sedimento francamente inflamatorio",
+    "Orina inflamatoria: infección urinaria",
     3
    ],
    [
-    "Injuria renal aguda probablemente obstructiva y prerrenal",
+    "Falla renal aguda obstructiva",
     2
    ],
    [
-    "Leucocitosis y PCR elevada que confirman proceso infeccioso intercurrente",
-    1
-   ],
-   [
-    "Neuroimagen que descarta evento vascular agudo",
-    1
+    "TC sin hemorragia ni infarto",
+    2
    ]
   ],
   "q4": [
    [
-    "Delirium mixto o hiperactivo desencadenado por retención urinaria e ITU",
+    "Delirium por retención de orina e infección urinaria",
     5
    ],
    [
-    "Factores precipitantes adicionales: uso de tramadol, hiponatremia leve y postoperatorio de cadera",
+    "Falla renal aguda posrenal",
     3
    ],
    [
-    "Injuria renal aguda postrenal corregible",
+    "Hiponatremia leve",
     2
    ]
   ],
@@ -211,37 +203,37 @@
   ],
   "q6": [
    [
-    "Cateterismo vesical para descompresión inmediata, dejando sonda Foley transitoria a caída libre",
+    "Indicaciones generales: reposo relativo asistido, régimen y control de signos vitales",
     4
    ],
    [
-    "Antibioticoterapia dirigida a ITU como ceftriaxona 1 g EV al día",
+    "Sonda vesical",
     4
    ],
    [
-    "Suspender tramadol y ajustar analgesia con paracetamol horario",
+    "Ceftriaxona 1 g EV al día",
     4
    ],
    [
-    "Protocolo no farmacológico completo: reloj visible, calendario, acompañamiento por familiar, hidratación y movilización",
+    "Suspende tramadol y deja paracetamol",
     4
    ],
    [
-    "Manejo farmacológico de agitación solo si hay riesgo vital o de retiro de accesos, con haloperidol 0,5 a 1 mg, nunca benzodiacepinas",
+    "Medidas no farmacológicas: acompañamiento, reloj, luz de día y movilización",
     4
    ]
   ],
   "q7": [
    [
-    "Rechaza enfáticamente el uso de lorazepam o benzodiacepinas",
+    "Rechaza el lorazepam",
     4
    ],
    [
-    "Explica el riesgo de agitación paradójica, caídas y empeoramiento cognitivo",
+    "Explica por qué: empeora el delirium y aumenta las caídas",
     3
    ],
    [
-    "Indica desescalar con contención verbal y familiar; si hay riesgo grave, autoriza haloperidol 0,5 mg oral o EV en dosis mínima",
+    "Contención verbal, y haloperidol 0,5 mg solo si hay riesgo grave",
     3
    ]
   ]
@@ -250,9 +242,9 @@
   "q1": "El paciente cursa con un delirium o síndrome confusional agudo, evaluado mediante CAM positivo por inicio agudo y fluctuante, inatención y pensamiento desorganizado. La primera causa es una retención aguda de orina asociada a una infección urinaria, favorecida por el uso de tramadol postoperatorio y el retiro de la sonda. Los diferenciales son un deterioro cognitivo mayor previo descompensado, un ACV (alejado por la ausencia de focalidad motora y el TAC normal), y una psicosis tardía, improbable a esta edad y sin antecedentes.",
   "q2": "Solicito sedimento de orina y urocultivo, ultrasonido vesical o cateterismo para medir residuo urinario, hemograma, PCR, función renal y electrolitos. Mientras llegan los resultados: instalar catéter vesical de alivio ante la sospecha de globo, suspender el tramadol, asegurar analgesia con paracetamol, promover el acompañamiento de un familiar, mantener iluminación diurna adecuada, evitar ataduras físicas y no administrar benzodiacepinas.",
   "q3": "El ultrasonido confirma globo vesical con 680 mL y el sedimento demuestra una infección urinaria aguda. Hay leucocitosis, elevación de PCR y una injuria renal aguda secundaria a la uropatía obstructiva baja. La hiponatremia leve es un cotrigger metabólico. El TAC cerebral descarta sangrado o infartos de gran vaso, confirmando el origen sistémico del cuadro.",
-  "q4": "Delirium mixto desencadenado por retención aguda de orina e infección del tracto urinario en el contexto de analgesia con tramadol y postoperatorio de artroplastia de cadera. Presenta además una injuria renal aguda postrenal corregible.",
+  "q4": "Delirium mixto desencadenado por retención aguda de orina e infección del tracto urinario en el contexto de analgesia con tramadol y postoperatorio de artroplastia de cadera. Presenta además una injuria renal aguda postrenal corregible. Hiponatremia leve.",
   "q5": "Sala básica o cuidados medios. No presenta inestabilidad hemodinámica ni falla ventilatoria. Ingresarlo a UTI agravaría el delirium por privación de sueño, ruido ambiental constante y restricción del acompañamiento familiar.",
-  "q6": "Reposo relativo asistido con movilización en cama. Régimen común asistido con adecuada hidratación oral. Descompresión vesical con sonda Foley a caída libre por 24 a 48 horas. Iniciar ceftriaxona 1 g EV al día por la ITU. Suspender tramadol; dejar paracetamol 1 g cada 8 horas oral. Aplicar paquete no farmacológico: permitir presencia continua de su esposa, colocar reloj de pared y calendario visibles, evitar sujeciones físicas, mantener audífonos o anteojos si los usa. Si presenta agitación con riesgo vital inminente, usar haloperidol 0,5 a 1 mg oral o EV como rescate puntual, nunca benzodiacepinas.",
+  "q6": "Reposo relativo asistido con movilización en cama. Régimen común asistido con adecuada hidratación oral. Control de signos vitales. Descompresión vesical con sonda Foley a caída libre por 24 a 48 horas. Iniciar ceftriaxona 1 g EV al día por la ITU. Suspender tramadol; dejar paracetamol 1 g cada 8 horas oral. Aplicar paquete no farmacológico: permitir presencia continua de su esposa, colocar reloj de pared y calendario visibles, evitar sujeciones físicas, mantener audífonos o anteojos si los usa. Si presenta agitación con riesgo vital inminente, usar haloperidol 0,5 a 1 mg oral o intramuscular como rescate puntual, nunca benzodiacepinas.",
   "q7": "Rechazo la indicación de lorazepam. Las benzodiacepinas empeoran el delirium, pueden generar agitación paradójica y triplican el riesgo de caídas. El plan es intentar contención verbal y ambiental con apoyo de su acompañante. Si existe riesgo crítico para su seguridad física o de la prótesis que no cede a medidas ambientales, indico haloperidol 0,5 mg por vía oral o intramuscular, monitorizando el intervalo QT y la respuesta clínica."
  },
  "pistas": {
@@ -289,8 +281,8 @@
    ]
   ],
   "extra": [
-   "Menciona los 4 criterios del CAM (Confusion Assessment Method).",
-   "Utiliza la mnemotecnia PINCHES (Pain, Infection, Nutrition, Constipation, Hydration, Electrolytes, Surgery/Sleep) para causas reversibles.",
+   "Nombra los criterios del CAM.",
+   "Nombra otras causas reversibles de delirium.",
    "Aclara que los antipsicóticos no reducen la duración del delirium ni la mortalidad, solo se usan por seguridad inmediata."
   ]
  },

@@ -121,11 +121,11 @@
  "pauta": {
   "q1": [
    [
-    "Shock, con componente hipovolémico, y compromiso de conciencia",
-    5
+    "Shock con compromiso de conciencia y deshidratación",
+    6
    ],
    [
-    "Crisis suprarrenal como primera hipótesis",
+    "Crisis suprarrenal como primera sospecha",
     5
    ],
    [
@@ -133,53 +133,61 @@
     5
    ],
    [
-    "Da argumentos: hiperpigmentación, hipoglicemia y tratamiento hormonal interrumpido",
-    5
+    "Fundamenta con la historia y el examen físico",
+    4
    ]
   ],
   "q2": [
    [
-    "Electrolitos, función renal, gases, glicemia, cortisol y ACTH",
-    4
+    "Electrolitos, función renal, gases y glicemia",
+    3
    ],
    [
-    "ECG, y hemocultivos u otra búsqueda del gatillo",
-    2
+    "Cortisol y ACTH",
+    3
    ],
    [
-    "Hidrocortisona 100 mg EV de inmediato, sin esperar el cortisol",
-    6
+    "ECG y hemocultivos",
+    3
    ],
    [
-    "Suero fisiológico rápido y glucosa EV por la hipoglicemia",
+    "Justifica para qué pide cada examen",
+    3
+   ],
+   [
+    "Manejo inicial: hidrocortisona 100 mg EV y suero, sin esperar el cortisol",
     3
    ]
   ],
   "q3": [
    [
-    "Hiponatremia e hiperkalemia por déficit severo de mineralocorticoides",
+    "Hiponatremia con hiperkalemia",
     3
    ],
    [
-    "Hipoglicemia por falta de cortisol, y acidosis metabólica con falla renal prerrenal",
-    3
+    "Hipoglicemia",
+    2
    ],
    [
-    "Cortisol sérico de 1,8 mcg/dL con ACTH elevada confirma la insuficiencia suprarrenal primaria",
-    4
+    "Acidosis metabólica con falla renal",
+    2
+   ],
+   [
+    "Cortisol bajo con ACTH alta: insuficiencia suprarrenal primaria",
+    3
    ]
   ],
   "q4": [
    [
-    "Crisis suprarrenal aguda desencadenada por gastroenteritis aguda",
+    "Crisis suprarrenal aguda, gatillada por gastroenteritis",
     4
    ],
    [
-    "Shock hipovolémico y distributivo",
+    "Shock",
     3
    ],
    [
-    "Trastorno hidroelectrolítico y metabólico severo (hiponatremia, hiperkalemia e hipoglicemia)",
+    "Hiponatremia, hiperkalemia e hipoglicemia",
     3
    ]
   ],
@@ -195,29 +203,29 @@
   ],
   "q6": [
    [
-    "Hidrocortisona 200 mg en 24 horas: infusión, o 50 mg EV cada 6 horas",
-    5
-   ],
-   [
-    "Suero fisiológico 1.000 mL en la primera hora, y sigue según respuesta",
-    5
-   ],
-   [
-    "Corrige la hipoglicemia y controla HGT cada 1 a 2 horas",
-    3
-   ],
-   [
-    "Controla sodio y potasio cada 4 a 6 horas: el sodio no debe subir más de 8 a 10 puntos en 24 horas",
+    "Indicaciones generales: reposo, régimen cero y monitorización",
     4
    ],
    [
-    "Monitor, régimen cero al inicio, y busca y trata el gatillo",
+    "Hidrocortisona 200 mg en 24 horas: infusión, o 50 mg EV cada 6 horas",
+    6
+   ],
+   [
+    "Suero fisiológico EV, 1.000 mL en la primera hora",
+    4
+   ],
+   [
+    "Glucosa EV, con control de HGT cada 1 a 2 horas",
+    3
+   ],
+   [
+    "Control de sodio y potasio cada 4 a 6 horas",
     3
    ]
   ],
   "q7": [
    [
-    "Reconoce shock que no responde a volumen ni corticoides",
+    "Sospecha shock séptico",
     3
    ],
    [
@@ -225,7 +233,7 @@
     3
    ],
    [
-    "Sospecha sepsis: cultivos y antibiótico empírico de inmediato",
+    "Cultivos y antibiótico EV de amplio espectro",
     4
    ]
   ]
@@ -236,7 +244,7 @@
   "q3": "Los exámenes muestran hiponatremia e hiperkalemia por falta de aldosterona, hipoglicemia por falta de cortisol, y falla renal prerrenal con acidosis metabólica. El cortisol sérico de 1,8 mcg/dL con ACTH alta confirma el diagnóstico de insuficiencia suprarrenal primaria en crisis.",
   "q4": "Crisis suprarrenal aguda desencadenada por gastroenteritis aguda, en shock mixto, asociada a hiponatremia, hiperkalemia e hipoglicemia severas.",
   "q5": "UTI o UCI: está en shock, necesita controles seguidos de sodio, potasio y glicemia, y puede requerir noradrenalina.",
-  "q6": "Régimen cero al inicio y monitor. Hidrocortisona 100 mg EV ya puesta, y luego 200 mg en 24 horas, en infusión o 50 mg cada 6 horas. Suero fisiológico según respuesta. Glucosa al 30%, 40 a 50 mL EV, y HGT cada 1 a 2 horas. Sodio y potasio cada 4 a 6 horas, sin subir el sodio más de 8 a 10 puntos en 24 horas. La fludrocortisona se retoma cuando la hidrocortisona baje de 50 mg al día. Tratar el gatillo.",
+  "q6": "Reposo, régimen cero al inicio y monitor. Hidrocortisona 100 mg EV ya puesta, y luego 200 mg en 24 horas, en infusión o 50 mg cada 6 horas. Suero fisiológico según respuesta. Glucosa al 30%, 40 a 50 mL EV, y HGT cada 1 a 2 horas. Sodio y potasio cada 4 a 6 horas, sin subir el sodio más de 8 a 10 puntos en 24 horas. La fludrocortisona se retoma cuando la hidrocortisona baje de 50 mg al día. Tratar el gatillo.",
   "q7": "Shock que no responde a volumen ni corticoides: hay que pensar en sepsis. Noradrenalina con meta de PAM 65, hemocultivos y antibiótico de amplio espectro de inmediato. Confirmar que la hidrocortisona está pasando y reevaluar volumen y lactato."
  },
  "pistas": {
@@ -274,9 +282,9 @@
    ]
   ],
   "extra": [
-   "Explica la regla de los días de enfermedad: duplicar o triplicar el corticoide oral.",
+   "Explica que la hiperpigmentación se debe a la ACTH alta.",
    "Explica que 50 mg o más de hidrocortisona al día ya cubren el efecto mineralocorticoide.",
-   "Indica hidrocortisona inyectable de emergencia y una tarjeta de alerta para el alta."
+   "Nombra el riesgo de corregir muy rápido el sodio, y su límite en 24 horas."
   ]
  },
  "frase": "Si sospechas crisis suprarrenal, no esperes el cortisol.",

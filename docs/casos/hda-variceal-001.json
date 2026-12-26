@@ -116,74 +116,74 @@
  "pauta": {
   "q1": [
    [
-    "Hemorragia digestiva alta con shock hipovolémico como síndrome clínico",
-    5
-   ],
-   [
-    "Rotura de várices esofágicas como primera sospecha fundamentada en estigmas de hepatopatía e hipertensión portal",
+    "Hemorragia digestiva alta con shock hipovolémico, y daño hepático crónico",
     6
    ],
    [
-    "Al menos otros dos diferenciales como úlcera péptica, Mallory-Weiss o gastropatía hipertensiva",
+    "Várices esofágicas como primera sospecha",
     5
    ],
    [
-    "Entrega argumentos a favor y en contra de cada diagnóstico",
+    "Al menos otros dos diferenciales, como úlcera péptica, Mallory-Weiss o gastropatía hipertensiva",
+    5
+   ],
+   [
+    "Fundamenta con la historia y el examen físico",
     4
    ]
   ],
   "q2": [
    [
-    "Hemograma completo, grupo sanguíneo y pruebas cruzadas",
+    "Hemograma, grupo sanguíneo y pruebas cruzadas",
     3
    ],
    [
-    "Pruebas de coagulación, función renal, electrolitos, pruebas hepáticas y lactato",
+    "Coagulación, función renal, electrolitos, pruebas hepáticas y lactato",
     3
    ],
    [
-    "Reanimación inmediata: vía aérea, monitor y dos accesos venosos periféricos gruesos con cristaloides cautelosos",
+    "Endoscopía digestiva alta dentro de 12 horas",
     3
    ],
    [
-    "Inicio precoz de fármaco vasoactivo (terlipresina u octreotide) y ceftriaxona EV empírica",
-    4
+    "Justifica para qué pide cada examen",
+    3
    ],
    [
-    "Endoscopía digestiva alta precoz",
-    2
+    "Manejo inicial: dos vías venosas gruesas y cristaloides",
+    3
    ]
   ],
   "q3": [
    [
-    "Anemia aguda grave con trombocitopenia por hiperesplenismo",
+    "Anemia grave con plaquetas bajas",
     3
    ],
    [
-    "Coagulopatía, hipoalbuminemia e hiperbilirrubinemia atribuibles a disfunción hepática crónica",
+    "INR y bilirrubina altos, albúmina baja: daño hepático",
     3
    ],
    [
-    "BUN alto con creatinina normal compatible con absorción de sangre enteral e hipoperfusión",
+    "BUN alto con creatinina normal: sangrado alto",
     2
    ],
    [
-    "Endoscopía confirma sangrado variceal esofágico y permite terapia mecánica con ligadura",
+    "Endoscopía con várices sangrantes",
     2
    ]
   ],
   "q4": [
    [
-    "Hemorragia digestiva alta variceal tratada con ligadura endoscópica",
+    "Hemorragia digestiva alta variceal",
     5
    ],
    [
-    "Shock hipovolémico en fase de estabilización",
-    3
+    "Shock hipovolémico",
+    2
    ],
    [
-    "Cirrosis hepática descompensada de origen etílico (Child-Pugh y MELD elevados)",
-    2
+    "Cirrosis o daño hepático crónico descompensado",
+    3
    ]
   ],
   "q5": [
@@ -198,42 +198,34 @@
   ],
   "q6": [
    [
-    "Régimen cero, reposo absoluto, monitorización hemodinámica continua y control horario de diuresis",
-    3
-   ],
-   [
-    "Fármaco vasoactivo: Terlipresina 2 mg EV cada 4 horas (o infusión continua) u Octreotide 50 µg en bolo seguido de 50 µg/h por 2 a 5 días",
-    5
-   ],
-   [
-    "Ceftriaxona 1 g al día EV por 7 días como profilaxis de infecciones bacterianas y peritonitis bacteriana espontánea",
+    "Indicaciones generales: reposo absoluto, régimen cero y monitorización con diuresis",
     4
    ],
    [
-    "Estrategia transfusional restrictiva de glóbulos rojos: transfundir con hemoglobina menor a 7 g/dL, con meta entre 7 y 8 g/dL",
+    "Terlipresina 2 mg EV cada 4 horas, u octreotide en infusión",
+    6
+   ],
+   [
+    "Ceftriaxona EV 1 g al día",
     5
    ],
    [
-    "Endoscopía dentro de las primeras 12 horas desde el ingreso una vez alcanzada la reanimación inicial",
-    3
+    "Transfunde glóbulos rojos con hemoglobina bajo 7, con meta de 7 a 8",
+    5
    ]
   ],
   "q7": [
    [
-    "Diagnostica resangrado variceal precoz o falla del tratamiento endoscópico inicial",
+    "Reconoce resangrado variceal",
     3
    ],
    [
-    "Asegura vía aérea (intubación orotraqueal) y reinicia reanimación volumétrica guiada",
-    2
-   ],
-   [
-    "Segunda endoscopía terapéutica o colocación de balón de taponamiento (Sengstaken-Blakemore) o prótesis esofágica como puente",
+    "Protege la vía aérea y reanima con glóbulos rojos",
     3
    ],
    [
-    "Plantea derivación urgente para TIPS (shunt portosistémico intrahepático transyugular) de rescate",
-    2
+    "Nueva endoscopía, y balón o TIPS si fracasa",
+    4
    ]
   ]
  },
@@ -243,7 +235,7 @@
   "q3": "Anemia aguda severa con trombocitopenia por secuestro esplénico. INR elevado e hiperbilirrubinemia por falla hepática. BUN elevado por digestión de proteínas hemáticas. Lactato alto por hipoperfusión. La endoscopía confirma y trata la rotura de várices esofágicas.",
   "q4": "Hemorragia digestiva alta variceal resuelta con ligadura elástica, shock hipovolémico compensado y cirrosis hepática descompensada probablemente de etiología etílica.",
   "q5": "UCI (o UTI): requiere monitorización continua, perfusión de fármacos vasoactivos, vigilancia estrecha de resangrado y riesgo de encefalopatía o deterioro respiratorio.",
-  "q6": "Régimen cero, reposo semisentado y monitorización horaria. Infundir terlipresina 2 mg EV cada 4 h (o bolo de octreotide 50 µg y mantención 50 µg/h) por 2 a 5 días. Ceftriaxona 1 g EV cada 24 horas por 7 días. Transfusión restrictiva con glóbulos rojos solo si Hb cae bajo 7 g/dL (meta 7-8 g/dL). Endoscopía digestiva alta dentro de las primeras 12 horas. Suspender cualquier sedante o nefrotóxico.",
+  "q6": "Régimen cero, reposo semisentado y monitorización horaria. Infundir terlipresina 2 mg EV cada 4 h (o bolo de octreotide 50 µg y mantención 50 µg/h) por 2 a 5 días. Ceftriaxona 1 g EV cada 24 horas por 7 días. Transfusión restrictiva con glóbulos rojos solo si Hb cae bajo 7 g/dL (meta 7-8 g/dL). Suspender cualquier sedante o nefrotóxico.",
   "q7": "Se trata de un resangrado variceal precoz. Conducta: intubación orotraqueal para proteger vía aérea, reanimación con glóbulos rojos restrictiva, optimizar vasoactivo y repetir endoscopía de urgencia. Si fracasa: balón de Sengstaken-Blakemore o prótesis esofágica autoexpandible como puente hacia TIPS urgente."
  },
  "pistas": {

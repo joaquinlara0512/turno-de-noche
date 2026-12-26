@@ -20,7 +20,7 @@ test('puntaje perfecto, mitad y reprobación', () => {
   const m = M.puntuar(c, { cumple: lleno(c), desempeno: 15, mitad: [0] }); assert.equal(m.pts.q6, 10); assert.equal(m.total, 90);
   assert.equal(M.puntuar(c, { cumple: lleno(c), desempeno: 15, reprueba: [0] }).nota, 3.9);
   assert.equal(M.puntuar(c, { cumple: lleno(c, 0), desempeno: 0 }).nota, 1);
-  assert.equal(M.puntuar(c, { cumple: { q1: [9, 'x', -3] }, desempeno: 99, reprueba: [44], mitad: [8], extra: [7] }).total, 19);
+  assert.equal(M.puntuar(c, { cumple: { q1: [9, 'x', -3] }, desempeno: 99, reprueba: [44], mitad: [8], extra: [7] }).total, 21);
   assert.equal(M.puntuar(c, { cumple: lleno(c), desempeno: 10, extra: [0] }, 2).total, 93);
 });
 test('un turno guardado cuando se pedía el destino conserva su puntaje', () => {

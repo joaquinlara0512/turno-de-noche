@@ -123,52 +123,48 @@
  "pauta": {
   "q1": [
    [
-    "Hemorragia digestiva alta como síndrome",
+    "Hemorragia digestiva alta con compromiso hemodinámico",
+    6
+   ],
+   [
+    "Úlcera péptica por antiinflamatorios como primera sospecha",
     5
-   ],
-   [
-    "Compromiso hemodinámico o hipovolemia",
-    3
-   ],
-   [
-    "Úlcera péptica por antiinflamatorios como primera causa",
-    4
    ],
    [
     "Al menos otros dos diferenciales, como gastritis erosiva, várices, cáncer gástrico o Mallory-Weiss",
     5
    ],
    [
-    "Da argumentos a favor o en contra",
-    3
+    "Fundamenta con la historia y el examen físico",
+    4
    ]
   ],
   "q2": [
    [
-    "Hemograma con hemoglobina, y grupo con pruebas cruzadas",
-    4
-   ],
-   [
-    "Coagulación, función renal y BUN",
+    "Hemograma, grupo sanguíneo y pruebas cruzadas",
     3
    ],
    [
-    "Endoscopía alta, para diagnóstico y tratamiento",
-    4
+    "Coagulación, función renal, pruebas hepáticas y lactato",
+    3
    ],
    [
-    "ECG y troponina, por su enfermedad coronaria",
-    2
+    "Endoscopía digestiva alta",
+    3
    ],
    [
-    "Dos vías gruesas y cristaloides mientras llegan",
-    2
+    "Justifica para qué pide cada examen",
+    3
+   ],
+   [
+    "Manejo inicial: dos vías venosas gruesas y cristaloides",
+    3
    ]
   ],
   "q3": [
    [
-    "Anemia aguda grave: cayó casi 7 puntos",
-    3
+    "Anemia aguda grave",
+    4
    ],
    [
     "BUN alto con creatinina normal: apoya origen alto",
@@ -176,29 +172,21 @@
    ],
    [
     "Lactato elevado: hipoperfusión",
-    2
-   ],
-   [
-    "Coagulación y pruebas hepáticas normales: alejan várices",
-    1
-   ],
-   [
-    "Sin isquemia miocárdica por ahora",
-    1
+    3
    ]
   ],
   "q4": [
    [
-    "Hemorragia digestiva alta, probable úlcera péptica por naproxeno y aspirina",
-    5
+    "Hemorragia digestiva alta, probable úlcera péptica",
+    4
    ],
    [
     "Shock hipovolémico inicial o compromiso hemodinámico",
     3
    ],
    [
-    "Anemia aguda en paciente coronario",
-    2
+    "Anemia aguda grave",
+    3
    ]
   ],
   "q5": [
@@ -213,24 +201,28 @@
   ],
   "q6": [
    [
-    "Régimen cero y monitorización con control de hemoglobina seriado",
+    "Indicaciones generales: reposo, régimen cero y monitorización",
     4
    ],
    [
-    "Transfunde glóbulos rojos, con umbral de 8 por ser coronario",
-    5
+    "Dos vías venosas gruesas y cristaloides, con hemoglobina seriada",
+    3
    ],
    [
-    "Omeprazol EV en dosis alta, por ejemplo 80 mg en bolo",
+    "Transfunde glóbulos rojos, con umbral de 8 por ser coronario",
+    4
+   ],
+   [
+    "Omeprazol 80 mg EV en bolo y luego dosis de mantención",
     4
    ],
    [
     "Endoscopía dentro de 24 horas, ya reanimado",
-    4
+    3
    ],
    [
-    "Suspende naproxeno, y bisoprolol mientras esté hipotenso",
-    3
+    "Suspende naproxeno",
+    2
    ]
   ],
   "q7": [
@@ -239,16 +231,12 @@
     3
    ],
    [
-    "Reanima de nuevo: volumen y glóbulos rojos",
-    2
-   ],
-   [
-    "Repite la endoscopía con tratamiento",
+    "Reanima con volumen y glóbulos rojos",
     3
    ],
    [
-    "Si falla: embolización por radiología o cirugía",
-    2
+    "Repite la endoscopía con tratamiento",
+    4
    ]
   ]
  },
@@ -328,5 +316,46 @@
    "u": "https://www.mdcalc.com/guidelines/10362/acg/upper-gastrointestinal-ulcer-bleeding"
   }
  ],
- "origen": "revisado"
+ "origen": "revisado",
+ "antes": {
+  "q1": [
+   "Hemorragia digestiva alta como síndrome",
+   "Compromiso hemodinámico o hipovolemia",
+   "Úlcera péptica por antiinflamatorios como primera causa",
+   "Al menos otros dos diferenciales, como gastritis erosiva, várices, cáncer gástrico o Mallory-Weiss",
+   "Da argumentos a favor o en contra"
+  ],
+  "q2": [
+   "Hemograma con hemoglobina, y grupo con pruebas cruzadas",
+   "Coagulación, función renal y BUN",
+   "Endoscopía alta, para diagnóstico y tratamiento",
+   "ECG y troponina, por su enfermedad coronaria",
+   "Dos vías gruesas y cristaloides mientras llegan"
+  ],
+  "q3": [
+   "Anemia aguda grave: cayó casi 7 puntos",
+   "BUN alto con creatinina normal: apoya origen alto",
+   "Lactato elevado: hipoperfusión",
+   "Coagulación y pruebas hepáticas normales: alejan várices",
+   "Sin isquemia miocárdica por ahora"
+  ],
+  "q4": [
+   "Hemorragia digestiva alta, probable úlcera péptica por naproxeno y aspirina",
+   "Shock hipovolémico inicial o compromiso hemodinámico",
+   "Anemia aguda en paciente coronario"
+  ],
+  "q6": [
+   "Régimen cero y monitorización con control de hemoglobina seriado",
+   "Transfunde glóbulos rojos, con umbral de 8 por ser coronario",
+   "Omeprazol EV en dosis alta, por ejemplo 80 mg en bolo",
+   "Endoscopía dentro de 24 horas, ya reanimado",
+   "Suspende naproxeno, y bisoprolol mientras esté hipotenso"
+  ],
+  "q7": [
+   "Reconoce resangrado",
+   "Reanima de nuevo: volumen y glóbulos rojos",
+   "Repite la endoscopía con tratamiento",
+   "Si falla: embolización por radiología o cirugía"
+  ]
+ }
 }

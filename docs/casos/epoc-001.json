@@ -119,62 +119,58 @@
   "q1": [
    [
     "Insuficiencia respiratoria aguda, con síndrome bronquial obstructivo",
-    4
+    6
    ],
    [
     "EPOC exacerbado como primera sospecha",
-    4
-   ],
-   [
-    "Lo fundamenta con los tres síntomas: disnea, volumen y purulencia del desgarro",
-    4
+    5
    ],
    [
     "Al menos otros dos diferenciales, como neumonía, neumotórax, TEP o insuficiencia cardíaca",
     5
    ],
    [
-    "Da argumentos a favor o en contra",
-    3
+    "Fundamenta con la historia y el examen físico",
+    4
    ]
   ],
   "q2": [
    [
-    "Gases arteriales, para medir pCO₂ y pH",
-    4
-   ],
-   [
-    "Radiografía de tórax, para neumonía o neumotórax",
+    "Gases arteriales",
     3
    ],
    [
-    "Hemograma, PCR, función renal y electrolitos",
-    2
+    "Radiografía de tórax",
+    3
    ],
    [
-    "ECG y estudio viral",
-    2
+    "Hemograma, PCR, función renal, electrolitos y panel viral",
+    3
    ],
    [
-    "Oxígeno controlado con meta 88 a 92% y broncodilatador, sin esperar",
-    4
+    "Justifica para qué pide cada examen",
+    3
+   ],
+   [
+    "Manejo inicial: oxígeno con meta 88 a 92% y broncodilatador",
+    3
    ]
   ],
   "q3": [
    [
-    "Insuficiencia respiratoria global o hipercápnica",
+    "Insuficiencia respiratoria global, con pCO₂ alta",
+    4
+   ],
+   [
+    "Acidosis respiratoria",
     3
    ],
    [
-    "Acidosis respiratoria aguda sobre crónica, con bicarbonato alto",
-    3
+    "Radiografía sin neumonía ni neumotórax",
+    1
    ],
    [
-    "Cumple criterio de ventilación no invasiva: pH bajo 7,35 con pCO₂ sobre 45",
-    2
-   ],
-   [
-    "Sin neumonía ni neumotórax; influenza como gatillo",
+    "Influenza A como descompensante",
     2
    ]
   ],
@@ -184,11 +180,11 @@
     4
    ],
    [
-    "Insuficiencia respiratoria hipercápnica con acidosis respiratoria",
+    "Insuficiencia respiratoria aguda global",
     4
    ],
    [
-    "Influenza A, con posible sobreinfección bacteriana",
+    "Infección por influenza A",
     2
    ]
   ],
@@ -204,42 +200,42 @@
   ],
   "q6": [
    [
-    "Oxígeno controlado con meta de 88 a 92%",
-    5
-   ],
-   [
-    "Ventilación no invasiva",
-    5
-   ],
-   [
-    "Salbutamol más ipratropio nebulizados",
-    3
-   ],
-   [
-    "Corticoide: prednisona 40 mg al día por 5 días, o equivalente EV",
-    3
-   ],
-   [
-    "Antibiótico por purulencia y necesidad de ventilación, y oseltamivir",
+    "Indicaciones generales: reposo semisentado, régimen cero y monitorización",
     4
+   ],
+   [
+    "Oxígeno con meta de 88 a 92%",
+    3
+   ],
+   [
+    "Ventilación no invasiva, con control de gases",
+    5
+   ],
+   [
+    "Salbutamol con ipratropio nebulizados",
+    3
+   ],
+   [
+    "Corticoide: prednisona 40 mg al día o equivalente EV",
+    3
+   ],
+   [
+    "Antibiótico, y oseltamivir por la influenza",
+    2
    ]
   ],
   "q7": [
    [
     "Hipercapnia agravada por exceso de oxígeno",
-    3
+    4
    ],
    [
     "Baja el oxígeno a meta de 88 a 92%, sin suspenderlo",
     3
    ],
    [
-    "Optimiza la ventilación no invasiva y repite gases en 30 a 60 minutos",
-    2
-   ],
-   [
-    "Intubación si empeora, no protege la vía aérea o no responde",
-    2
+    "Vuelve a la ventilación no invasiva, e intuba si no responde",
+    3
    ]
   ]
  },
@@ -249,7 +245,7 @@
   "q3": "Insuficiencia respiratoria global. Acidosis respiratoria aguda sobre crónica: el bicarbonato alto delata retención previa. pH 7,29 con pCO₂ 64: tiene indicación de ventilación no invasiva. Radiografía sin neumonía ni neumotórax. Influenza A como gatillo.",
   "q4": "EPOC exacerbado grave, gatillado por influenza A con posible sobreinfección bacteriana. Insuficiencia respiratoria hipercápnica con acidosis respiratoria aguda sobre crónica.",
   "q5": "UTI: necesita ventilación no invasiva, gases seriados y vigilancia por si hay que intubar.",
-  "q6": "Reposo semisentada, régimen cero mientras se adapta a la ventilación. Oxígeno para 88 a 92%. Ventilación no invasiva y gases en 30 a 60 minutos. Salbutamol 2,5 mg con ipratropio 0,5 mg nebulizados. Prednisona 40 mg al día por 5 días, o corticoide EV si no traga. Antibiótico, por ejemplo amoxicilina con ácido clavulánico, y oseltamivir. Tromboprofilaxis y aislamiento por gotitas.",
+  "q6": "Reposo semisentada, monitorización continua, régimen cero mientras se adapta a la ventilación. Oxígeno para 88 a 92%. Ventilación no invasiva y gases en 30 a 60 minutos. Salbutamol 2,5 mg con ipratropio 0,5 mg nebulizados. Prednisona 40 mg al día por 5 días, o corticoide EV si no traga. Antibiótico, por ejemplo amoxicilina con ácido clavulánico, y oseltamivir. Tromboprofilaxis y aislamiento por gotitas.",
   "q7": "Le dieron demasiado oxígeno: empeoró la hipercapnia. Se baja la FiO₂ hasta saturar 88 a 92%, sin quitarlo de golpe, se vuelve a la ventilación no invasiva con más soporte y se repiten gases en 30 a 60 minutos. Si no mejora, no despierta o no protege la vía aérea, se intuba."
  },
  "pistas": {
@@ -288,7 +284,7 @@
   ],
   "extra": [
    "Nombra contraindicaciones de ventilación no invasiva.",
-   "Plantea dejar de fumar, vacunas y ajustar inhaladores antes del alta.",
+   "Nombra causas que descompensan un EPOC.",
    "Explica por qué el oxígeno en exceso sube el CO₂."
   ]
  },

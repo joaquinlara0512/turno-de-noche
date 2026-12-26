@@ -119,54 +119,50 @@
   "q1": [
    [
     "Falla renal aguda o síndrome urémico, con anuria",
-    4
+    6
    ],
    [
-    "Sospecha hiperkalemia por bradicardia y debilidad",
+    "Causa obstructiva por próstata, con sospecha de hiperkalemia",
     5
    ],
    [
-    "Causa obstructiva por globo vesical y próstata",
-    4
-   ],
-   [
     "Al menos otros dos diferenciales, como fármacos, prerrenal, necrosis tubular o cardiorrenal",
-    4
+    5
    ],
    [
-    "Da argumentos a favor o en contra",
-    3
+    "Fundamenta con la historia y el examen físico",
+    4
    ]
   ],
   "q2": [
    [
-    "ECG inmediato",
-    4
+    "ECG de inmediato",
+    3
    ],
    [
-    "Potasio, creatinina, BUN y gases venosos",
-    4
+    "Creatinina, BUN, electrolitos, gases y orina completa",
+    3
    ],
    [
     "Ecografía renal y vesical",
     3
    ],
    [
-    "Orina completa",
-    1
+    "Justifica para qué pide cada examen",
+    3
    ],
    [
-    "Monitor y sonda vesical sin esperar el laboratorio",
+    "Manejo inicial: monitor y sonda vesical",
     3
    ]
   ],
   "q3": [
    [
-    "Hiperkalemia grave con cambios en el ECG: riesgo vital",
+    "Hiperkalemia grave con cambios en el ECG",
     4
    ],
    [
-    "Falla renal aguda grave (KDIGO 3)",
+    "Falla renal aguda",
     2
    ],
    [
@@ -180,19 +176,15 @@
   ],
   "q4": [
    [
-    "Hiperkalemia grave con compromiso eléctrico",
+    "Falla renal aguda posrenal por obstrucción prostática",
     4
    ],
    [
-    "Falla renal aguda posrenal por obstrucción prostática",
-    3
+    "Hiperkalemia grave con cambios en el ECG",
+    4
    ],
    [
-    "Acidosis metabólica por falla renal",
-    1
-   ],
-   [
-    "Contribuyen enalapril, espironolactona e ibuprofeno",
+    "Acidosis metabólica",
     2
    ]
   ],
@@ -208,42 +200,38 @@
   ],
   "q6": [
    [
-    "Gluconato de calcio 10%, 30 mL EV en 10 minutos, primero",
-    7
-   ],
-   [
-    "Insulina 10 U con 25 g de glucosa EV, con control de glicemia",
+    "Indicaciones generales: reposo, régimen bajo en potasio y monitorización con diuresis",
     4
    ],
    [
-    "Salbutamol nebulizado como apoyo",
-    1
+    "Gluconato de calcio 10%, 30 mL EV, primero",
+    5
+   ],
+   [
+    "Insulina 10 U con 25 g de glucosa EV, o salbutamol nebulizado",
+    4
    ],
    [
     "Sonda vesical para desobstruir",
     4
    ],
    [
-    "Suspende enalapril, espironolactona e ibuprofeno, y régimen bajo en potasio",
-    4
+    "Suspende enalapril, espironolactona e ibuprofeno",
+    3
    ]
   ],
   "q7": [
    [
     "Poliuria posobstructiva",
+    4
+   ],
+   [
+    "Repone solo parte de la diuresis",
     3
    ],
    [
-    "Reponer parte de la diuresis, sin igualarla mililitro a mililitro",
+    "Controla presión, sodio y potasio en forma seriada",
     3
-   ],
-   [
-    "Controlar volumen, sodio, potasio y magnesio cada 6 a 12 horas",
-    3
-   ],
-   [
-    "Vigilar presión y peso",
-    1
    ]
   ]
  },
@@ -253,7 +241,7 @@
   "q3": "Potasio de 7,2 con T picudas, pérdida de P y QRS ancho: riesgo vital. Falla renal aguda KDIGO 3 con acidosis metabólica. Vejiga llena e hidronefrosis bilateral: la causa es posrenal.",
   "q4": "Hiperkalemia grave con compromiso eléctrico. Falla renal aguda posrenal por obstrucción prostática. Acidosis metabólica. Contribuyen enalapril, espironolactona e ibuprofeno.",
   "q5": "UTI o UCI: monitor continuo por riesgo de arritmia, controles seguidos de potasio y acceso a diálisis si no responde.",
-  "q6": "Primero, gluconato de calcio al 10%, 30 mL EV en 10 minutos, y repetir si el ECG no mejora. Luego insulina cristalina 10 U con 25 g de glucosa, controlando la glicemia por 6 horas, y salbutamol nebulizado con cuidado por su corazón. Sonda vesical. Suspender enalapril, espironolactona e ibuprofeno. Régimen bajo en potasio. Avisar a nefrología por si requiere diálisis.",
+  "q6": "Reposo, monitorización continua y medición de diuresis. Primero, gluconato de calcio al 10%, 30 mL EV en 10 minutos, y repetir si el ECG no mejora. Luego insulina cristalina 10 U con 25 g de glucosa, controlando la glicemia por 6 horas, y salbutamol nebulizado con cuidado por su corazón. Sonda vesical. Suspender enalapril, espironolactona e ibuprofeno. Régimen bajo en potasio. Avisar a nefrología por si requiere diálisis.",
   "q7": "Es poliuria posobstructiva. Se repone solo una parte de lo que orina, cerca de la mitad, para no perpetuarla. Control de presión, peso, sodio, potasio y magnesio cada 6 a 12 horas. Después, evaluación por urología."
  },
  "pistas": {

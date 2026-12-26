@@ -35,6 +35,10 @@ export function problemas(c, previos = []) {
   if (p.length) return p;
   for (const [k, v] of c.resultados) if (/gas/i.test(k) && !gasesCalzan(v)) p.push(`gases incoherentes: ${v} (pH, pCO₂ y HCO₃ no calzan con Henderson-Hasselbalch)`);
   for (const [n, l] of [['vitales', c.vitales], ['resultados', c.resultados]]) if (l.some((x) => !Array.isArray(x) || x.length < 3 || ![0, 1].includes(x[2]) || !String(x[0]).trim() || !String(x[1]).trim())) p.push(`${n}: cada fila es [nombre, valor, 1 si está alterado o 0]`);
+  for (const [q] of PREGUNTAS) if (c.pauta[q].length > 6) p.push(`pauta ${q}: máximo 6 criterios`);
+  if (!/reposo.*r[ée]gimen/i.test(c.pauta.q6[0][0])) p.push('pauta q6: el primer criterio es «Indicaciones generales: reposo, régimen y monitorización»');
+  if (!c.pauta.q2.some(([t]) => /justifica/i.test(t))) p.push('pauta q2: falta «Justifica para qué pide cada examen»');
+  if (/\b(UTI|UCI|UPC)\b|sala básica/.test(JSON.stringify([PREGUNTAS.map(([q]) => c.pauta[q]), c.errores]))) p.push('la pauta y los errores no deben pedir a qué unidad va el paciente');
   if (c.resultados.length > 11) p.push('resultados: máximo 11 filas');
   const claves = plano(c.titulo).split(/[^a-z]+/).filter((w) => w.length > 6);
   for (const k of ['gancho', 'consulta']) { const w = claves.find((x) => plano(c[k]).includes(x)); if (w) p.push(`${k} revela el diagnóstico («${w}»)`); }

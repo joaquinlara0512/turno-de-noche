@@ -121,74 +121,70 @@
  "pauta": {
   "q1": [
    [
-    "Identifica síndrome coronario agudo o dolor torácico de origen coronario",
+    "Dolor torácico o síndrome coronario agudo",
+    6
+   ],
+   [
+    "Infarto sin supradesnivel de ST como primera sospecha",
     5
    ],
    [
-    "Plantea infarto agudo al miocardio sin supradesnivel de ST como primera sospecha",
+    "Al menos otros dos diferenciales, como angina inestable, disección aórtica, TEP o pericarditis",
     5
    ],
    [
-    "Menciona al menos otros dos diferenciales: angina inestable, disección aórtica, TEP o pericarditis",
-    5
-   ],
-   [
-    "Entrega fundamentos clínicos a favor y en contra de las alternativas",
-    5
+    "Fundamenta con la historia y el examen físico",
+    4
    ]
   ],
   "q2": [
    [
-    "Solicita ECG de 12 derivaciones antes de 10 minutos desde el ingreso",
-    4
-   ],
-   [
-    "Pide troponinas ultrasensibles seriadas con protocolo validado (0-1 h o 0-2 h)",
+    "ECG de 12 derivaciones antes de 10 minutos",
     3
    ],
    [
-    "Solicita exámenes generales: función renal, electrolitos, hemograma, coagulación y radiografía de tórax",
+    "Troponinas seriadas",
     3
    ],
    [
-    "Indica reposo absoluto, monitorización continua y vía venosa periférica",
+    "Función renal, electrolitos, hemograma, coagulación y radiografía de tórax",
     3
    ],
    [
-    "Administra aspirina 250 a 300 mg masticada y analgesia mientras espera resultados",
-    2
+    "Justifica para qué pide cada examen",
+    3
+   ],
+   [
+    "Manejo inicial: monitor, vía venosa y aspirina 250 a 300 mg",
+    3
    ]
   ],
   "q3": [
    [
-    "Reconoce isquemia miocárdica activa por infradesnivel de ST anterolateral",
-    3
+    "Infradesnivel de ST: isquemia",
+    4
    ],
    [
-    "Interpreta curva de troponinas en ascenso como necrosis miocárdica aguda",
-    3
+    "Troponina en ascenso: daño miocárdico agudo",
+    4
    ],
    [
-    "Constata función renal normal para uso de contraste endovenoso y fármacos",
-    2
-   ],
-   [
-    "Valora radiografía que descarta ensanchamiento mediastínico y congestión pulmonar",
+    "Radiografía sin congestión ni mediastino ancho",
     2
    ]
   ],
   "q4": [
    [
-    "Diagnóstico de Infarto agudo al miocardio sin supradesnivel de ST",
-    5
+    "Infarto agudo al miocardio sin supradesnivel de ST",
+    7
    ],
    [
-    "Estratifica como alto riesgo isquémico (troponinas elevadas, cambios del ST o GRACE mayor a 140)",
-    3
-   ],
-   [
-    "Clasifica en Killip y Kimball I por ausencia de signos clínicos de falla cardíaca",
+    "Alto riesgo",
     2
+   ],
+   [
+    "Killip I",
+    1
    ]
   ],
   "q5": [
@@ -203,37 +199,37 @@
   ],
   "q6": [
    [
-    "Reposo absoluto, régimen cero por eventual pabellón y no aportar oxígeno si SatO₂ es mayor a 90%",
-    3
-   ],
-   [
-    "Aspirina 100 mg al día vía oral tras la dosis de carga inicial",
-    3
-   ],
-   [
-    "Segundo antiagregante plaquetario: ticagrelor 180 mg carga o clopidogrel 300 mg carga",
+    "Indicaciones generales: reposo absoluto, régimen cero y monitorización",
     4
    ],
    [
-    "Anticoagulación parenteral: enoxaparina 1 mg/kg cada 12 horas subcutánea",
-    4
-   ],
-   [
-    "Atorvastatina 80 mg al día y betabloqueador precoz por vía oral si la hemodinamia es estable",
+    "Aspirina 100 mg al día",
     2
    ],
    [
-    "Programa estudio invasivo con coronariografía dentro de las primeras 24 horas",
+    "Segundo antiagregante: ticagrelor 180 mg o clopidogrel 300 mg de carga",
+    4
+   ],
+   [
+    "Enoxaparina 1 mg/kg cada 12 horas subcutánea",
+    4
+   ],
+   [
+    "Atorvastatina 80 mg al día y betabloqueador oral",
+    2
+   ],
+   [
+    "Coronariografía dentro de 24 horas",
     4
    ]
   ],
   "q7": [
    [
-    "Reconoce transición a muy alto riesgo por dolor torácico refractario e inestabilidad hemodinámica",
+    "Pasa a muy alto riesgo por dolor refractario y presión baja",
     5
    ],
    [
-    "Indica coronariografía invasiva urgente e inmediata dentro de 2 horas",
+    "Coronariografía inmediata, antes de 2 horas",
     5
    ]
   ]
@@ -244,7 +240,7 @@
   "q3": "El ECG demuestra isquemia miocárdica subendocárdica con infradesnivel de ST anterolateral. Las troponinas confirman daño miocárdico agudo con delta positivo significativo. Función renal y electrolitos normales permiten usar contraste y fármacos con seguridad. Radiografía descarta signos de disección aórtica o congestión pulmonar.",
   "q4": "Infarto agudo al miocardio sin supradesnivel de ST, Killip I, estratificado en alto riesgo cardiovascular por elevación de troponinas y cambios electrocardiográficos dinámicos.",
   "q5": "UTI o Unidad Coronaria. Requiere monitorización electrocardiográfica estricta por riesgo de arritmias ventriculares graves, vigilancia hemodinámica y preparación para angiografía coronaria invasiva precoz.",
-  "q6": "Reposo absoluto, régimen cero y sin oxígeno pues satura 96%. Continuar aspirina 100 mg al día; asociar carga de ticagrelor 180 mg vía oral; enoxaparina 1 mg/kg cada 12 horas subcutánea; atorvastatina 80 mg al día y bisoprolol oral. Coronariografía invasiva planificada dentro de las primeras 24 horas.",
+  "q6": "Reposo absoluto, régimen cero, monitorización continua y sin oxígeno pues satura 96%. Continuar aspirina 100 mg al día; asociar carga de ticagrelor 180 mg vía oral; enoxaparina 1 mg/kg cada 12 horas subcutánea; atorvastatina 80 mg al día y bisoprolol oral. Coronariografía invasiva planificada dentro de las primeras 24 horas.",
   "q7": "Gonzalo evolucionó a la categoría de muy alto riesgo por angina refractaria persistente y caída de la presión arterial. Corresponde suspender vasodilatadores, estabilizar con volumen y trasladar de inmediato a pabellón de hemodinamia para coronariografía urgente antes de 2 horas."
  },
  "pistas": {
@@ -274,7 +270,7 @@
   "mitad": [
    [
     "q6",
-    "Indicar oxigenoterapia suplementaria en un paciente con saturación arterial mayor a 90%."
+    "Dejarlo solo con aspirina, sin segundo antiagregante ni anticoagulación."
    ],
    [
     "q6",

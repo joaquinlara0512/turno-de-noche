@@ -118,82 +118,70 @@
  "pauta": {
   "q1": [
    [
-    "Síndrome neurológico focal agudo, hemisférico izquierdo",
-    4
+    "Síndrome neurológico focal agudo del hemisferio izquierdo",
+    6
    ],
    [
-    "ACV isquémico, probablemente cardioembólico",
-    4
-   ],
-   [
-    "Precisa la hora de inicio: 14:10, última vez que se vio bien",
-    4
-   ],
-   [
-    "Al menos otros dos diferenciales, como hemorragia, hipoglicemia, crisis epiléptica o migraña",
+    "ACV isquémico, probablemente cardioembólico, como primera sospecha",
     5
    ],
    [
-    "Da argumentos a favor o en contra",
-    3
+    "Al menos otros dos diferenciales, como hemorragia intracerebral, hipoglicemia, crisis epiléptica o migraña",
+    5
+   ],
+   [
+    "Fundamenta con la historia y el examen físico",
+    4
    ]
   ],
   "q2": [
    [
     "TC de cerebro sin contraste, inmediata",
-    5
+    4
    ],
    [
-    "AngioTC para buscar oclusión de vaso grande",
-    3
-   ],
-   [
-    "Glicemia capilar antes que todo",
-    3
-   ],
-   [
-    "Coagulación, plaquetas, función renal y ECG, sin atrasar el tratamiento",
+    "AngioTC de vasos de cuello y cerebro",
     2
    ],
    [
-    "Activa el código ACV y mide NIHSS",
-    2
+    "Glicemia, plaquetas, coagulación, función renal y ECG",
+    3
+   ],
+   [
+    "Justifica para qué pide cada examen",
+    3
+   ],
+   [
+    "Manejo inicial: glicemia capilar, monitor y vía venosa",
+    3
    ]
   ],
   "q3": [
    [
-    "Descarta hemorragia",
+    "TC sin hemorragia",
+    4
+   ],
+   [
+    "Oclusión de arteria cerebral media izquierda",
     3
    ],
    [
-    "Oclusión de arteria cerebral media izquierda, que calza con la clínica",
+    "Fibrilación auricular en el ECG",
     3
-   ],
-   [
-    "Está en ventana de 4,5 horas y sin contraindicación en los exámenes",
-    2
-   ],
-   [
-    "Fibrilación auricular como causa probable",
-    2
    ]
   ],
   "q4": [
    [
     "ACV isquémico agudo de arteria cerebral media izquierda",
-    4
+    5
    ],
    [
-    "Origen cardioembólico por fibrilación auricular sin anticoagulante",
+    "Fibrilación auricular como origen, sin anticoagulante",
     3
    ],
    [
-    "Oclusión de vaso grande, candidato a trombectomía",
+    "Presión arterial muy alta",
     2
-   ],
-   [
-    "Presión alta que hoy impide trombolizar",
-    1
    ]
   ],
   "q5": [
@@ -208,24 +196,24 @@
   ],
   "q6": [
    [
-    "Baja la presión a menos de 185/110 antes de trombolizar, por ejemplo con labetalol",
+    "Indicaciones generales: reposo, régimen cero y monitorización con control neurológico",
+    4
+   ],
+   [
+    "Baja la presión a menos de 185/110, por ejemplo con labetalol EV",
     5
    ],
    [
     "Trombolisis: tenecteplasa 0,25 mg/kg (19 mg) o alteplasa 0,9 mg/kg",
-    5
+    6
    ],
    [
-    "Trombectomía mecánica, sin esperar respuesta",
-    4
-   ],
-   [
-    "Presión bajo 180/105 y control neurológico seguido por 24 horas",
+    "Trombectomía mecánica",
     3
    ],
    [
-    "Régimen cero hasta evaluar deglución, y sin antitrombóticos por 24 horas",
-    3
+    "Sin aspirina ni anticoagulante por 24 horas",
+    2
    ]
   ],
   "q7": [
@@ -235,15 +223,11 @@
    ],
    [
     "Detiene la infusión de inmediato",
+    4
+   ],
+   [
+    "TC de cerebro urgente, con hemograma y coagulación",
     3
-   ],
-   [
-    "TC de cerebro urgente, hemograma, coagulación y fibrinógeno",
-    2
-   ],
-   [
-    "Revierte con crioprecipitado o ácido tranexámico, y llama a neurocirugía",
-    2
    ]
   ]
  },
@@ -253,7 +237,7 @@
   "q3": "Sin hemorragia. Oclusión de M1 izquierda, que explica la clínica. Lleva menos de 4,5 horas, con plaquetas, INR y glicemia adecuados. Fibrilación auricular como causa.",
   "q4": "ACV isquémico agudo de arteria cerebral media izquierda, con oclusión de vaso grande y origen cardioembólico. Presión de 202/114, que hay que bajar antes de trombolizar.",
   "q5": "UCI o unidad de ACV: trombolisis, trombectomía, control estricto de presión y vigilancia neurológica.",
-  "q6": "Labetalol 10 a 20 mg EV hasta bajar de 185/110. Luego tenecteplasa 0,25 mg/kg en bolo (19 mg, máximo 25) o alteplasa 0,9 mg/kg (68 mg, máximo 90). Trombectomía sin esperar respuesta. Después, presión bajo 180/105 por 24 horas, control neurológico seguido, régimen cero hasta evaluar deglución, glicemia entre 140 y 180, y sin antitrombóticos hasta la TC de control a las 24 horas.",
+  "q6": "Reposo y monitorización. Labetalol 10 a 20 mg EV hasta bajar de 185/110. Luego tenecteplasa 0,25 mg/kg en bolo (19 mg, máximo 25) o alteplasa 0,9 mg/kg (68 mg, máximo 90). Trombectomía sin esperar respuesta. Después, presión bajo 180/105 por 24 horas, control neurológico seguido, régimen cero hasta evaluar deglución, glicemia entre 140 y 180, y sin antitrombóticos hasta la TC de control a las 24 horas.",
   "q7": "Sospecha de hemorragia por trombolisis: detener la infusión, TC urgente, hemograma, coagulación y fibrinógeno. Revertir con crioprecipitado, o ácido tranexámico si no hay, controlar la presión y llamar a neurocirugía."
  },
  "pistas": {

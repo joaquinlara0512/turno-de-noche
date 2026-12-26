@@ -106,70 +106,66 @@
  "pauta": {
   "q1": [
    [
-    "Identifica síndrome: taquiarritmia supraventricular de complejo angosto e irregular",
+    "Taquiarritmia, con palpitaciones y disnea",
+    6
+   ],
+   [
+    "Fibrilación auricular con respuesta ventricular rápida como primera sospecha",
     5
    ],
    [
-    "Primera sospecha fundamentada: fibrilación auricular con respuesta ventricular rápida",
+    "Al menos otros dos diferenciales, como flutter auricular, taquicardia supraventricular o taquicardia sinusal",
     5
    ],
    [
-    "Plantea al menos dos diferenciales (flutter auricular, TPSV o taquicardia sinusal)",
-    5
-   ],
-   [
-    "Argumenta a favor y en contra de cada diferencial",
-    5
+    "Fundamenta con la historia y el examen físico",
+    4
    ]
   ],
   "q2": [
    [
-    "Electrocardiograma de 12 derivaciones inmediato",
+    "ECG de 12 derivaciones",
     4
    ],
    [
-    "Pruebas de laboratorio: electrolitos, función renal, función tiroidea y troponina",
-    4
+    "Electrolitos, con potasio y magnesio, y función renal",
+    3
    ],
    [
-    "Evaluación de estabilidad hemodinámica: PA, perfusión, congestión pulmonar y angina",
-    4
+    "Troponina y función tiroidea",
+    2
    ],
    [
-    "Monitoreo continuo y vía venosa periférica mientras llegan exámenes",
+    "Justifica para qué pide cada examen",
+    3
+   ],
+   [
+    "Manejo inicial: monitor, vía venosa y evaluar estabilidad",
     3
    ]
   ],
   "q3": [
    [
-    "ECG confirma fibrilación auricular por ausencia de onda P y ritmo irregular",
+    "ECG con fibrilación auricular y frecuencia de 145",
+    4
+   ],
+   [
+    "Electrolitos normales",
     3
    ],
    [
-    "Electrolitos y TSH normales descartan hipopotasemia, hipomagnesemia o tirotoxicosis",
+    "Troponina normal: sin daño miocárdico",
     3
-   ],
-   [
-    "Troponina normal aleja síndrome coronario agudo como causa gatillante",
-    2
-   ],
-   [
-    "Función renal normal permite el uso seguro de fármacos de control",
-    2
    ]
   ],
   "q4": [
    [
-    "Fibrilación auricular paroxística con respuesta ventricular rápida",
-    5
+    "Fibrilación auricular con respuesta ventricular rápida",
+    7
    ],
    [
-    "Hemodinámicamente estable, sin falla cardíaca aguda ni isquemia",
+    "Hemodinámicamente estable",
     3
-   ],
-   [
-    "Riesgo tromboembólico por edad e hipertensión arterial",
-    2
    ]
   ],
   "q5": [
@@ -184,42 +180,34 @@
   ],
   "q6": [
    [
-    "Reposo en cama y monitorización continua de ritmo y presión arterial",
-    3
-   ],
-   [
-    "Control de frecuencia cardíaca con betabloqueadores (bisoprolol 5 mg VO o metoprolol EV)",
-    5
-   ],
-   [
-    "Estratificación embólica con CHA₂DS₂-VASc (2 puntos: edad 67 e hipertensión) e indicación de anticoagulación oral (DOAC)",
-    5
-   ],
-   [
-    "Evaluar estrategia de control de ritmo o cardioversión (inicio conocido menor a 48 horas)",
+    "Indicaciones generales: reposo, régimen liviano y monitorización",
     4
    ],
    [
-    "Suspender o ajustar dosis de losartán si la presión arterial disminuye significativamente",
+    "Control de frecuencia con betabloqueador, con dosis",
+    7
+   ],
+   [
+    "Calcula el CHA₂DS₂-VASc: 2 puntos",
     3
+   ],
+   [
+    "Anticoagulación: anticoagulante oral directo, o enoxaparina 1 mg/kg cada 12 horas",
+    6
    ]
   ],
   "q7": [
    [
-    "Identifica inestabilidad hemodinámica aguda (hipotensión con mala perfusión)",
+    "Reconoce inestabilidad hemodinámica",
     3
    ],
    [
-    "Decide cardioversión eléctrica sincronizada inmediata",
-    4
+    "Cardioversión eléctrica sincronizada inmediata, 150 a 200 J",
+    5
    ],
    [
-    "Administra sedoanalgesia breve previa al choque",
+    "Sedación y analgesia antes de la descarga",
     2
-   ],
-   [
-    "Selecciona energía adecuada (150-200 J bifásico sincronizado)",
-    1
    ]
   ]
  },
@@ -229,7 +217,7 @@
   "q3": "El ECG confirma la fibrilación auricular con FC de 145 lpm. Los electrolitos y la TSH dentro de rangos normales descartan trastornos metabólicos o tirotoxicosis como causantes. La troponina normal descarta isquemia miocárdica aguda coincidente.",
   "q4": "Fibrilación auricular paroxística con respuesta ventricular rápida en paciente hemodinámicamente estable. Hipertensión arterial y edad avanzada como factores de riesgo de tromboembolia.",
   "q5": "Sala monitorizada o UTI. Necesita vigilancia electrocardiográfica continua para titular la dosis del frenador nodal y evitar bloqueos o hipotensión.",
-  "q6": "Reposo, régimen liviano, monitorización continua. Control de frecuencia con bisoprolol 2,5 a 5 mg VO (o esmolol/metoprolol EV según disponibilidad). Anticoagulación oral directa (ejemplo: apixabán o rivaroxabán) por puntaje CHA₂DS₂-VASc de 2 (1 punto por edad 67 y 1 punto por HTA). Por llevar menos de 48 horas de evolución, se puede plantear cardioversión farmacológica o eléctrica planificada una vez controlado el ritmo o iniciado el anticoagulante.",
+  "q6": "Reposo, régimen liviano, monitorización continua. Control de frecuencia con bisoprolol 2,5 a 5 mg VO (o esmolol/metoprolol EV según disponibilidad). Anticoagulación oral directa (ejemplo: apixabán o rivaroxabán) por puntaje CHA₂DS₂-VASc de 2 (1 punto por edad 67 y 1 punto por HTA). Como lleva 8 horas de evolución, también se puede plantear una cardioversión precoz.",
   "q7": "Se descompensó e ingresó en inestabilidad hemodinámica. La conducta inmediata es cardioversión eléctrica sincronizada de urgencia con 150-200 Joules bifásico, previa sedoanalgesia rápida con propofol o midazolam."
  },
  "pistas": {
@@ -254,22 +242,22 @@
  ],
  "errores": {
   "reprueba": [
-   "Intentar cardioversión farmacológica o eléctrica de urgencia sin sedación ni preparación en un paciente estable, o no reconocer inestabilidad hemodinámica aguda para cardioversión eléctrica sincronizada."
+   "No cardiovertir de inmediato cuando pasa a inestable."
   ],
   "mitad": [
    [
     "q6",
-    "No calcular el score CHA₂DS₂-VASc o no indicar anticoagulación teniendo puntaje igual o mayor a 2 en hombres."
+    "No indicar anticoagulación."
    ],
    [
     "q6",
-    "Usar digoxina como monoterapia de primera línea en paciente con alto tono simpático sin insuficiencia cardíaca."
+    "No indicar control de la frecuencia."
    ]
   ],
   "extra": [
-   "Calcula correctamente CHA₂DS₂-VASc (2 puntos: edad 67 e HTA).",
-   "Menciona meta de FC menor a 110 lpm en reposo (estudio RACE II).",
-   "Especifica indicación de DOAC sobre AVK en FA no valvular."
+   "Explica cuándo elegir control de frecuencia y cuándo control de ritmo.",
+   "Nombra la meta de frecuencia: menos de 110 por minuto en reposo.",
+   "Compara los anticoagulantes orales directos con los cumarínicos."
   ]
  },
  "frase": "En FA rápida estable: frena la frecuencia y anticoagula; si se inestabiliza, cardiovierte.",

@@ -112,10 +112,10 @@
   "q1": [
    [
     "Síndrome de compresión medular",
-    5
+    6
    ],
    [
-    "Primera sospecha compresión medular por metástasis de cáncer de próstata",
+    "Metástasis vertebral de su cáncer de próstata como primera sospecha",
     5
    ],
    [
@@ -123,58 +123,54 @@
     5
    ],
    [
-    "Argumenta a favor y en contra con los signos de primera neurona y nivel T10",
-    5
+    "Fundamenta con la historia y el examen físico",
+    4
    ]
   ],
   "q2": [
    [
-    "Resonancia de toda la columna, urgente y siempre dentro de 24 horas",
+    "Resonancia de columna total, urgente",
     5
    ],
    [
-    "Dexametasona de inmediato, sin esperar la imagen",
-    5
+    "Función renal, electrolitos, calcio, hemograma y coagulación",
+    4
    ],
    [
-    "Sonda vesical",
+    "Justifica para qué pide cada examen",
     3
    ],
    [
-    "Función renal, calcio, hemograma y coagulación",
-    2
+    "Manejo inicial: dexametasona y sonda vesical, sin esperar la imagen",
+    3
    ]
   ],
   "q3": [
    [
-    "Metástasis en T9-T10 con colapso vertebral y compresión medular",
+    "Metástasis en T9-T10 con compresión medular",
+    5
+   ],
+   [
+    "Falla renal con residuo vesical alto: causa obstructiva",
     3
    ],
    [
-    "Falla renal leve, probablemente obstructiva por la retención",
-    3
-   ],
-   [
-    "Nivel T10 de la RM concuerda con el examen físico neurológico",
-    2
-   ],
-   [
-    "Calcio normal: no hay hipercalcemia asociada",
+    "Calcio normal",
     2
    ]
   ],
   "q4": [
    [
-    "Compresión medular metastásica en T9-T10 secundaria a cáncer de próstata",
+    "Compresión medular metastásica en T9-T10 por cáncer de próstata",
     5
    ],
    [
-    "Síndrome paraparético agudo por compromiso medular",
-    3
+    "Retención urinaria",
+    2
    ],
    [
-    "Retención urinaria neurogénica con falla renal obstructiva",
-    2
+    "Falla renal aguda obstructiva",
+    3
    ]
   ],
   "q5": [
@@ -189,42 +185,38 @@
   ],
   "q6": [
    [
-    "Dexametasona 16 mg al día, por ejemplo 10 mg EV y luego 4 mg cada 6 horas",
-    5
-   ],
-   [
-    "Reposo en decúbito supino hasta definir la estabilidad de la columna",
+    "Indicaciones generales: reposo en supino, régimen y monitorización con diuresis",
     4
    ],
    [
-    "Mantiene sonda vesical y controla diuresis y función renal",
-    3
+    "Dexametasona 10 mg EV y luego 4 mg cada 6 horas",
+    6
    ],
    [
-    "Neurocirugía y radioterapia avisadas ya, con tratamiento dentro de 24 horas",
-    5
+    "Sonda vesical",
+    2
    ],
    [
-    "Analgesia, control de glicemia y tromboprofilaxis según la cirugía",
-    3
+    "Interconsulta urgente a neurocirugía y radioterapia",
+    6
+   ],
+   [
+    "Analgesia, sin antiinflamatorios por la falla renal",
+    2
    ]
   ],
   "q7": [
    [
-    "Reconoce progresión a paraplejia: es una urgencia de horas",
+    "Reconoce la progresión a paraplejia como urgencia",
     3
    ],
    [
-    "Exige descompresión quirúrgica inmediata, si es candidato",
+    "Llama a neurocirugía para descompresión inmediata",
     4
    ],
    [
     "Radioterapia urgente si no puede operarse",
-    2
-   ],
-   [
-    "Mantiene dexametasona e inmovilización",
-    1
+    3
    ]
   ]
  },
@@ -234,7 +226,7 @@
   "q3": "La resonancia confirma metástasis en T9-T10 con colapso y compresión, que calza con el nivel T10. La creatinina y el BUN altos sugieren obstrucción por la retención. El calcio es normal.",
   "q4": "Compresión medular metastásica en T9-T10 por cáncer de próstata, con paraparesia. Retención urinaria neurogénica con falla renal obstructiva.",
   "q5": "UTI, o sala con control neurológico cada 2 a 4 horas, en un hospital con neurocirugía y radioterapia. Puede perder la marcha en horas.",
-  "q6": "Decúbito supino hasta evaluar la estabilidad. Dexametasona 10 mg EV y luego 4 mg cada 6 horas, con control de glicemia. Sonda vesical y diuresis. Suspender enalapril mientras dure la falla renal. Paracetamol y opioide según dolor, evitando antiinflamatorios. Tromboprofilaxis según el momento de la cirugía. Avisar ya a neurocirugía, oncología y radioterapia, para tratar dentro de 24 horas.",
+  "q6": "Reposo en decúbito supino hasta evaluar la estabilidad, régimen cero mientras se define la cirugía y control de signos vitales. Dexametasona 10 mg EV y luego 4 mg cada 6 horas, con control de glicemia. Sonda vesical y diuresis. Suspender enalapril mientras dure la falla renal. Paracetamol y opioide según dolor, evitando antiinflamatorios. Tromboprofilaxis según el momento de la cirugía. Avisar ya a neurocirugía, oncología y radioterapia, para tratar dentro de 24 horas.",
   "q7": "Es una urgencia de horas. Neurocirugía ahora para descomprimir, si es candidato, seguida de radioterapia. Si no puede operarse, radioterapia urgente. Se mantienen la dexametasona y la inmovilización. La parálisis completa por sí sola no descarta la cirugía."
  },
  "pistas": {

@@ -111,77 +111,77 @@
  "pauta": {
   "q1": [
    [
-    "Síndrome de dificultad respiratoria aguda e infeccioso bajo",
+    "Insuficiencia respiratoria aguda y shock séptico",
+    6
+   ],
+   [
+    "Neumonía adquirida en la comunidad grave como primera sospecha",
     5
    ],
    [
-    "Reconoce compromiso hemodinámico o shock séptico distributivo",
-    3
+    "Al menos otros dos diferenciales, como TEP, edema pulmonar agudo o EPOC exacerbado",
+    5
    ],
    [
-    "Plantea neumonía adquirida en la comunidad grave como primera sospecha",
+    "Fundamenta con la historia y el examen físico",
     4
-   ],
-   [
-    "Nombra al menos dos diagnósticos diferenciales como TEP, EPA o EPOC descompensada",
-    5
-   ],
-   [
-    "Entrega argumentos clínicos a favor y en contra",
-    3
    ]
   ],
   "q2": [
    [
-    "Gases arteriales, radiografía de tórax, hemograma y PCR",
-    4
-   ],
-   [
-    "BUN, creatinina plasmática, electrolitos y lactato",
+    "Gases arteriales y radiografía de tórax",
     3
    ],
    [
-    "Hemocultivos pareados y antígenos urinarios de neumococo y legionella",
-    4
+    "Hemograma, PCR, función renal, electrolitos y lactato",
+    3
    ],
    [
-    "Oxigenoterapia inmediata para saturar sobre 92%",
-    2
+    "Hemocultivos y antígenos urinarios",
+    3
    ],
    [
-    "Acceso venoso con bolo de cristaloides a 30 ml/kg por hipotensión",
-    2
+    "Justifica para qué pide cada examen",
+    3
+   ],
+   [
+    "Manejo inicial: oxígeno y cristaloides",
+    3
    ]
   ],
   "q3": [
    [
-    "Insuficiencia respiratoria aguda hipoxémica con PaFi menor a 250",
+    "Hipoxemia grave",
     3
    ],
    [
-    "Injuria renal aguda con uremia y lactato alto por hipoperfusión",
+    "Lactato alto y falla renal aguda por hipoperfusión",
     3
    ],
    [
-    "Respuesta inflamatoria sistémica severa por infección bacteriana activa",
+    "Leucocitosis y PCR altas: infección",
     2
    ],
    [
-    "Radiografía con compromiso multilobar y confirmación etiológica por neumococo",
+    "Condensación en dos lóbulos, por neumococo",
     2
    ]
   ],
   "q4": [
    [
-    "Neumonía adquirida en la comunidad grave por Streptococcus pneumoniae",
-    5
+    "Neumonía adquirida en la comunidad grave, por neumococo",
+    4
    ],
    [
-    "CURB-65 de 5 puntos",
-    3
+    "Shock séptico",
+    2
    ],
    [
-    "Shock séptico e insuficiencia respiratoria aguda asociada",
+    "Insuficiencia respiratoria aguda hipoxémica",
+    2
+   ],
+   [
+    "Falla renal aguda",
     2
    ]
   ],
@@ -197,41 +197,41 @@
   ],
   "q6": [
    [
-    "Reposo semisentado a 30 o 45 grados, régimen cero y monitorización continua",
+    "Indicaciones generales: reposo semisentado, régimen cero y monitorización",
+    4
+   ],
+   [
+    "Oxígeno con meta sobre 92%, con alto flujo o soporte ventilatorio",
     3
    ],
    [
-    "Oxígeno de alto flujo con preparación de insumos para ventilación invasiva",
+    "Ceftriaxona 2 g EV al día más claritromicina 500 mg cada 12 horas",
+    6
+   ],
+   [
+    "Cristaloides, y noradrenalina si la PAM sigue bajo 65",
     4
    ],
    [
-    "Ceftriaxona 2 g EV al día más claritromicina 500 mg cada 12 h EV antes de 1 hora",
-    5
-   ],
-   [
-    "Reanimación con cristaloides e inicio precoz de noradrenalina si PAM sigue bajo 65",
-    4
-   ],
-   [
-    "Suspender losartán y metformina de inmediato",
-    4
+    "Suspende losartán y metformina",
+    3
    ]
   ],
   "q7": [
    [
-    "Reconoce falla de tratamiento antibiótico a las 72 horas",
+    "Reconoce falla de tratamiento",
     3
    ],
    [
-    "Solicita TAC de tórax con contraste para descartar empiema o complicación local",
+    "TC de tórax para buscar empiema o absceso",
     3
    ],
    [
-    "Indica toracocentesis diagnóstica ante presencia de líquido pleural",
+    "Toracocentesis si hay derrame",
     2
    ],
    [
-    "Revisa cultivos para evaluar resistencia y ajustar esquema antimicrobiano",
+    "Revisa cultivos y ajusta el antibiótico",
     2
    ]
   ]
@@ -240,9 +240,9 @@
   "q1": "Insuficiencia respiratoria aguda y shock séptico de foco pulmonar. Primera sospecha: neumonía adquirida en la comunidad grave. Diferenciales: tromboembolismo pulmonar (cursa con disnea y shock pero sin fiebre de 39 °C ni condensación evidente), edema pulmonar agudo (da hipoxemia y crépitos pero sin síndrome febril infeccioso) y exacerbación de EPOC (hay tos productiva, pero la clínica muestra consolidación localizada y falla multiorgánica).",
   "q2": "Gases arteriales, radiografía de tórax portátil, hemograma, BUN, creatinina, electrolitos, lactato venoso, hemocultivos por dos y antígenos urinarios. De inmediato: oxigenoterapia con mascarilla de no reinhalación para asegurar SatO₂ mayor a 92%, dos vías periféricas de grueso calibre y reanimación con bolo de cristaloides a 30 ml/kg.",
   "q3": "Insuficiencia respiratoria aguda con PaFi de 243. Alcalosis respiratoria por polipnea severa. Shock séptico con hiperlactatemia e injuria renal aguda prerrenal por hipotensión. Leucocitosis marcada con desviación izquierda y PCR muy alta. La radiografía evidencia compromiso multilobar y el antígeno urinario confirma Streptococcus pneumoniae.",
-  "q4": "Neumonía adquirida en la comunidad grave por Streptococcus pneumoniae, complicada con shock séptico e insuficiencia respiratoria aguda hipoxémica. CURB-65 de 5 puntos.",
+  "q4": "Neumonía adquirida en la comunidad grave por Streptococcus pneumoniae, complicada con shock séptico e insuficiencia respiratoria aguda hipoxémica. Falla renal aguda. CURB-65 de 5 puntos.",
   "q5": "UCI. Presenta shock séptico e insuficiencia respiratoria grave, además de cumplir 6 criterios menores de ATS/IDSA (confusión, FR mayor a 30, PaFi menor a 250, afección multilobar, BUN mayor a 20 e hipotensión refractaria inicial).",
-  "q6": "Reposo fowler 45°, régimen cero, monitorización hemodinámica invasiva. Cánula de alto flujo o evaluación de intubación orotraqueal según mecánica. Noradrenalina en infusión si la PAM persiste bajo 65 mmHg tras volumen. Ceftriaxona 2 g EV al día asociada a claritromicina 500 mg cada 12 horas EV antes de cumplir una hora del ingreso. Suspender losartán y metformina.",
+  "q6": "Reposo fowler 45°, régimen cero, monitorización hemodinámica invasiva. Oxígeno para saturar sobre 92%, con cánula de alto flujo o evaluación de intubación orotraqueal según mecánica. Noradrenalina en infusión si la PAM persiste bajo 65 mmHg tras volumen. Ceftriaxona 2 g EV al día asociada a claritromicina 500 mg cada 12 horas EV antes de cumplir una hora del ingreso. Suspender losartán y metformina.",
   "q7": "Falla precoz del tratamiento antibiótico. Debe solicitarse TAC de tórax con contraste para descartar derrame paraneumónico complicado, empiema o absceso pulmonar. Si hay derrame pleural significativo, realizar toracocentesis diagnóstica y terapéutica. Reevaluar hemocultivos para descartar cepas resistentes o microorganismos atípicos no cubiertos."
  },
  "pistas": {
@@ -271,7 +271,7 @@
   "mitad": [
    [
     "q6",
-    "Prescribir monoterapia con betalactámico en una neumonía que requiere UCI."
+    "Dar solo un betalactámico, sin macrólido ni fluoroquinolona."
    ],
    [
     "q6",
@@ -280,7 +280,7 @@
   ],
   "extra": [
    "Calcula puntaje CURB-65 de 5 puntos con precisión.",
-   "Detalla los criterios menores de ATS/IDSA para ingreso a UCI.",
+   "Nombra criterios de neumonía grave de ATS/IDSA.",
    "Explica los criterios de Light y cuándo un derrame paraneumónico requiere drenaje."
   ]
  },

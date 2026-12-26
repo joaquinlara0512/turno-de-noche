@@ -121,70 +121,70 @@
  "pauta": {
   "q1": [
    [
-    "Define síndrome de monoartritis aguda inflamatoria febril",
+    "Monoartritis aguda febril, como síndrome",
+    6
+   ],
+   [
+    "Artritis séptica como primera sospecha",
     5
    ],
    [
-    "Plantea artritis séptica como primera sospecha y emergencia médica",
+    "Al menos otros dos diferenciales, como gota, artritis por pirofosfato o artritis reactiva",
     5
    ],
    [
-    "Menciona al menos otros dos diferenciales: gota y pirofosfato",
-    5
-   ],
-   [
-    "Argumenta a favor y en contra de cada diferencial",
-    5
+    "Fundamenta con la historia y el examen físico",
+    4
    ]
   ],
   "q2": [
    [
-    "Indica artrocentesis diagnóstica urgente antes de iniciar antibióticos",
-    5
-   ],
-   [
-    "Solicita estudio del líquido: citoquímico, recuento celular, Gram, cultivo y cristales",
-    4
-   ],
-   [
-    "Solicita hemocultivos, hemograma, PCR, función renal y ácido úrico",
+    "Artrocentesis antes del antibiótico",
     3
    ],
    [
-    "Manejo sintomático con analgesia EV, régimen cero y reposo mientras llegan exámenes",
+    "Líquido sinovial: citoquímico, recuento celular, Gram, cultivo y cristales",
+    3
+   ],
+   [
+    "Hemocultivos, hemograma, PCR y función renal",
+    3
+   ],
+   [
+    "Justifica para qué pide cada examen",
+    3
+   ],
+   [
+    "Manejo inicial: reposo de la articulación y analgesia",
     3
    ]
   ],
   "q3": [
    [
-    "Líquido purulento con leucocitos sobre 50.000 y predominio PMN compatible con infección",
+    "Líquido purulento con más de 50.000 leucocitos: infección",
+    4
+   ],
+   [
+    "Cocos grampositivos en racimos: sugiere Staphylococcus aureus",
     3
    ],
    [
-    "Gram muestra cocos grampositivos en racimos: sugiere Staphylococcus aureus",
-    3
-   ],
-   [
-    "Reactantes de fase aguda marcadamente elevados con leucocitosis",
+    "Sin cristales: aleja la gota",
     2
    ],
    [
-    "Ausencia de microcristales aleja gota en este episodio, pese al ácido úrico elevado",
-    2
+    "Leucocitosis y PCR elevadas",
+    1
    ]
   ],
   "q4": [
    [
-    "Artritis séptica de rodilla derecha por probable Staphylococcus aureus",
-    6
+    "Artritis séptica de rodilla derecha",
+    7
    ],
    [
-    "Sin shock ni disfunción orgánica evidente",
-    2
-   ],
-   [
-    "Hiperuricemia asintomática con antecedente de gota intercrítica",
-    2
+    "Probable Staphylococcus aureus",
+    3
    ]
   ],
   "q5": [
@@ -199,37 +199,33 @@
   ],
   "q6": [
    [
-    "Cefazolina 2 g EV cada 8 horas (o cloxacilina 2 g EV cada 4 horas)",
-    5
-   ],
-   [
-    "Evaluación por Traumatología para lavado y drenaje articular urgente",
-    5
-   ],
-   [
-    "Reposo en cama con extremidad en descarga y analgesia reglada",
+    "Indicaciones generales: reposo, régimen cero por el pabellón y control de signos vitales",
     4
    ],
    [
-    "Régimen cero e hidratación parenteral para eventual aseo quirúrgico en pabellón",
-    3
+    "Cefazolina 2 g EV cada 8 horas, o cloxacilina 2 g EV cada 4 horas",
+    7
    ],
    [
-    "No iniciar alopurinol durante el cuadro infeccioso agudo",
+    "Traumatología para aseo y drenaje articular urgente",
+    6
+   ],
+   [
+    "Analgesia",
     3
    ]
   ],
   "q7": [
    [
-    "Reconoce falla de respuesta o drenaje insuficiente al tercer día",
+    "Reconoce falla del tratamiento o drenaje insuficiente",
     3
    ],
    [
-    "Indica reevaluación traumatológica para nuevo lavado articular quirúrgico o artroscópico",
+    "Nuevo aseo articular por traumatología",
     4
    ],
    [
-    "Ajusta antibiótico según antibiograma definitivo del cultivo",
+    "Ajusta el antibiótico según cultivo y antibiograma",
     3
    ]
   ]
@@ -240,7 +236,7 @@
   "q3": "El líquido sinovial es francamente purulento, con 88.000 leucocitos y 93% de neutrófilos. La tinción de Gram confirma cocos grampositivos en racimos compatibles con Staphylococcus aureus. La ausencia de cristales descarta gota como causa de este episodio, a pesar del ácido úrico plasmático alto. Hay intensa respuesta inflamatoria sistémica.",
   "q4": "Artritis séptica de rodilla derecha por cocos grampositivos en racimos (probable Staphylococcus aureus sensible a meticilina según comunidad). Hiperuricemia en paciente con probable gota previa no complicada.",
   "q5": "Hospitalizar en Sala de agudos (o camas medias). Está hemodinámicamente estable sin criterios de shock séptico, pero requiere antibióticos parenterales, vigilancia estricta y drenaje articular urgente.",
-  "q6": "Régimen cero e hidratación parenteral, en preparación para aseo quirúrgico en pabellón. Reposo absoluto en cama con rodilla en posición funcional. Analgesia con paracetamol 1 g cada 8 horas EV más tramadol de rescate. Cefazolina 2 g EV cada 8 horas (o cloxacilina 2 g cada 4 horas EV). Interconsulta urgente a Traumatología para aseo y drenaje articular en pabellón. No iniciar alopurinol.",
+  "q6": "Régimen cero e hidratación parenteral, en preparación para aseo quirúrgico en pabellón. Reposo absoluto en cama con rodilla en posición funcional. Control de signos vitales. Analgesia con paracetamol 1 g cada 8 horas EV más tramadol de rescate. Cefazolina 2 g EV cada 8 horas (o cloxacilina 2 g cada 4 horas EV). Interconsulta urgente a Traumatología para aseo y drenaje articular en pabellón. No iniciar alopurinol.",
   "q7": "Al tercer día con persistencia de fiebre y derrame a tensión hay fracaso del drenaje inicial. Solicito reevaluación inmediata por Traumatología para nuevo lavado quirúrgico o artroscópico y reviso el antibiograma del cultivo para ajustar la terapia antibiótica."
  },
  "pistas": {
@@ -279,8 +275,8 @@
   ],
   "extra": [
    "Menciona que la presencia de cristales no excluye por completo una infección coexistente.",
-   "Indica que no se debe iniciar hipouricemiantes durante el episodio agudo.",
-   "Detalla la cobertura empírica orientada a Staphylococcus aureus meticilino-sensible según la epidemiología local chilena."
+   "Aclara que no se inicia alopurinol durante el cuadro agudo.",
+   "Menciona cuándo agregar vancomicina: riesgo de Staphylococcus aureus resistente."
   ]
  },
  "frase": "Artritis con fiebre se punza de inmediato: el antibiótico espera al frasco.",

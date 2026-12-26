@@ -174,16 +174,17 @@ T[7] = () => {
   return h`<header class="cab"><div class="l1"><span>Corrige con la pauta</span><span class="oro">${Q.length + 1} de ${Q.length + 1}</span></div></header><div class="cuerpo">${L('¿Cometiste alguno de estos errores?', [...er.reprueba.map((x) => ['reprueba', x]), ...er.mitad.map((x) => ['mitad', x[1]])], 'errs', (x) => h`${x[1]} <small>(${x[0] === 'reprueba' ? 'reprueba' : 'mitad de la pregunta'})</small>`)}${L('¿Lograste algún punto extra?', er.extra, 'extra', (x) => x)}<fieldset><legend class="et">¿Cómo sonó tu examen?</legend><div class="tres">${[[5, 'Con dudas'], [10, 'Ordenado'], [15, 'Seguro']].map(([v, t]) => h`<button class="sec" data-a="des" data-v="${v}" aria-pressed="${P().auto.desempeno === v}">${t}</button>`)}</div></fieldset><div class="empuja dos"><button class="sec" data-a="autoVe" data-k="6">Atrás</button><button class="btn" data-a="autoFin">Ver mi nota</button></div></div>`;
 };
 V.devolucion = () => {
-  const c = caso, g = ui.guardada, r = g.r2, ev = g.ev, comp = M.competencias(r.pts);
+  /* Cada evaluación se muestra con la pauta con que se corrigió, aunque el caso haya cambiado después. */
+  const c = caso, g = ui.guardada, pauta = g.pauta || c.antes || Object.fromEntries(Q.map(([q]) => [q, c.pauta[q].map((x) => x[0])])), errores = g.errores || c.errores, r = g.r2, ev = g.ev, comp = M.competencias(r.pts);
   return h`<div class="pag"><div style="display:flex;align-items:center;gap:16px"><div class="grande">${M.notaTxt(r.nota)}</div><div><h1 style="font-size:25px">${r.nota >= 4 ? 'Aprobaste el turno' : 'Turno reprobado'}</h1><p>${r.total} de 100 puntos. ${r.reprueba.length ? 'Hubo un error que reprueba.' : r.nota >= 4 ? 'Sin errores que reprueban.' : 'Este tema vuelve en 3 días.'}</p></div></div>
 <div class="ap" style="gap:7px">${comp.map((x) => h`<div class="barra"><span>${x.d}</span><i class="${x.r < 0.6 ? 'bajo' : ''}"><i style="width:${Math.round(x.r * 100)}%"></i></i><span>${x.p}/${x.m}</span></div>`)}</div>
 ${g.logros?.length ? h`<p class="nota"><strong>Logro nuevo:</strong> ${g.logros.join(', ')}</p>` : ''}
 ${ev.bien ? h`<p class="nota"><strong>Bien:</strong> ${ev.bien}</p>` : ''}
-${r.reprueba.length || r.mitad.length ? h`<div class="papel" style="box-shadow:0 0 0 3px var(--rojo)"><h2 style="color:var(--rojo)">Errores que pesan</h2><ul class="v">${r.reprueba.map((i) => h`<li>${c.errores.reprueba[i]} <strong>Reprueba.</strong></li>`)}${r.mitad.map((i) => h`<li>${c.errores.mitad[i][1]} <strong>Quita la mitad de la pregunta.</strong></li>`)}</ul></div>` : ''}
+${r.reprueba.length || r.mitad.length ? h`<div class="papel" style="box-shadow:0 0 0 3px var(--rojo)"><h2 style="color:var(--rojo)">Errores que pesan</h2><ul class="v">${r.reprueba.map((i) => h`<li>${errores.reprueba[i]} <strong>Reprueba.</strong></li>`)}${r.mitad.map((i) => h`<li>${errores.mitad[i][1]} <strong>Quita la mitad de la pregunta.</strong></li>`)}</ul></div>` : ''}
 ${ev.corregir?.length ? h`<section class="papel ap" style="gap:8px"><h2>Lo que hay que corregir</h2>${ev.corregir.map((x) => h`<p><strong>${x.t}.</strong> ${x.x}</p>`)}</section>` : ''}
 <section class="azul ap" style="gap:6px"><h2 style="font-size:21px">Fresco para el internado</h2><ul class="v">${c.fresco.map((x) => h`<li>${x}</li>`)}</ul><p class="oro" style="font-size:15px;font-weight:700">${ui.desde ? 'Está en tu libreta.' : 'Quedó en tu libreta. Vuelve en 3 días.'}</p></section>
 ${avatar(r.nota >= 4 ? 'mapr' : 'mexa', `«${frase('final')}»`)}
-<details class="papel"><summary>Ver la respuesta modelo</summary>${Q.map(([q, n]) => h`<h3>${n}</h3>${textoResp(q) ? h`<p style="font-size:15px"><strong>Dijiste:</strong> ${textoResp(q)}</p>` : ''}<p>${c.modelo[q]}</p><ul class="v" style="font-size:15px">${c.pauta[q].map(([t], i) => { const v = ev.cumple[q]?.[i] || 0; return h`<li>${v >= 1 ? 'Logrado' : v > 0 ? 'A medias' : h`<span class="falta">Faltó</span>`}: ${t}</li>`; })}</ul>`)}<h3>Diferenciales</h3><ul class="v">${c.diferenciales.map((d) => h`<li><strong>${d.n}.</strong> A favor: ${d.pro} En contra: ${d.contra}</li>`)}</ul></details>
+<details class="papel"><summary>Ver la respuesta modelo</summary>${Q.map(([q, n]) => h`<h3>${n}</h3>${textoResp(q) ? h`<p style="font-size:15px"><strong>Dijiste:</strong> ${textoResp(q)}</p>` : ''}<p>${c.modelo[q]}</p><ul class="v" style="font-size:15px">${pauta[q].map((t, i) => { const v = ev.cumple[q]?.[i] || 0; return h`<li>${v >= 1 ? 'Logrado' : v > 0 ? 'A medias' : h`<span class="falta">Faltó</span>`}: ${t}</li>`; })}</ul>`)}<h3>Diferenciales</h3><ul class="v">${c.diferenciales.map((d) => h`<li><strong>${d.n}.</strong> A favor: ${d.pro} En contra: ${d.contra}</li>`)}</ul></details>
 <p style="font-size:14px">${c.origen === 'ia' ? 'Caso escrito y revisado por inteligencia artificial: contrasta lo importante. Referencias: ' : 'Fuentes: '}${c.fuentes.map((f, i) => h`${i ? ', ' : ''}${enlace(f)}`)}.</p>
 <div class="empuja dos">${ui.desde ? h`<button class="sec" data-a="ir" data-v="main">Hospital</button><button class="btn" data-a="ficha" data-t="${ui.desde}">A la libreta</button>` : h`<button class="sec" data-a="ir" data-v="libreta">Ver libreta</button><button class="btn" data-a="ir" data-v="main">Cerrar turno</button>`}</div></div>`;
 };
@@ -229,7 +230,7 @@ async function corregir() {
 }
 function cerrar(ev) {
   const p = P(), r2 = M.puntuar(caso, ev, p.pistas), logros = M.cerrarCaso(E, caso, r2, ev, hoy());
-  const g = { r: p.r, ex: p.ex, mientras: p.mientras, indica: indicado(p), ev, r2, logros };
+  const g = { r: p.r, ex: p.ex, mientras: p.mientras, indica: indicado(p), pauta: Object.fromEntries(Q.map(([q]) => [q, caso.pauta[q].map((x) => x[0])])), errores: { reprueba: caso.errores.reprueba, mitad: caso.errores.mitad }, ev, r2, logros };
   E.informes = { ...(E.informes || {}), [caso.id]: g };
   const ids = Object.keys(E.informes); if (ids.length > 300) delete E.informes[ids[0]];
   E.partida = null; guardar(); ir('devolucion', { guardada: g });

@@ -19,14 +19,21 @@ const FORMATO = `Mismas claves que el ejemplo, con estas exigencias:
 - vitales: exactamente PA, FC, FR, SatO₂, T° y HGT, como [nombre, valor, 1 si está alterado o 0].
 - resultados: 7 a 10 filas [nombre corto, valor breve, 1 o 0], incluido el examen que confirma. Si hay gases: pH, pCO₂, pO₂ y HCO₃ coherentes.
 - diferenciales: 4 o 5, el diagnóstico correcto primero, cada uno con lo que va a favor (pro) y en contra (contra).
-- pauta: criterios cortos y comprobables, [texto, puntos]. Suman: q1 20, q2 15, q3 10, q4 10, q6 20, q7 10 (no existe q5). q1 siempre exige síndrome, primera sospecha fundamentada, al menos otros dos diferenciales y argumentos a favor o en contra. q2 incluye qué hacer mientras llegan los exámenes. q6 son las indicaciones completas: reposo, régimen, control, oxígeno, fármacos con dosis, qué suspender. No pidas en ninguna parte a qué unidad va el paciente, tampoco en errores. q7 responde al evento.
+- pauta: 3 a 6 criterios cortos y comprobables por pregunta, [texto, puntos]. Suman: q1 20, q2 15, q3 10, q4 10, q6 20, q7 10 (no existe q5). Contiene SOLO lo que se evalúa en el examen oral de internado, pregunta por pregunta:
+  q1 diagnósticos sindromáticos y diferenciales: síndromes; primera sospecha; "Al menos otros dos diferenciales, como..."; "Fundamenta con la historia y el examen físico".
+  q2 plan de estudio: 2 o 3 criterios con los exámenes agrupados; "Justifica para qué pide cada examen"; "Manejo inicial: ..." con 1 o 2 medidas mientras llegan.
+  q3 qué concluye de los resultados: solo las alteraciones importantes.
+  q4 diagnósticos definitivos: la lista de diagnósticos, sin explicaciones ni conducta.
+  q6 indicaciones: el primer criterio es "Indicaciones generales: reposo, régimen y monitorización", con el tipo que corresponde, y vale 4. Después: oxígeno con meta solo si está hipoxémico; fármacos con dosis; procedimiento o interconsulta; fármacos que suspende; control de exámenes si es clave.
+  q7 lo que pregunta el evento: qué pasó y la conducta.
+  No pongas criterios de educación, prevención, plan de alta, mnemotecnias, nombres de estudios ni detalles de especialista. No pidas en ninguna parte a qué unidad va el paciente, tampoco en errores. Todo criterio debe poder responderse con la ficha y estar en la respuesta modelo.
 - modelo: respuesta ideal de cada pregunta, breve. pistas: una por pregunta, sin dar la respuesta. La pauta, el modelo y las pistas usan las claves q1, q2, q3, q4, q6 y q7.
 - evento: una complicación o decisión posterior plausible. cuando (cuánto tiempo después), titulo (qué le pasa al paciente, máximo 6 palabras), etiqueta (qué se midió), valor (máximo 20 letras) y pregunta.
-- errores.reprueba: 1 error que inequívocamente pone en riesgo la vida; lo discutible va en mitad. errores.mitad: 1 o 2 [pregunta, texto]. errores.extra: 3 puntos extra (score, matiz, GES).
+- errores.reprueba: 1 error que inequívocamente pone en riesgo la vida; lo discutible va en mitad. errores.mitad: 1 o 2 [pregunta, texto]. errores.extra: 3 puntos extra de los que premia ese examen: score, GES, mecanismo, indicaciones o contraindicaciones, casos especiales.
 - frase: una regla memorable. fresco: exactamente 3 datos útiles para el internado, máximo 85 letras cada uno. repasos: 3 preguntas orales {p, r} sobre el tema.
 - fuentes: 2 guías reales y vigentes, solo {t: nombre y año}.`;
 const REVISOR = `Eres un internista senior que revisa casos de examen antes de publicarlos. Buscas errores que perjudiquen a quien estudia. Sé estricto con lo clínico y no reclames por estilo. Responde solo JSON.`;
-const revisar = (x) => pedirJSON(REVISOR, `Revisa este material para el internado en Chile. Verifica una por una: dosis, vía y frecuencia ajustadas al peso y la función renal; metas y tiempos; contraindicaciones; coherencia entre historia, examen, resultados y diagnóstico; cálculos (gases, anión gap, scores, dosis totales); que la pauta y las respuestas modelo digan lo mismo; que lo marcado como error que reprueba de verdad lo sea; y que las guías citadas existan; fármacos que no se pueden juntar o que exigen una pausa entre ellos; velocidad segura de corrección del sodio.\n\n${JSON.stringify(x)}\n\nResponde {"problemas": [{"grave": true o false, "que": "qué está mal y cómo debe quedar"}]}. Lista vacía si está correcto. "grave" es todo error que enseñaría una conducta equivocada o una cifra falsa.`);
+const revisar = (x) => pedirJSON(REVISOR, `Revisa este material para el internado en Chile. Verifica una por una: dosis, vía y frecuencia ajustadas al peso y la función renal; metas y tiempos; contraindicaciones; coherencia entre historia, examen, resultados y diagnóstico; cálculos (gases, anión gap, scores, dosis totales); que todo criterio de la pauta esté en la respuesta modelo; que la pauta tenga solo lo que se evalúa en un examen oral de internado (síndromes y diferenciales fundamentados, exámenes justificados, interpretación, diagnósticos, indicaciones, conducta ante el evento), sin educación, alta ni detalles de especialista; que lo marcado como error que reprueba de verdad lo sea; y que las guías citadas existan; fármacos que no se pueden juntar o que exigen una pausa entre ellos; velocidad segura de corrección del sodio.\n\n${JSON.stringify(x)}\n\nResponde {"problemas": [{"grave": true o false, "que": "qué está mal y cómo debe quedar"}]}. Lista vacía si está correcto. "grave" es todo error que enseñaría una conducta equivocada o una cifra falsa.`);
 
 /* Escribe, corrige lo que falle y exige que la última revisión quede sin errores graves. */
 export async function crear(pedido, arregla, valida, pedir = pedirJSON, revisa = revisar) {
@@ -47,7 +54,7 @@ export async function crear(pedido, arregla, valida, pedir = pedirJSON, revisa =
 }
 async function nuevoCaso(t, previos) {
   const ejemplo = sinDestino(lee('hda-001.json')), mismos = previos.filter((c) => c.tema === t.tema);
-  delete ejemplo.origen; delete ejemplo.imagen; delete ejemplo.id; ejemplo.fuentes = ejemplo.fuentes.map(({ t }) => ({ t }));
+  delete ejemplo.origen; delete ejemplo.imagen; delete ejemplo.id; delete ejemplo.antes; ejemplo.fuentes = ejemplo.fuentes.map(({ t }) => ({ t }));
   const pedido = `Escribe un caso nuevo de ${t.area}: ${t.nombre}. Debe ejercitar: ${t.foco}.
 ${mismos.length ? `Ya existen estos casos del mismo tema; cambia edad, contexto, gatillante y evento: ${JSON.stringify(mismos.map((c) => [c.gancho, c.evento]))}.` : ''}
 Nombres ya usados, elige otro: ${previos.slice(-25).map((c) => c.nombre).join(', ')}.

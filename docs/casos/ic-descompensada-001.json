@@ -116,70 +116,78 @@
  "pauta": {
   "q1": [
    [
-    "Identifica síndrome congestivo e insuficiencia respiratoria aguda",
-    5
-   ],
-   [
-    "Plantea insuficiencia cardíaca descompensada como sospecha principal",
-    5
-   ],
-   [
-    "Nombra al menos dos diferenciales con argumentos (ej. NAC, TEP, EPOC)",
+    "Insuficiencia respiratoria aguda y síndrome edematoso",
     6
    ],
    [
-    "Identifica los factores desencadenantes: abandono de tratamiento y consumo excesivo de sodio",
+    "Insuficiencia cardíaca descompensada, por abandono de fármacos, como primera sospecha",
+    5
+   ],
+   [
+    "Al menos otros dos diferenciales, como neumonía, TEP, EPOC exacerbado o síndrome coronario",
+    5
+   ],
+   [
+    "Fundamenta con la historia y el examen físico",
     4
    ]
   ],
   "q2": [
    [
-    "Solicita NT-proBNP o BNP y radiografía de tórax",
-    5
-   ],
-   [
-    "Solicita ECG, troponina, función renal, electrolitos y gases arteriales",
-    4
-   ],
-   [
-    "Indica posición semisentada y oxigenoterapia para SatO₂ > 90%",
+    "NT-proBNP y radiografía de tórax",
     3
    ],
    [
-    "Instala vía venosa periférica y prepara diurético de asa EV",
+    "ECG y troponina",
+    3
+   ],
+   [
+    "Función renal, electrolitos, hemograma y gases",
+    3
+   ],
+   [
+    "Justifica para qué pide cada examen",
+    3
+   ],
+   [
+    "Manejo inicial: posición sentada, oxígeno y furosemida EV",
     3
    ]
   ],
   "q3": [
    [
-    "Interpreta NT-proBNP marcadamente elevado como confirmación de congestión cardíaca",
+    "NT-proBNP elevado: apoya origen cardíaco",
     3
    ],
    [
-    "Identifica congestión pulmonar en Rx de tórax e insuficiencia respiratoria hipoxémica en gases arteriales",
-    3
-   ],
-   [
-    "Reconoce deterioro renal leve de origen congestivo o prerrenal (BUN/Cr elevado)",
+    "Radiografía con congestión pulmonar",
     2
    ],
    [
-    "Descarta evento coronario agudo según troponinas normales y ECG sin isquemia aguda",
+    "Hipoxemia en los gases",
     2
+   ],
+   [
+    "Creatinina y BUN elevados: compromiso renal",
+    2
+   ],
+   [
+    "Sin isquemia aguda en ECG y troponina",
+    1
    ]
   ],
   "q4": [
    [
-    "Diagnóstico principal: Insuficiencia cardíaca descompensada",
-    4
+    "Insuficiencia cardíaca descompensada",
+    5
    ],
    [
-    "Define perfil hemodinámico: Perfil B (Caliente y Húmedo)",
+    "Insuficiencia respiratoria aguda hipoxémica",
     3
    ],
    [
-    "Especifica desencadenantes e insuficiencia respiratoria hipoxémica",
-    3
+    "Falla renal leve por congestión",
+    2
    ]
   ],
   "q5": [
@@ -194,29 +202,29 @@
   ],
   "q6": [
    [
-    "Oxígeno con meta sobre 90%, y ventilación no invasiva si persiste el trabajo respiratorio",
+    "Indicaciones generales: reposo semisentado, régimen hiposódico y monitorización con diuresis",
     4
    ],
    [
-    "Furosemida EV en bolo, 40 a 80 mg (igual o doble de su dosis oral)",
+    "Oxígeno con meta sobre 90%, y ventilación no invasiva si no basta",
+    4
+   ],
+   [
+    "Furosemida EV en bolo, 40 a 80 mg",
     7
    ],
    [
-    "Mantiene o retoma el betabloqueador, porque está bien perfundido",
-    3
-   ],
-   [
-    "Control de diuresis horaria, peso, presión, función renal y potasio",
-    4
-   ],
-   [
-    "Régimen hiposódico, y plan de retomar y optimizar sus fármacos antes del alta",
+    "Retoma el betabloqueador, porque está bien perfundido",
     2
+   ],
+   [
+    "Control de función renal y electrolitos",
+    3
    ]
   ],
   "q7": [
    [
-    "Reconoce respuesta insuficiente al diurético: menos de 100 mL por hora",
+    "Reconoce respuesta insuficiente al diurético",
     3
    ],
    [
@@ -224,12 +232,8 @@
     4
    ],
    [
-    "Si no basta, agrega una tiazida para bloqueo secuencial",
-    2
-   ],
-   [
-    "Revisa perfusión y soporte ventilatorio, porque sigue hipoxémico",
-    1
+    "Si no basta, agrega un segundo diurético, como una tiazida",
+    3
    ]
   ]
  },
@@ -239,7 +243,7 @@
   "q3": "NT-proBNP alto y radiografía con congestión: origen cardíaco. Gases con hipoxemia e hiperventilación. Creatinina y BUN elevados por congestión y bajo flujo renal. ECG y troponina sin evento coronario agudo.",
   "q4": "Insuficiencia cardíaca con FEVI reducida descompensada, perfil B, caliente y húmedo, por abandono de fármacos y exceso de sal. Insuficiencia respiratoria aguda hipoxémica. Deterioro renal leve por congestión.",
   "q5": "UTI: está hipoxémico y necesita monitor, control de diuresis hora a hora y posible ventilación no invasiva.",
-  "q6": "Reposo semisentado y régimen hiposódico. Oxígeno para saturar sobre 90%, y ventilación no invasiva si sigue con trabajo respiratorio. Furosemida 40 a 80 mg EV en bolo. Retomar carvedilol, porque está bien perfundido. Diuresis horaria, peso diario, función renal y potasio. Tromboprofilaxis. Antes del alta, completar los cuatro pilares: iniciar un iSGLT2 y, si se cambia enalapril por sacubitril/valsartán, dejar 36 horas sin enalapril.",
+  "q6": "Reposo semisentado, régimen hiposódico y monitorización. Oxígeno para saturar sobre 90%, y ventilación no invasiva si sigue con trabajo respiratorio. Furosemida 40 a 80 mg EV en bolo. Retomar carvedilol, porque está bien perfundido. Diuresis horaria, peso diario, función renal y potasio. Tromboprofilaxis. Antes del alta, completar los cuatro pilares: iniciar un iSGLT2 y, si se cambia enalapril por sacubitril/valsartán, dejar 36 horas sin enalapril.",
   "q7": "Orinó menos de 100 mL por hora: respuesta insuficiente. Se duplica la furosemida EV y se controla diuresis o sodio urinario. Si no alcanza, se agrega una tiazida, vigilando sodio, potasio y función renal. Como sigue hipoxémico, se revisa la perfusión y se plantea ventilación no invasiva."
  },
  "pistas": {
@@ -277,7 +281,7 @@
    ]
   ],
   "extra": [
-   "Mide sodio urinario a las 2 horas de la furosemida, con meta sobre 50 a 70.",
+   "Plantea ultrafiltración o diálisis si no responde a los diuréticos.",
    "Recuerda dejar 36 horas entre enalapril y sacubitril/valsartán.",
    "Explica el bloqueo secuencial del nefrón con tiazidas."
   ]

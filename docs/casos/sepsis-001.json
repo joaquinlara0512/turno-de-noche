@@ -118,65 +118,65 @@
  "pauta": {
   "q1": [
    [
-    "Shock séptico o sepsis con hipotensión",
+    "Síndrome febril con shock séptico",
+    6
+   ],
+   [
+    "Pielonefritis obstructiva por cálculo como primera sospecha",
     5
    ],
    [
-    "Foco urinario: pielonefritis",
-    4
+    "Al menos otros dos diferenciales, como pielonefritis sin obstrucción, colecistitis o colangitis, neumonía o apendicitis",
+    5
    ],
    [
-    "Sospecha obstrucción por cálculo",
+    "Fundamenta con la historia y el examen físico",
     4
-   ],
-   [
-    "Al menos otros dos diferenciales, como colecistitis o colangitis, neumonía, apendicitis o pielonefritis simple",
-    4
-   ],
-   [
-    "Da argumentos a favor o en contra",
-    3
    ]
   ],
   "q2": [
    [
-    "Dos hemocultivos y urocultivo, antes del antibiótico si no lo retrasa",
-    4
-   ],
-   [
-    "Lactato, hemograma, función renal, gases, bilirrubina y coagulación",
-    4
-   ],
-   [
-    "Imagen para buscar obstrucción: TC o ecografía",
+    "Dos hemocultivos, orina completa y urocultivo",
     3
    ],
    [
-    "Antibiótico EV dentro de la primera hora y cristaloides sin esperar",
-    4
+    "Lactato, gases, hemograma, función renal, bilirrubina y coagulación",
+    3
+   ],
+   [
+    "Imagen de la vía urinaria: TC o ecografía",
+    3
+   ],
+   [
+    "Justifica para qué pide cada examen",
+    3
+   ],
+   [
+    "Manejo inicial: cristaloides y antibiótico en la primera hora",
+    3
    ]
   ],
   "q3": [
    [
-    "Lactato de 4,6: hipoperfusión",
-    2
-   ],
-   [
-    "Daño de órganos: riñón, plaquetas y conciencia",
+    "Lactato alto con acidosis metabólica: hipoperfusión",
     3
    ],
    [
-    "Foco urinario confirmado por orina",
+    "Falla de órganos: creatinina alta y plaquetas bajas",
+    3
+   ],
+   [
+    "Orina inflamatoria: foco urinario",
     2
    ],
    [
-    "Cálculo ureteral con hidronefrosis: necesita drenaje",
-    3
+    "Cálculo ureteral con hidronefrosis",
+    2
    ]
   ],
   "q4": [
    [
-    "Shock séptico de foco urinario, o sepsis grave con hipotensión",
+    "Shock séptico de foco urinario",
     4
    ],
    [
@@ -188,7 +188,7 @@
     2
    ],
    [
-    "Acidosis láctica o trombocitopenia por sepsis",
+    "Acidosis metabólica por lactato",
     1
    ]
   ],
@@ -204,42 +204,38 @@
   ],
   "q6": [
    [
-    "Cristaloides 30 mL/kg en 3 horas, unos 2.100 mL",
+    "Indicaciones generales: reposo, régimen cero y monitorización con diuresis",
     4
    ],
    [
-    "Antibiótico EV de amplio espectro, como ceftriaxona 2 g o un carbapenem",
+    "Cristaloides 30 mL/kg, unos 2.100 mL",
+    4
+   ],
+   [
+    "Antibiótico EV, como ceftriaxona 2 g al día",
     5
    ],
    [
-    "Descompresión urgente: pielostomía o catéter doble J",
-    5
-   ],
-   [
-    "Noradrenalina si no sube la presión, meta PAM 65",
+    "Noradrenalina si no mejora, con meta de PAM 65",
     3
    ],
    [
-    "Control de lactato, diuresis y presión; régimen cero para el procedimiento",
-    3
+    "Urología para drenaje urgente: doble J o pielostomía",
+    4
    ]
   ],
   "q7": [
    [
     "Shock séptico que no respondió a volumen",
-    2
-   ],
-   [
-    "Parte noradrenalina, incluso por vía periférica, con meta PAM 65",
     3
    ],
    [
-    "Exige drenaje urgente: sin eso el antibiótico no basta",
-    3
+    "Parte noradrenalina, con meta de PAM 65",
+    4
    ],
    [
-    "Reevalúa volumen y lactato, y revisa la cobertura antibiótica",
-    2
+    "Exige el drenaje urgente",
+    3
    ]
   ]
  },
@@ -249,7 +245,7 @@
   "q3": "Lactato alto, creatinina elevada, plaquetas bajas y confusión: sepsis con daño de órganos. La orina confirma el foco. El cálculo con hidronefrosis significa pus bajo presión: hay que drenar.",
   "q4": "Shock séptico de foco urinario por pielonefritis obstructiva derecha. Falla renal aguda. Trombocitopenia y acidosis láctica por sepsis.",
   "q5": "UCI: está hipotensa, puede necesitar noradrenalina y tiene falla de varios órganos.",
-  "q6": "Régimen cero, monitor, sonda vesical para medir diuresis. Cristaloide balanceado 30 mL/kg en 3 horas, cerca de 2.100 mL. Ceftriaxona 2 g EV, o carbapenem si hay riesgo de bacterias resistentes. Llamar a urología para drenaje urgente, idealmente dentro de 6 horas. Noradrenalina si no alcanza PAM 65. Repetir lactato. Tromboprofilaxis según plaquetas y procedimiento.",
+  "q6": "Reposo, régimen cero, monitor, sonda vesical para medir diuresis. Cristaloide balanceado 30 mL/kg en 3 horas, cerca de 2.100 mL. Ceftriaxona 2 g EV, o carbapenem si hay riesgo de bacterias resistentes. Llamar a urología para drenaje urgente, idealmente dentro de 6 horas. Noradrenalina si no alcanza PAM 65. Repetir lactato. Tromboprofilaxis según plaquetas y procedimiento.",
   "q7": "No respondió a volumen: noradrenalina ya, por vía periférica si hace falta, con meta PAM 65. Drenar el riñón de inmediato con pielostomía o doble J. Repetir lactato, reevaluar volumen y ampliar el antibiótico si hay riesgo de resistencia. El cálculo se saca después, cuando pase la sepsis."
  },
  "pistas": {

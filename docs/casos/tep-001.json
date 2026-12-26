@@ -118,51 +118,47 @@
  "pauta": {
   "q1": [
    [
-    "Insuficiencia respiratoria aguda como síndrome",
-    4
+    "Insuficiencia respiratoria aguda y dolor torácico, como síndromes",
+    6
    ],
    [
-    "TEP como primera sospecha",
-    4
-   ],
-   [
-    "Fundamenta el TEP con inmovilización, pierna hinchada o pulmones limpios",
-    4
+    "Tromboembolismo pulmonar como primera sospecha",
+    5
    ],
    [
     "Al menos otros dos diferenciales, como síndrome coronario, neumotórax, neumonía o disección",
     5
    ],
    [
-    "Da argumentos a favor o en contra de los diferenciales",
-    3
+    "Fundamenta con la historia y el examen físico",
+    4
    ]
   ],
   "q2": [
    [
     "AngioTC de tórax para confirmar",
-    4
-   ],
-   [
-    "ECG y radiografía, para buscar otras causas",
     3
    ],
    [
-    "Gases, troponina y proBNP, para medir gravedad",
+    "ECG, radiografía de tórax y gases arteriales",
     3
    ],
    [
-    "Función renal, hemograma y coagulación, antes de contraste y anticoagulante",
-    2
+    "Troponina, proBNP, hemograma, coagulación y función renal",
+    3
    ],
    [
-    "Anticoagula sin esperar la imagen y da oxígeno",
+    "Justifica para qué pide cada examen",
+    3
+   ],
+   [
+    "Manejo inicial: oxígeno y anticoagulación, sin esperar la imagen",
     3
    ]
   ],
   "q3": [
    [
-    "TEP bilateral confirmado por imagen",
+    "TEP bilateral en la angioTC",
     3
    ],
    [
@@ -170,7 +166,7 @@
     3
    ],
    [
-    "Daño miocárdico por troponina elevada",
+    "Daño miocárdico: troponina elevada",
     2
    ],
    [
@@ -181,19 +177,11 @@
   "q4": [
    [
     "TEP agudo de riesgo intermedio-alto",
+    6
+   ],
+   [
+    "Insuficiencia respiratoria aguda hipoxémica",
     4
-   ],
-   [
-    "Lo justifica: presión normal, ventrículo derecho dilatado y troponina alta",
-    3
-   ],
-   [
-    "Insuficiencia respiratoria hipoxémica",
-    2
-   ],
-   [
-    "Probable trombosis venosa profunda izquierda",
-    1
    ]
   ],
   "q5": [
@@ -208,11 +196,7 @@
   ],
   "q6": [
    [
-    "Reposo y régimen definidos",
-    3
-   ],
-   [
-    "Monitorización continua, con presión y conciencia",
+    "Indicaciones generales: reposo, régimen y monitorización",
     4
    ],
    [
@@ -221,11 +205,11 @@
    ],
    [
     "Enoxaparina 1 mg/kg cada 12 horas subcutánea, 80 mg",
-    7
+    9
    ],
    [
-    "No indica trombolisis de rutina mientras siga estable",
-    2
+    "Suspende enalapril por riesgo de hipotensión",
+    3
    ]
   ],
   "q7": [
@@ -234,20 +218,12 @@
     3
    ],
    [
-    "Reperfusión con trombolisis sistémica: alteplasa 100 mg en 2 horas",
+    "Trombolisis sistémica: alteplasa 100 mg en 2 horas",
+    4
+   ],
+   [
+    "Revisa contraindicaciones de la trombolisis",
     3
-   ],
-   [
-    "Revisa contraindicaciones, como ACV previo, cirugía reciente o sangrado activo",
-    2
-   ],
-   [
-    "Noradrenalina si lo requiere, y evita cargar mucho volumen",
-    1
-   ],
-   [
-    "Alternativa si está contraindicada: catéter o embolectomía",
-    1
    ]
   ]
  },
@@ -330,5 +306,47 @@
    "u": "https://professional.heart.org/en/science-news/2026-guideline-for-the-evaluation-and-management-of-acute-pulmonary-embolism/top-things-to-know"
   }
  ],
- "origen": "revisado"
+ "origen": "revisado",
+ "antes": {
+  "q1": [
+   "Insuficiencia respiratoria aguda como síndrome",
+   "TEP como primera sospecha",
+   "Fundamenta el TEP con inmovilización, pierna hinchada o pulmones limpios",
+   "Al menos otros dos diferenciales, como síndrome coronario, neumotórax, neumonía o disección",
+   "Da argumentos a favor o en contra de los diferenciales"
+  ],
+  "q2": [
+   "AngioTC de tórax para confirmar",
+   "ECG y radiografía, para buscar otras causas",
+   "Gases, troponina y proBNP, para medir gravedad",
+   "Función renal, hemograma y coagulación, antes de contraste y anticoagulante",
+   "Anticoagula sin esperar la imagen y da oxígeno"
+  ],
+  "q3": [
+   "TEP bilateral confirmado por imagen",
+   "Sobrecarga del ventrículo derecho: imagen, T negativas y proBNP",
+   "Daño miocárdico por troponina elevada",
+   "Hipoxemia con alcalosis respiratoria"
+  ],
+  "q4": [
+   "TEP agudo de riesgo intermedio-alto",
+   "Lo justifica: presión normal, ventrículo derecho dilatado y troponina alta",
+   "Insuficiencia respiratoria hipoxémica",
+   "Probable trombosis venosa profunda izquierda"
+  ],
+  "q6": [
+   "Reposo y régimen definidos",
+   "Monitorización continua, con presión y conciencia",
+   "Oxígeno con meta de 90% o más",
+   "Enoxaparina 1 mg/kg cada 12 horas subcutánea, 80 mg",
+   "No indica trombolisis de rutina mientras siga estable"
+  ],
+  "q7": [
+   "Reconoce TEP de alto riesgo o shock obstructivo",
+   "Reperfusión con trombolisis sistémica: alteplasa 100 mg en 2 horas",
+   "Revisa contraindicaciones, como ACV previo, cirugía reciente o sangrado activo",
+   "Noradrenalina si lo requiere, y evita cargar mucho volumen",
+   "Alternativa si está contraindicada: catéter o embolectomía"
+  ]
+ }
 }
