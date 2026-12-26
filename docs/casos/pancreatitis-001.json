@@ -1,0 +1,298 @@
+{
+ "area": "Gastroenterología",
+ "tema": "pancreatitis",
+ "titulo": "Pancreatitis aguda biliar",
+ "gancho": "Andrés, 44 años, creyó que el cordero le cayó pesado, pero lleva 14 horas doblado de dolor en la guata.",
+ "estado": "álgido",
+ "paciente": {
+  "nombre": "Andrés",
+  "edad": 44,
+  "peso": 86
+ },
+ "consulta": "Dolor epigástrico muy intenso de 14 horas de evolución, constante, transfixiante hacia el dorso, iniciado tras una comida copiosa. Presenta náuseas y vómitos alimentarios reiterados.",
+ "antecedentes": "Cólicos biliares autolimitados previos tras transgresión grasa. No toma fármacos habituales ni bebe alcohol.",
+ "vitales": [
+  [
+   "PA",
+   "105/65",
+   1
+  ],
+  [
+   "FC",
+   "112",
+   1
+  ],
+  [
+   "FR",
+   "22",
+   1
+  ],
+  [
+   "SatO₂",
+   "96%",
+   0
+  ],
+  [
+   "T°",
+   "37,8",
+   1
+  ],
+  [
+   "HGT",
+   "132",
+   0
+  ]
+ ],
+ "examen": "Facies álgida, diaforético y con signos de deshidratación mucosa. Escleras levemente ictéricas. Abdomen distendido, muy sensible a la palpación en epigastrio y hemiabdomen superior, con ruidos hidroaéreos disminuidos. Sin signos de irritación peritoneal franco.",
+ "diferenciales": [
+  {
+   "n": "Pancreatitis aguda biliar",
+   "pro": "dolor epigástrico transfixiante hacia el dorso tras comida grasa, vómitos, taquicardia y antecedentes biliares.",
+   "contra": "requiere confirmación por laboratorio enzimático o imágenes."
+  },
+  {
+   "n": "Coledocolitiasis o colangitis aguda",
+   "pro": "dolor en abdomen superior, antecedente de cólicos biliares e ictericia escleral.",
+   "contra": "sin fiebre alta ni escalofríos típicos; el dolor transfixiante en faja sugiere compromiso pancreático."
+  },
+  {
+   "n": "Colecistitis aguda",
+   "pro": "dolor agudo en hemiabdomen superior tras ingesta copiosa e hipersensibilidad local.",
+   "contra": "irradiación lumbar transfixiante bilateral no habitual; Murphy vesicular no concluyente."
+  },
+  {
+   "n": "Úlcera péptica perforada",
+   "pro": "dolor epigástrico brusco y muy intenso con vómitos.",
+   "contra": "no presenta abdomen en tabla ni defensa peritoneal generalizada."
+  },
+  {
+   "n": "Isquemia mesentérica aguda",
+   "pro": "dolor abdominal severo con vómitos y distensión.",
+   "contra": "paciente joven sin cardiopatía ni arritmias; la presentación tras comida grasa orienta a patología biliar."
+  }
+ ],
+ "resultados": [
+  [
+   "Lipasa",
+   "1520 U/L",
+   1
+  ],
+  [
+   "Amilasa",
+   "940 U/L",
+   1
+  ],
+  [
+   "Bilirrubina total",
+   "3,2 mg/dL",
+   1
+  ],
+  [
+   "Bilirrubina directa",
+   "2,4 mg/dL",
+   1
+  ],
+  [
+   "ALT / GPT",
+   "385 U/L",
+   1
+  ],
+  [
+   "Leucocitos",
+   "16.200 /mm³",
+   1
+  ],
+  [
+   "Hematocrito",
+   "48%",
+   1
+  ],
+  [
+   "BUN",
+   "27 mg/dL",
+   1
+  ],
+  [
+   "Creatinina",
+   "1,1 mg/dL",
+   0
+  ],
+  [
+   "Ecografía abdominal",
+   "Colelitiasis múltiple, colédoco de 7 mm sin litiasis visible, páncreas aumentado de volumen",
+   1
+  ]
+ ],
+ "pauta": {
+  "q1": [
+   [
+    "Síndrome de abdomen agudo doloroso e inflamatorio sistémico (SIRS)",
+    5
+   ],
+   [
+    "Pancreatitis aguda de origen biliar como principal sospecha",
+    6
+   ],
+   [
+    "Al menos otros dos diferenciales, como colecistitis aguda, coledocolitiasis o úlcera péptica perforada",
+    5
+   ],
+   [
+    "Fundamenta con la historia y el examen físico",
+    4
+   ]
+  ],
+  "q2": [
+   [
+    "Laboratorio general: hemograma, función renal, electrolitos, PCR y gases venosos",
+    4
+   ],
+   [
+    "Enzimas pancreáticas (lipasa o amilasa) y perfil hepático con ecografía abdominal",
+    4
+   ],
+   [
+    "Justifica para qué pide cada examen",
+    4
+   ],
+   [
+    "Manejo inicial: dos vías venosas periféricas gruesas e hidratación con Ringer Lactato",
+    3
+   ]
+  ],
+  "q3": [
+   [
+    "Elevación de lipasa sobre 3 veces el límite normal",
+    3
+   ],
+   [
+    "Patrón colestásico con elevación de transaminasas que apunta a causa biliar",
+    3
+   ],
+   [
+    "Hemoconcentración y deshidratación por hematocrito y BUN elevados",
+    4
+   ]
+  ],
+  "q4": [
+   [
+    "Pancreatitis aguda biliar",
+    5
+   ],
+   [
+    "Síndrome de respuesta inflamatoria sistémica con deshidratación y hemoconcentración",
+    5
+   ]
+  ],
+  "q6": [
+   [
+    "Hidratación con Ringer Lactato a 200 a 250 mL/h buscando diuresis sobre 0,5 mL/kg/h",
+    6
+   ],
+   [
+    "Analgesia EV con metamizol 1 a 2 g cada 8 h o fentanilo si dolor intenso",
+    5
+   ],
+   [
+    "Interconsulta a cirugía para colecistectomía en la misma hospitalización",
+    4
+   ],
+   [
+    "Control seriado de hematocrito, BUN y creatinina a las 24 y 48 horas",
+    3
+   ],
+   [
+    "Monitorización continua",
+    2
+   ]
+  ],
+  "q7": [
+   [
+    "Sospecha colección necrótica o pancreatitis moderadamente grave por dolor y fiebre persistente",
+    4
+   ],
+   [
+    "Instalación de sonda nasoyeyunal o nasogástrica para nutrición enteral",
+    3
+   ],
+   [
+    "TC de abdomen y pelvis con contraste endovenoso al cumplir 72 horas",
+    3
+   ]
+  ]
+ },
+ "modelo": {
+  "q1": "Síndromes: síndrome doloroso abdominal agudo y síndrome de respuesta inflamatoria sistémica (SIRS). Sospecha principal: pancreatitis aguda de origen biliar, fundamentada por el dolor epigástrico transfixiante postprandial, vómitos, taquicardia (112 lpm), taquipnea (22 rpm), deshidratación mucosa y subictericia con antecedente de cólicos vesiculares. Diferenciales: coledocolitiasis o colangitis (ictericia y dolor, pero el dolor en faja apunta a páncreas), colecistitis aguda (frecuente tras grasas, pero sin dolor transfixiante típico) y úlcera péptica perforada (dolor epigástrico severo, pero no presenta abdomen en tabla).",
+  "q2": "Pido lipasa y amilasa para confirmar diagnóstico pancreático (elevación mayor a 3 veces el límite superior). Perfil hepático y ecografía abdominal para establecer la etiología biliar (cálculos, dilatación coledociana). Hemograma, BUN, creatinina, electrolitos y gases venosos para medir hemoconcentración, función renal y gravedad inicial por SIRS. Manejo mientras llegan: dos vías venosas periféricas gruesas, analgesia EV y reanimación hidroelectrolítica con Ringer Lactato a 200-250 mL/h.",
+  "q3": "Confirmación de pancreatitis por lipasa muy elevada. Etiología biliar sustentada por elevación de ALT y patrón colestásico. Hemoconcentración y deshidratación dadas por hematocrito de 48% y BUN de 27 mg/dL con creatinina normal.",
+  "q4": "Pancreatitis aguda litiásica. Síndrome de respuesta inflamatoria sistémica con deshidratación y hemoconcentración.",
+  "q6": "Ringer Lactato a 200 a 250 mL/h ajustado para diuresis mayor a 0,5 mL/kg/h. Analgesia con metamizol 1 g EV cada 8 horas o fentanilo en bolos si persiste dolor EVA severo. Interconsulta a Cirugía para programar colecistectomía antes del alta en la misma hospitalización. Control de hematocrito, BUN y creatinina a las 24 y 48 horas. Monitorización continua.",
+  "q7": "Sospecho falla en la respuesta inicial y evolución hacia complicación local (colección peripancreática o necrosis). Se debe solicitar TC de abdomen y pelvis con contraste al cumplir 72 horas del inicio de los síntomas e instalar sonda de alimentación enteral (nasoyeyunal o nasogástrica) para nutrir precozmente al no tolerar vía oral."
+ },
+ "pistas": {
+  "q1": "relaciona las características del dolor, los signos vitales y el antecedente digestivo.",
+  "q2": "debes confirmar el diagnóstico, buscar la causa y medir el grado de hipovolemia.",
+  "q3": "compara las enzimas pancreáticas, las pruebas hepáticas y los marcadores de volumen intravascular.",
+  "q4": "sintetiza el cuadro inflamatorio, su causa y el estado de hidratación.",
+  "q6": "define volumen guiado por diuresis, analgesia reglada y la conducta definitiva sobre la vesícula.",
+  "q7": "ante dolor persistente a las 48 horas piensa en el momento exacto para la tomografía y cómo alimentar."
+ },
+ "evento": {
+  "cuando": "A las 48 horas",
+  "titulo": "Andrés persiste con dolor sin comer",
+  "etiqueta": "T° y PCR (mg/L)",
+  "valor": "38,3 °C · 230",
+  "pregunta": "¿Qué complicación sospechas, qué examen pides a las 72 horas y cómo lo alimentas?"
+ },
+ "errores": {
+  "reprueba": [
+   "Mantener en ayuno absoluto prolongado más de 48 horas sin nutrición enteral o usar antibióticos profilácticos de rutina en ausencia de infección comprobada."
+  ],
+  "mitad": [
+   [
+    "q6",
+    "Hidratar con suero fisiológico a volumen de mantención fijo de 1000 mL en 24 horas."
+   ],
+   [
+    "q6",
+    "Postergar la colecistectomía para varios meses después en una pancreatitis biliar resuelta."
+   ]
+  ],
+  "extra": [
+   "Conoce los criterios de gravedad de Atlanta revisados (leve, moderada, grave).",
+   "Recuerda que la CPRE de urgencia solo está indicada si coexiste colangitis o ictericia obstructiva persistente.",
+   "Explica por qué el Ringer Lactato es superior al suero fisiológico para mitigar la acidosis hiperclorémica y el SIRS."
+  ]
+ },
+ "frase": "En pancreatitis biliar: hidratación guiada por metas, nutrición enteral precoz y colecistectomía antes del alta.",
+ "fresco": [
+  "Ringer Lactato a 200-250 mL/h; apunta a diuresis mayor a 0,5 mL/kg/h.",
+  "Inicia vía oral precoz apenas ceda el dolor; si falla a 48 h, usa sonda.",
+  "La colecistectomía se realiza en la misma hospitalización en pancreatitis leve."
+ ],
+ "repasos": [
+  {
+   "p": "¿Cuándo se solicita la tomografía computada con contraste en una pancreatitis aguda?",
+   "r": "A las 72 horas desde el inicio de los síntomas, para evaluar necrosis y colecciones."
+  },
+  {
+   "p": "¿Qué hallazgo de laboratorio temprano orienta a etiología biliar en pancreatitis?",
+   "r": "Una ALT mayor a 150 U/L en las primeras 48 horas presenta alto valor predictivo positivo."
+  },
+  {
+   "p": "¿Está indicada la profilaxis antibiótica en la pancreatitis aguda necrotizante?",
+   "r": "No, no se indica de rutina; solo se usan antibióticos ante sospecha fundada o confirmación de necrosis infectada."
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "Guías IAP/APA 2013 de manejo de pancreatitis aguda"
+  },
+  {
+   "t": "Guías WSES 2019 de pancreatitis aguda grave"
+  }
+ ],
+ "id": "pancreatitis-001",
+ "imagen": "box",
+ "origen": "ia"
+}

@@ -165,5 +165,21 @@
    "t": "Advanced Trauma Life Support (ATLS), 10ª edición, American College of Surgeons, 2018"
   },
   "id": "g-2026-12-25"
+ },
+ {
+  "caso": "Hombre de 65 años, hipertenso. Hace 50 minutos presentó de forma brusca pérdida del lenguaje y debilidad faciobraquial derecha. PA 170/95 mmHg, FC 82 lpm, SatO₂ 97%, glicemia 110 mg/dL. El TC de encéfalo sin contraste no muestra sangrado intracraneal ni lesiones isquémicas extensas.",
+  "pregunta": "¿Cuál es la conducta terapéutica inmediata, con qué fármaco y a qué dosis?",
+  "pauta": [
+   "Indicar trombolisis endovenosa de inmediato por estar dentro de la ventana terapéutica de 4,5 horas",
+   "Alteplasa 0,9 mg/kg (10% en bolo en 1 minuto, 90% restante en infusión continua durante 60 minutos, dosis máxima 90 mg) o Tenecteplase 0,25 mg/kg en bolo EV único (máximo 25 mg)",
+   "Mantener la presión arterial estrictamente bajo 180/105 mmHg antes y durante la infusión",
+   "Solicitar angio-TC arterial de encéfalo y vasos de cuello para evaluar trombectomía mecánica si hay oclusión de gran vaso"
+  ],
+  "modelo": "Indicar trombolisis endovenosa inmediata por encontrarse dentro de las 4,5 horas de ventana y con TC sin hemorragia. Usar Alteplasa 0,9 mg/kg EV (10% en bolo y el 90% en infusión continua para 60 minutos, máximo 90 mg) o Tenecteplase 0,25 mg/kg bolo EV único (máximo 25 mg). Monitorizar PA estricta bajo 180/105 mmHg y solicitar angio-TC urgente para evaluar trombectomía mecánica.",
+  "fresco": "Código ACV: trombolisis EV antes de 4,5 horas con TC sin hemorragia.",
+  "fuente": {
+   "t": "Guía Clínica AUGE Accidente Cerebrovascular Isquémico, Minsal 2021 y AHA/ASA Stroke Guidelines 2019"
+  },
+  "id": "g-2026-12-26"
  }
 ]

@@ -111,6 +111,13 @@
    "area": "Respiratorio",
    "tema": "nac",
    "gancho": "Ramón insistía en que solo le faltaba abrigo, hasta que empezó a hablar incoherentemente y a saturar 84%."
+  },
+  {
+   "fecha": "2027-01-09",
+   "id": "pancreatitis-001",
+   "area": "Gastroenterología",
+   "tema": "pancreatitis",
+   "gancho": "Andrés, 44 años, creyó que el cordero le cayó pesado, pero lleva 14 horas doblado de dolor en la guata."
   }
  ]
 }
