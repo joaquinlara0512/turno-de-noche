@@ -185,23 +185,23 @@
   "q6": [
    [
     "Reposo en cama y monitorización continua de ritmo y presión arterial",
-    2
-   ],
-   [
-    "Control de frecuencia cardíaca con betabloqueadores (bisoprolol 5 mg VO o metoprolol EV)",
-    4
-   ],
-   [
-    "Estratificación embólica con CHA₂DS₂-VASc (2 puntos: edad 67 e hipertensión) e indicación de anticoagulación oral (DOAC)",
-    4
-   ],
-   [
-    "Evaluar estrategia de control de ritmo o cardioversión (inicio conocido menor a 48 horas)",
     3
    ],
    [
+    "Control de frecuencia cardíaca con betabloqueadores (bisoprolol 5 mg VO o metoprolol EV)",
+    5
+   ],
+   [
+    "Estratificación embólica con CHA₂DS₂-VASc (2 puntos: edad 67 e hipertensión) e indicación de anticoagulación oral (DOAC)",
+    5
+   ],
+   [
+    "Evaluar estrategia de control de ritmo o cardioversión (inicio conocido menor a 48 horas)",
+    4
+   ],
+   [
     "Suspender o ajustar dosis de losartán si la presión arterial disminuye significativamente",
-    2
+    3
    ]
   ],
   "q7": [

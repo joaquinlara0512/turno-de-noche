@@ -81,10 +81,7 @@ textarea.linea{min-height:48px;overflow:hidden;display:block}
 .falta{color:var(--rojo);font-weight:700}
 .res div{display:grid;grid-template-columns:104px 1fr;gap:8px;padding:7px 0;border-bottom:1px solid var(--linea);line-height:1.25}
 .res div:last-child{border:0}.res dt{font-weight:700}.res .mal{color:var(--rojo);font-weight:700}
-.ind{display:grid;grid-template-columns:86px 1fr;gap:4px 8px;align-items:center}
-.ind label{font-weight:700;color:var(--letra);font-size:15px}
-.ind textarea{border:0;border-bottom:1px solid var(--linea);background:none;padding:9px 0;font-size:16px;line-height:1.3;min-height:42px;resize:none;color:var(--tinta);width:100%;font-weight:600;border-radius:0}
-.ind textarea::placeholder{color:#5A6F96;font-weight:500;opacity:1}
+.hoja{border:0;background:repeating-linear-gradient(transparent 0 31px,var(--linea) 31px 32px);font-size:17px;line-height:32px;min-height:288px;resize:none;overflow:hidden;display:block;padding:0;margin-top:6px;color:var(--tinta);width:100%;font-weight:600;border-radius:0;-webkit-appearance:none}
 .rojo{background:var(--rojo);color:#fff}
 /* devolucion */
 .grande{flex:none;background:var(--crema);color:var(--tinta);border-radius:16px;box-shadow:0 0 0 3px var(--oro);padding:4px 15px 0;font:700 62px/1.25 'Baloo 2',sans-serif}

@@ -62,8 +62,7 @@ async function pizarraYEnfermeria(j, foto) {
   await j.toca('Pedir exámenes'); await j.ve(/sin motivo|falta el motivo/i); await j.toca('Pedir exámenes'); await j.ve('Resultados');
 }
 async function indica(j, foto) {
-  await j.toca('UTI'); await j.p.fill('[data-p=porque]', 'Puede descompensarse');
-  for (const [k, v] of [['Reposo', 'Absoluto'], ['Régimen', 'Liviano'], ['Control', 'Monitor continuo, presión cada hora y estado de conciencia'], ['Oxígeno', 'Meta 90% o más'], ['Fármacos', 'Enoxaparina 80 mg SC cada 12 horas']]) await j.p.fill(`[data-ind="${k}"]`, v);
+  await j.p.fill('#indica', 'Reposo absoluto, régimen liviano\nMonitor continuo, presión cada hora y estado de conciencia\nOxígeno con meta 90% o más\nEnoxaparina 80 mg SC cada 12 horas');
   if (foto) await j.foto('enfermeria');
   await j.toca('Firmar indicaciones');
 }
@@ -80,9 +79,9 @@ partes.push(async () => {
   await j.toca(/^Responder/); await j.p.fill('#r', 'Ventrículo derecho sufriendo'); await j.toca('Salir del turno'); await j.ve(/Dejaste a alguien/);
   await j.p.reload(); await j.p.waitForSelector('.panel .btn'); await j.toca('Seguir el turno');
   assert.equal(await j.p.inputValue('#r'), 'Ventrículo derecho sufriendo'); await j.toca('Enviar respuesta'); await j.toca('Cerrar el diagnóstico');
-  await j.foto('diagnostico'); await j.responde('TEP intermedio alto'); await j.toca('Decidir el destino');
+  await j.foto('diagnostico'); await j.responde('TEP intermedio alto'); await j.toca('Escribir las indicaciones');
   await indica(j, true); await j.ve('78/50'); await j.foto('evento'); await j.responde('Shock obstructivo, alteplasa 100 mg'); await j.toca('Terminar el turno');
-  for (let i = 0; i < 7; i++) { if (i === 0) await j.foto('pauta'); for (let b; (b = await j.p.$('.crit[aria-pressed=false]'));) await b.evaluate((x) => x.click()); await j.toca('Seguir'); }
+  for (let i = 0; i < 6; i++) { if (i === 0) await j.foto('pauta'); for (let b; (b = await j.p.$('.crit[aria-pressed=false]'));) await b.evaluate((x) => x.click()); await j.toca('Seguir'); }
   await j.foto('errores'); await j.toca('Seguro'); await j.toca('Ver mi nota'); await j.ve('Aprobaste el turno'); await j.foto('nota');
   const e = await j.est(); assert.equal(e.partida, null); assert.equal(e.jugados['tep-001'].total, 98); assert.equal(e.jugados['tep-001'].nota, 6.9); assert.equal(e.libreta.tep.vence, '2026-12-27');
   await j.toca('Ver libreta'); await j.foto('libreta');
@@ -111,7 +110,7 @@ partes.push(async () => {
   const j = await abrir('vivo', { gemini: gem });
   await j.toca('Ajustes'); await j.p.fill('#clave', 'CLAVE-FALSA'); await j.toca('Guardar y probar'); await j.ve(/Funciona\./); await j.p.fill('#doctor', 'Dr. House'); await j.toca('Sin filtro'); await j.toca('Hospital');
   await j.toca(/Tomar el turno/); await j.toca('Pasar a la sala'); await j.responde('Puede ser un TEP'); await j.ve(/Qué generosidad/); await j.responde('Neumotórax e infarto'); await j.ve(/más abajo/); await j.responde('Porque el murmullo está conservado'); await j.ve('No te emociones', { exact: false }); await j.foto('diferenciales'); await j.toca('Ir a la pizarra');
-  await pizarraYEnfermeria(j); await j.responde('Sobrecarga'); await j.ve(/ventrículo es ese/); await j.responde('El derecho'); await j.toca('Cerrar el diagnóstico'); await j.responde('TEP'); await j.toca('Decidir el destino'); await indica(j); await j.responde('Trombolizar'); await j.toca('Terminar el turno');
+  await pizarraYEnfermeria(j); await j.responde('Sobrecarga'); await j.ve(/ventrículo es ese/); await j.responde('El derecho'); await j.toca('Cerrar el diagnóstico'); await j.responde('TEP'); await j.toca('Escribir las indicaciones'); await indica(j); await j.responde('Trombolizar'); await j.toca('Terminar el turno');
   await j.ve('Lo que hay que corregir'); await j.foto('nota'); const e = await j.est(); assert.equal(e.aj.doctor, 'Dr. House'); assert.ok(e.jugados['tep-001'].total > 60); assert.ok(j.pedidos.every((x) => !x.url.includes('CLAVE')), 'la clave no va en la dirección'); assert.ok(!JSON.stringify(j.pedidos).includes('CLAVE-FALSA'));
   await j.ctx.close();
 });
@@ -120,7 +119,7 @@ partes.push(async () => {
   const j = await abrir('fallas', { gemini: () => ({ estado: 429 }) });
   await j.p.evaluate(() => { const e = JSON.parse(localStorage.getItem('turno-de-noche') || 'null'); localStorage.setItem('turno-de-noche', JSON.stringify({ ...(e || {}), aj: { clave: 'X' } })); Storage.prototype.setItem = () => {}; }); await j.p.reload();
   await j.toca(/Tomar el turno/); await j.toca('Pasar a la sala'); await j.responde('TEP, infarto, neumonía'); await j.ve(/Cuántas enfermedades/); await j.toca('3 o más'); await j.toca('Ir a la pizarra'); await pizarraYEnfermeria(j);
-  await j.responde('Nada'); await j.toca('Cerrar el diagnóstico'); await j.responde('Nada'); await j.toca('Decidir el destino'); await j.toca('Firmar indicaciones'); await j.ve(/Elige a qué unidad/); await indica(j); await j.responde('Nada'); await j.toca('Terminar el turno'); await j.ve(/No logré conectarme/); await j.foto('sin-red'); await j.toca('Corregirme con la pauta'); await j.ve('Corrige con la pauta'); await j.ctx.close();
+  await j.responde('Nada'); await j.toca('Cerrar el diagnóstico'); await j.responde('Nada'); await j.toca('Escribir las indicaciones'); await j.toca('Firmar indicaciones'); await j.ve(/hoja está en blanco|Lástima lo vacía/); await indica(j); await j.responde('Nada'); await j.toca('Terminar el turno'); await j.ve(/No logré conectarme/); await j.foto('sin-red'); await j.toca('Corregirme con la pauta'); await j.ve('Corrige con la pauta'); await j.ctx.close();
 });
 partes.push(async () => {
   const j = await abrir('claveMala', { gemini: () => ({ estado: 400, cuerpo: '{"error":{"message":"API key not valid."}}' }) });

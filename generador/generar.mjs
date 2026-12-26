@@ -3,7 +3,7 @@ import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { sumaDias } from '../docs/motor.js';
 import { proximoTema } from './temas.mjs';
-import { ajustarPuntos, problemas, problemasGuardia, unidades } from './revision.mjs';
+import { ajustarPuntos, problemas, problemasGuardia, sinDestino } from './revision.mjs';
 import { hayClave, pedirJSON } from './gemini.mjs';
 const RESERVA = 14, POR_CORRIDA = 4, GUARDIAS = 60;
 const CARPETA = process.env.CASOS_DIR || fileURLToPath(new URL('../docs/casos/', import.meta.url));
@@ -19,10 +19,9 @@ const FORMATO = `Mismas claves que el ejemplo, con estas exigencias:
 - vitales: exactamente PA, FC, FR, SatO₂, T° y HGT, como [nombre, valor, 1 si está alterado o 0].
 - resultados: 7 a 10 filas [nombre corto, valor breve, 1 o 0], incluido el examen que confirma. Si hay gases: pH, pCO₂, pO₂ y HCO₃ coherentes.
 - diferenciales: 4 o 5, el diagnóstico correcto primero, cada uno con lo que va a favor (pro) y en contra (contra).
-- pauta: criterios cortos y comprobables, [texto, puntos]. Suman: q1 20, q2 15, q3 10, q4 10, q5 5, q6 15, q7 10. q1 siempre exige síndrome, primera sospecha fundamentada, al menos otros dos diferenciales y argumentos a favor o en contra. q2 incluye qué hacer mientras llegan los exámenes. q5 es la unidad (Sala, UTI o UCI) y su motivo. q6 son indicaciones: reposo, régimen, control, oxígeno, fármacos con dosis, qué suspender. q7 responde al evento.
-- modelo: respuesta ideal de cada pregunta, breve. pistas: una por pregunta, sin dar la respuesta.
+- pauta: criterios cortos y comprobables, [texto, puntos]. Suman: q1 20, q2 15, q3 10, q4 10, q6 20, q7 10 (no existe q5). q1 siempre exige síndrome, primera sospecha fundamentada, al menos otros dos diferenciales y argumentos a favor o en contra. q2 incluye qué hacer mientras llegan los exámenes. q6 son las indicaciones completas: reposo, régimen, control, oxígeno, fármacos con dosis, qué suspender. No pidas en ninguna parte a qué unidad va el paciente, tampoco en errores. q7 responde al evento.
+- modelo: respuesta ideal de cada pregunta, breve. pistas: una por pregunta, sin dar la respuesta. La pauta, el modelo y las pistas usan las claves q1, q2, q3, q4, q6 y q7.
 - evento: una complicación o decisión posterior plausible. cuando (cuánto tiempo después), titulo (qué le pasa al paciente, máximo 6 palabras), etiqueta (qué se midió), valor (máximo 20 letras) y pregunta.
-- unidad: lista de 1 o 2, solo con estas palabras exactas: "Sala", "UTI" o "UCI". Primero la mejor.
 - errores.reprueba: 1 error que inequívocamente pone en riesgo la vida; lo discutible va en mitad. errores.mitad: 1 o 2 [pregunta, texto]. errores.extra: 3 puntos extra (score, matiz, GES).
 - frase: una regla memorable. fresco: exactamente 3 datos útiles para el internado, máximo 85 letras cada uno. repasos: 3 preguntas orales {p, r} sobre el tema.
 - fuentes: 2 guías reales y vigentes, solo {t: nombre y año}.`;
@@ -47,7 +46,7 @@ export async function crear(pedido, arregla, valida, pedir = pedirJSON, revisa =
   return null;
 }
 async function nuevoCaso(t, previos) {
-  const ejemplo = lee('hda-001.json'), mismos = previos.filter((c) => c.tema === t.tema);
+  const ejemplo = sinDestino(lee('hda-001.json')), mismos = previos.filter((c) => c.tema === t.tema);
   delete ejemplo.origen; delete ejemplo.imagen; delete ejemplo.id; ejemplo.fuentes = ejemplo.fuentes.map(({ t }) => ({ t }));
   const pedido = `Escribe un caso nuevo de ${t.area}: ${t.nombre}. Debe ejercitar: ${t.foco}.
 ${mismos.length ? `Ya existen estos casos del mismo tema; cambia edad, contexto, gatillante y evento: ${JSON.stringify(mismos.map((c) => [c.gancho, c.evento]))}.` : ''}
@@ -59,7 +58,7 @@ EJEMPLO de otro tema, solo para el formato y el nivel de detalle:
 ${JSON.stringify(ejemplo)}`;
   let n = previos.filter((c) => c.tema === t.tema).length + 1, id;
   do id = `${t.tema}-${String(n++).padStart(3, '0')}`; while (existsSync(`${CARPETA}/${id}.json`));
-  const fijar = (c) => ajustarPuntos({ ...c, unidad: unidades(c.unidad), id, area: t.area, tema: t.tema, imagen: 'box', origen: 'ia', fuentes: (Array.isArray(c.fuentes) ? c.fuentes : []).filter((f) => f?.t).map((f) => ({ t: String(f.t) })) });
+  const fijar = (c) => ajustarPuntos({ ...sinDestino(c), id, area: t.area, tema: t.tema, imagen: 'box', origen: 'ia', fuentes: (Array.isArray(c.fuentes) ? c.fuentes : []).filter((f) => f?.t).map((f) => ({ t: String(f.t) })) });
   return crear(pedido, fijar, (c) => problemas(c, previos.slice(-25)));
 }
 async function main() {

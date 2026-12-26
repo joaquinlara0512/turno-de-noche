@@ -17,11 +17,15 @@ test('la exigencia es 60% para el 4,0', () => { assert.equal(M.nota(0), 1); asse
 test('puntaje perfecto, mitad y reprobación', () => {
   const c = casos.find((x) => x.id === 'tep-001');
   assert.equal(M.puntuar(c, { cumple: lleno(c), desempeno: 15 }).total, 100);
-  const m = M.puntuar(c, { cumple: lleno(c), desempeno: 15, mitad: [0] }); assert.equal(m.pts.q6, 7.5); assert.equal(m.total, 93);
+  const m = M.puntuar(c, { cumple: lleno(c), desempeno: 15, mitad: [0] }); assert.equal(m.pts.q6, 10); assert.equal(m.total, 90);
   assert.equal(M.puntuar(c, { cumple: lleno(c), desempeno: 15, reprueba: [0] }).nota, 3.9);
   assert.equal(M.puntuar(c, { cumple: lleno(c, 0), desempeno: 0 }).nota, 1);
   assert.equal(M.puntuar(c, { cumple: { q1: [9, 'x', -3] }, desempeno: 99, reprueba: [44], mitad: [8], extra: [7] }).total, 19);
   assert.equal(M.puntuar(c, { cumple: lleno(c), desempeno: 10, extra: [0] }, 2).total, 93);
+});
+test('un turno guardado cuando se pedía el destino conserva su puntaje', () => {
+  const t = M.competencias({ q1: 20, q2: 15, q3: 10, q4: 10, q5: 5, q6: 15, q7: 10, des: 15 }).find((x) => x.n === 'Temple'); assert.deepEqual([t.p, t.m], [30, 30]);
+  assert.equal(M.PREGUNTAS.reduce((a, [, , m]) => a + m, 0) + M.MAX_DESEMPENO, 100);
 });
 test('repasos a los 3, 10 y 30 días; un error reinicia', () => {
   const e = M.vacio(), c = casos.find((x) => x.id === 'tep-001'), ev = { cumple: lleno(c), desempeno: 15 };

@@ -4,8 +4,7 @@ export const PREGUNTAS = [
   ['q2', 'Plan de estudio', 15],
   ['q3', 'Interpretación de resultados', 10],
   ['q4', 'Diagnósticos definitivos', 10],
-  ['q5', 'Destino', 5],
-  ['q6', 'Indicaciones', 15],
+  ['q6', 'Indicaciones', 20], // q5 era el destino: ya no se pregunta, pero sigue en turnos guardados
   ['q7', 'Pregunta final', 10],
 ];
 export const MAX_DESEMPENO = 15;
@@ -13,7 +12,7 @@ export const COMPETENCIAS = [
   ['Intuición', 'Síndromes y diferenciales', ['q1']],
   ['Estrategia', 'Plan de estudio', ['q2']],
   ['Análisis', 'Interpretación y diagnóstico', ['q3', 'q4']],
-  ['Temple', 'Destino, indicaciones y final', ['q5', 'q6', 'q7']],
+  ['Temple', 'Indicaciones y final', ['q5', 'q6', 'q7']],
   ['Oratoria', 'Desempeño', ['des']],
 ];
 export const AREAS = ['Cardiología', 'Respiratorio', 'Gastroenterología', 'Endocrinología', 'Diabetes y nutrición', 'Neurología', 'Nefrología', 'Hemato-oncología', 'Infecciosas', 'Reumatología', 'Geriatría'];
@@ -69,7 +68,7 @@ export function puntuar(caso, ev, pistas = 0) {
 export function competencias(pts) {
   const max = Object.fromEntries(PREGUNTAS.map(([q, , m]) => [q, m])); max.des = MAX_DESEMPENO;
   return COMPETENCIAS.map(([n, d, qs]) => {
-    const p = qs.reduce((a, q) => a + (pts[q] || 0), 0), m = qs.reduce((a, q) => a + max[q], 0);
+    const p = qs.reduce((a, q) => a + (pts[q] || 0), 0), m = qs.reduce((a, q) => a + (max[q] || 0), 0);
     return { n, d, p: Math.round(p), m, r: p / m };
   });
 }
@@ -167,9 +166,8 @@ export function revisarCaso(c) {
     if (!t(c.pistas?.[q])) p.push(`falta pista ${q}`);
   }
   if (!c.evento || !t(c.evento.titulo) || !t(c.evento.etiqueta) || !t(c.evento.valor) || !t(c.evento.pregunta)) p.push('evento incompleto');
-  if (!['Sala', 'UTI', 'UCI'].includes(c.unidad?.[0])) p.push('unidad inválida');
   for (const k of ['reprueba', 'mitad', 'extra']) if (!Array.isArray(c.errores?.[k]) || !c.errores[k].length) p.push(`errores.${k} vacío`);
-  if ((c.errores?.mitad || []).some((m) => !Array.isArray(m) || !/^q[1-7]$/.test(m[0]) || !t(m[1]))) p.push('errores.mitad: formato [pregunta, texto]');
+  if ((c.errores?.mitad || []).some((m) => !Array.isArray(m) || !PREGUNTAS.some(([q]) => q === m[0]) || !t(m[1]))) p.push('errores.mitad: formato [pregunta, texto]');
   if (!Array.isArray(c.fresco) || c.fresco.length !== 3 || c.fresco.some((x) => !t(x) || x.length > 90)) p.push('fresco: 3 frases de hasta 90 letras');
   if (!Array.isArray(c.repasos) || c.repasos.length !== 3 || c.repasos.some((x) => !t(x.p) || !t(x.r))) p.push('repasos: deben ser 3');
   if (!Array.isArray(c.fuentes) || !c.fuentes.length) p.push('faltan fuentes');

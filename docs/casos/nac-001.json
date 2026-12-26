@@ -198,23 +198,23 @@
   "q6": [
    [
     "Reposo semisentado a 30 o 45 grados, régimen cero y monitorización continua",
-    2
+    3
    ],
    [
     "Oxígeno de alto flujo con preparación de insumos para ventilación invasiva",
-    3
-   ],
-   [
-    "Ceftriaxona 2 g EV al día más claritromicina 500 mg cada 12 h EV antes de 1 hora",
     4
    ],
    [
+    "Ceftriaxona 2 g EV al día más claritromicina 500 mg cada 12 h EV antes de 1 hora",
+    5
+   ],
+   [
     "Reanimación con cristaloides e inicio precoz de noradrenalina si PAM sigue bajo 65",
-    3
+    4
    ],
    [
     "Suspender losartán y metformina de inmediato",
-    3
+    4
    ]
   ],
   "q7": [
@@ -266,7 +266,7 @@
  ],
  "errores": {
   "reprueba": [
-   "Indicar manejo en sala básica sin oxígeno ni cobertura antibiótica combinada precoz."
+   "Dejarlo sin oxígeno ni cobertura antibiótica combinada precoz."
   ],
   "mitad": [
    [
