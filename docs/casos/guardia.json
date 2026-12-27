@@ -181,5 +181,21 @@
    "t": "Guía Clínica AUGE Accidente Cerebrovascular Isquémico, Minsal 2021 y AHA/ASA Stroke Guidelines 2019"
   },
   "id": "g-2026-12-26"
+ },
+ {
+  "caso": "Hombre de 62 años, antecedente de infarto miocárdico. Ingresa por palpitaciones y mareo intenso. Está pálido, sudoroso y mal perfundido. PA 74/46, FC 185 lpm, SatO₂ 92%. El monitor muestra una taquicardia de complejos anchos regular y monomórfica.",
+  "pregunta": "¿Cuál es la conducta inmediata para revertir el cuadro?",
+  "pauta": [
+   "Cardioversión eléctrica sincronizada inmediata",
+   "Energía inicial de 100 J bifásica",
+   "Sedoanalgesia rápida si está consciente (ej. fentanilo 1 µg/kg o midazolam 2 mg)",
+   "Oxígeno y vía venosa permeable sin retrasar la descarga"
+  ],
+  "modelo": "Cardioversión eléctrica sincronizada inmediata con 100 Joules bifásicos por inestabilidad hemodinámica. Si el paciente está consciente, administrar sedoanalgesia rápida sin demorar el procedimiento. Mantener monitorización continua, carro de paro a mano y vía venosa permeable.",
+  "fresco": "Taquicardia inestable: cardioversión eléctrica sincronizada inmediata con 100 J.",
+  "fuente": {
+   "t": "Guías de Soporte Vital Cardiovascular Avanzado de la American Heart Association, 2020"
+  },
+  "id": "g-2026-12-27"
  }
 ]

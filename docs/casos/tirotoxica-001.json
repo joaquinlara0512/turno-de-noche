@@ -1,0 +1,301 @@
+{
+ "area": "Endocrinología",
+ "tema": "tirotoxica",
+ "titulo": "Crisis tirotóxica",
+ "gancho": "Valentina, 29 años, tiembla empapada en sudor y acusa que la sala quema. Su pulso compite con el segundero.",
+ "estado": "agitada",
+ "paciente": {
+  "nombre": "Valentina",
+  "edad": 29,
+  "peso": 48
+ },
+ "consulta": "Cuadro de 18 horas de agitación psicomotora, náuseas, vómitos reiterados, temblor incontrolable y sensación febril. La familia refiere confusión progresiva y desorientación desde esta madrugada.",
+ "antecedentes": "Baja de 8 kg en dos meses, insomnio y palpitaciones. Le palparon aumento de volumen cervical difuso hace tres semanas, pendiente de estudio. No usa fármacos habituales. Niega consumo de tóxicos o alergias.",
+ "vitales": [
+  [
+   "PA",
+   "156/62",
+   1
+  ],
+  [
+   "FC",
+   "152",
+   1
+  ],
+  [
+   "FR",
+   "26",
+   1
+  ],
+  [
+   "SatO₂",
+   "97%",
+   0
+  ],
+  [
+   "T°",
+   "39,4",
+   1
+  ],
+  [
+   "HGT",
+   "124",
+   0
+  ]
+ ],
+ "examen": "Sopor superficial alternado con agitación y desorientación. Piel enrojecida, caliente y muy diaforética. Marcado temblor fino distal e hiperreflexia generalizada. Cuello con bocio difuso, elástico, indoloro, con soplo y frémito bilateral. Retracción palpebral bilateral leve. Taquicardia regular hiperdinámica a 152 lpm. Abdomen blando, difusamente sensible sin peritonismo.",
+ "diferenciales": [
+  {
+   "n": "Crisis tirotóxica (tormenta tiroidea)",
+   "pro": "bocio difuso con soplo, hipertermia extrema, taquicardia severa y compromiso neuropsiquiátrico.",
+   "contra": "requiere confirmación bioquímica de tirotoxicosis y descartar infección gatillante."
+  },
+  {
+   "n": "Sepsis de foco no precisado",
+   "pro": "hipertermia, taquicardia, taquipnea y delirio.",
+   "contra": "presión de pulso amplia sin hipotensión inicial, bocio vascular y signos oculares."
+  },
+  {
+   "n": "Síndrome simpaticomimético por drogas",
+   "pro": "agitación psicomotora, hipertermia, temblor y taquicardia.",
+   "contra": "presencia de bocio con frémito y ausencia de consumo de sustancias."
+  },
+  {
+   "n": "Feocromocitoma en crisis",
+   "pro": "palpitaciones, diaforesis marcada, hipertensión y taquicardia paroxística.",
+   "contra": "hipertermia de 39,4 °C es muy atípica; examen cervical apunta a patología tiroidea."
+  },
+  {
+   "n": "Síndrome neuroléptico maligno",
+   "pro": "hipertermia severa, disautonomía y compromiso de conciencia.",
+   "contra": "sin antecedente de uso de neurolépticos ni rigidez muscular en tubo de plomo."
+  }
+ ],
+ "resultados": [
+  [
+   "TSH",
+   "< 0,01 uUI/mL",
+   1
+  ],
+  [
+   "T4 libre",
+   "> 6,0 ng/dL",
+   1
+  ],
+  [
+   "T3 total",
+   "460 ng/dL",
+   1
+  ],
+  [
+   "Hemograma",
+   "Leucocitos 13.800, 78% neutrófilos, Hb 12,5 g/dL",
+   1
+  ],
+  [
+   "PCR",
+   "18 mg/L",
+   1
+  ],
+  [
+   "Bilirrubina total",
+   "2,3 mg/dL (directa 1,6)",
+   1
+  ],
+  [
+   "GOT / GPT",
+   "62 / 70 U/L",
+   1
+  ],
+  [
+   "Creatinina y ELP",
+   "Crea 0,7 mg/dL, Na 137, K 3,7 mEq/L",
+   0
+  ],
+  [
+   "ECG",
+   "Taquicardia sinusal a 152 lpm, sin isquemia",
+   1
+  ]
+ ],
+ "pauta": {
+  "q1": [
+   [
+    "Síndromes: síndrome tirotóxico hipermetabólico severo, delirio hiperactivo y taquicardia",
+    5
+   ],
+   [
+    "Crisis tirotóxica o tormenta tiroidea como primera sospecha",
+    6
+   ],
+   [
+    "Al menos otros dos diferenciales, como sepsis, intoxicación por simpaticomiméticos, feocromocitoma o síndrome neuroléptico maligno",
+    5
+   ],
+   [
+    "Fundamenta con la historia y el examen físico",
+    4
+   ]
+  ],
+  "q2": [
+   [
+    "Perfil tiroideo con TSH, T4 libre y T3 total",
+    3
+   ],
+   [
+    "Hemograma, PCR, función renal, hepática, electrolitos y ECG",
+    3
+   ],
+   [
+    "Cultivos y radiografía de tórax para buscar foco infeccioso gatillante",
+    3
+   ],
+   [
+    "Justifica para qué pide cada examen",
+    3
+   ],
+   [
+    "Manejo inicial: hidratación con suero fisiológico, paracetamol (evitar aspirina) y medidas de enfriamiento físico",
+    3
+   ]
+  ],
+  "q3": [
+   [
+    "Tirotoxicosis primaria severa con TSH suprimida y hormonas libres marcadamente altas",
+    4
+   ],
+   [
+    "Taquicardia sinusal extrema en el ECG",
+    3
+   ],
+   [
+    "Disfunción hepática leve y leucocitosis reactiva por estrés hipermetabólico",
+    3
+   ]
+  ],
+  "q4": [
+   [
+    "Crisis tirotóxica (tormenta tiroidea)",
+    6
+   ],
+   [
+    "Enfermedad de Graves descompensada",
+    4
+   ]
+  ],
+  "q6": [
+   [
+    "Propranolol 60 a 80 mg cada 4 a 6 horas por sonda nasogástrica o vía oral",
+    4
+   ],
+   [
+    "Propiltiouracilo 200 mg cada 4 horas por sonda o vía oral (o metimazol 20 mg cada 6 horas)",
+    4
+   ],
+   [
+    "Solución de Lugol 5 a 10 gotas cada 8 horas, administrada al menos 1 hora después del antitiroideo",
+    5
+   ],
+   [
+    "Hidrocortisona 100 mg cada 8 horas endovenosa",
+    3
+   ],
+   [
+    "Paracetamol 1 g cada 8 horas para control térmico, evitando aspirina",
+    2
+   ],
+   [
+    "Monitorización continua",
+    2
+   ]
+  ],
+  "q7": [
+   [
+    "Identifica fibrilación auricular rápida con compromiso hemodinámico e hipotensión severa",
+    4
+   ],
+   [
+    "Indica cardioversión eléctrica sincronizada inmediata",
+    4
+   ],
+   [
+    "Optimiza volumen y ajusta betabloqueo",
+    2
+   ]
+  ]
+ },
+ "modelo": {
+  "q1": "Síndrome tirotóxico o hipermetabólico severo, delirio hiperactivo y taquicardia. Primera sospecha: crisis tirotóxica. Diferenciales: sepsis sin foco evidente, síndrome simpaticomimético por tóxicos, feocromocitoma y síndrome neuroléptico maligno. La fiebre alta, agitación, bocio difuso con soplo y signos oculares orientan fuertemente a descompensación tiroidea extrema.",
+  "q2": "TSH, T4 libre, T3 total, hemograma, PCR, función hepática, renal, electrolitos y ECG. Hemocultivos, urocultivo y radiografía de tórax para despistar gatillante infeccioso. Manejo inicial: monitorización, dos accesos venosos periféricos, cristaloides endovenosos, paracetamol y medidas físicas de enfriamiento.",
+  "q3": "Hipertiroidismo primario extremo con TSH indetectable y T4 libre/T3 marcadamente elevadas. ECG con taquicardia sinusal a 152 lpm. Leucocitosis reactiva y daño hepatocelular/colestásico leve secundario al estado tirotóxico.",
+  "q4": "Crisis tirotóxica (tormenta tiroidea), con puntaje de Burch-Wartofsky sobre 45 puntos. Enfermedad de Graves de base descompensada.",
+  "q6": "Propranolol 60 a 80 mg cada 6 horas por sonda nasogástrica para control simpático y bloqueo de conversión periférica. Propiltiouracilo 200 mg cada 4 horas vía enteral (o metimazol 20 mg cada 6 horas) para frenar la síntesis hormonal. Solución de Lugol 5 a 10 gotas cada 8 horas iniciada al menos 60 minutos después del antitiroideo para evitar que actúe como sustrato. Hidrocortisona 100 mg cada 8 horas EV para cubrir insuficiencia adrenal relativa y bloquear conversión de T4 a T3. Paracetamol 1 g EV reglado para la fiebre. Monitorización continua.",
+  "q7": "Evolucionó con una fibrilación auricular de respuesta ventricular rápida asociada a inestabilidad hemodinámica y shock. La conducta inmediata es realizar cardioversión eléctrica sincronizada urgente con sedación rápida, ajustar el soporte de volumen y mantener la terapia antitiroidea agresiva."
+ },
+ "pistas": {
+  "q1": "el cuello sopla, los ojos están retraídos y el termómetro vuela.",
+  "q2": "confirma la tormenta hormonal y rastrea qué detonó la descompensación.",
+  "q3": "las hormonas están por las nubes y el hígado muestra sobrecarga.",
+  "q4": "aplica los criterios clínicos clásicos para rotular la máxima gravedad tiroidea.",
+  "q6": "el orden farmacológico es clave: frena la fábrica antes de bloquear la salida.",
+  "q7": "el ritmo se desorganizó por completo y la presión se desplomó."
+ },
+ "evento": {
+  "cuando": "A las dos horas de ingresar a reanimador",
+  "titulo": "Fibrilación auricular con shock",
+  "etiqueta": "PA y ritmo ECG",
+  "valor": "72/40 · FA a 170 lpm",
+  "pregunta": "¿Cuál es la complicación hemodinámica y qué conducta inmediata tomas?"
+ },
+ "errores": {
+  "reprueba": [
+   "Administrar ácido acetilsalicílico (aspirina) para la fiebre, porque desplaza las hormonas tiroideas de las proteínas transportadoras y agrava la crisis."
+  ],
+  "mitad": [
+   [
+    "q6",
+    "Administrar la solución de yodo antes o en conjunto con el antitiroideo de síntesis."
+   ],
+   [
+    "q6",
+    "Omitir los corticoides endovenosos en el esquema inicial de reanimación."
+   ]
+  ],
+  "extra": [
+   "Calcula formalmente el score de Burch-Wartofsky (obtiene más de 45 puntos).",
+   "Explica el fenómeno de Wolff-Chaikoff como fundamento del uso de yodo inorgánico.",
+   "Menciona el uso de colestiramina para atrapar hormonas tiroideas en el lumen intestinal."
+  ]
+ },
+ "frase": "Primero bloqueas la síntesis, esperas una hora y recién ahí administras el yodo.",
+ "fresco": [
+  "Burch-Wartofsky sobre 45 puntos confirma tormenta tiroidea e indica UCI inmediata.",
+  "Nunca uses aspirina: desplaza T4 y T3 de las proteínas y agrava la tirotoxicosis.",
+  "El yodo inorgánico se da al menos una hora después del antitiroideo de síntesis."
+ ],
+ "repasos": [
+  {
+   "p": "¿Por qué se administra hidrocortisona en la tormenta tiroidea?",
+   "r": "Trata la insuficiencia adrenal relativa debida al hipermetabolismo y reduce la conversión periférica de T4 a T3."
+  },
+  {
+   "p": "¿Qué complicación ocurre si das yodo antes del antitiroideo de síntesis?",
+   "r": "La tiroides hiperfuncionante utiliza el yodo como sustrato y sintetiza más hormonas tiroideas (efecto Jod-Basedow)."
+  },
+  {
+   "p": "¿Cuál es el betabloqueador preferido en tormenta tiroidea y cuál es su ventaja?",
+   "r": "Propranolol, ya que en dosis altas atenúa la hiperactividad adrenérgica e inhibe la enzima 5'-desyodasa periférica."
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "Guía de la American Thyroid Association (ATA) para el manejo del hipertiroidismo, 2016"
+  },
+  {
+   "t": "Guía de la Asociación Japonesa de Tiroides para el manejo de la tormenta tiroidea, 2016"
+  }
+ ],
+ "id": "tirotoxica-001",
+ "imagen": "box",
+ "origen": "ia"
+}
