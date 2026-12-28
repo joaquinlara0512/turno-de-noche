@@ -151,6 +151,22 @@ for (const [ancho, alto] of [[375, 667], [393, 852], [440, 956]]) partes.push(as
   await j.responde('Ventrículo derecho'); await j.ve(/como quien describe/); await j.foto('repregunta'); await j.toca(/^Responder/); await j.foto('respondiendo'); await j.p.fill('#r', 'T negativas'); await j.toca('Enviar respuesta'); await j.toca('Cerrar el diagnóstico'); await j.foto('corta');
   await j.responde('TEP'); await j.ve(/sigue normal ahora\./); await j.foto('cierre'); await j.ctx.close();
 });
+/* Turno abierto sin querer: se cancela y el progreso queda intacto, también si el doctor estaba corrigiendo */
+partes.push(async () => {
+  const { pauta } = JSON.parse(await readFile(join(RAIZ, 'casos/tep-001.json'))), cumple = Object.fromEntries(Object.entries(pauta).map(([q, l]) => [q, l.map(() => 1)]));
+  let suelta; const espera = new Promise((ok) => { suelta = ok; });
+  const j = await abrir('cancelar', { gemini: async () => { await espera; return { cumple, desempeno: 15, reprueba: [], mitad: [], extra: [], bien: 'Bien.', corregir: [] }; } }), sin = ({ partida, ...e }) => e;
+  await j.toca(/Tomar el turno/); await j.ve('Pasar a la sala'); const antes = sin(await j.est()); await j.foto('ingreso');
+  await j.toca('Cancelar turno'); await j.ve(/Turno cancelado/); await j.ve(/Tomar el turno/); assert.equal((await j.est()).partida, null); assert.deepEqual(sin(await j.est()), antes);
+  await j.toca(/Tomar el turno/); await j.toca('Pasar a la sala'); await j.toca('Responder'); await j.p.fill('#r', 'TEP'); await j.toca('Salir del turno'); await j.foto('en-pausa');
+  await j.toca('Cancelar turno'); await j.ve(/Se borra lo que respondiste/); await j.foto('confirma'); await j.toca('No, volver'); assert.equal((await j.est()).partida.ui.r, 'TEP');
+  await j.toca('Cancelar turno'); await j.toca('Sí, cancelar'); await j.ve(/Tomar el turno/); assert.deepEqual(sin(await j.est()), antes); assert.equal((await j.est()).partida, null);
+  await j.p.reload(); await j.ve(/Tomar el turno/);
+  /* cancela mientras se corrige, y empieza otro: la corrección atrasada no debe cerrar el turno nuevo */
+  await j.p.evaluate(() => { const e = JSON.parse(localStorage.getItem('turno-de-noche')); e.aj = { ...(e.aj || {}), clave: 'X' }; e.partida = { id: 'tep-001', etapa: 6, seg: 9, r: { q1: 'TEP' }, ex: [], mientras: '', indica: 'O2', pistas: 0, pistasVistas: {}, ndif: 3, previo: [], ui: { f: 'reaccion', dice: 'Ya.' } }; localStorage.setItem('turno-de-noche', JSON.stringify(e)); Storage.prototype.setItem = () => {}; }); await j.p.reload();
+  await j.toca('Seguir el turno'); await j.toca('Terminar el turno'); await j.ve(/Déjame revisar/); await j.p.evaluate(() => { const b = document.createElement('button'); b.dataset.a = 'cancelar'; b.dataset.ok = '1'; document.getElementById('app').append(b); b.click(); });
+  await j.toca(/Tomar el turno/); suelta(); await j.p.waitForTimeout(600); await j.ve('Pasar a la sala'); await j.ctx.close();
+});
 partes.push(async () => { const j = await abrir('sincaso', { dia: '2027-03-01' }); await j.ve(/no llegó nadie nuevo/); await j.ctx.close(); });
 const cola = [...partes.entries()];
 await Promise.all([0, 1, 2, 3].map(async () => { for (let x; (x = cola.shift());) try { await x[1](); } catch (e) { fallas.push(`parte ${x[0] + 1}: ${e.stack.slice(0, 500)}`); for (const [n, p] of paginas) if (!p.isClosed()) await p.screenshot({ path: `${OUT}/falla-${n}.png` }).catch(() => {}); } }));

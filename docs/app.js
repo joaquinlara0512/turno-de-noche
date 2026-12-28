@@ -65,7 +65,8 @@ const V = {};
 V.main = () => {
   const a = M.agenda(indice, E, hoy()), p = P(), r = M.rango(E), s = M.semana(E, hoy()), rep = M.pendientes(E, hoy()).length;
   let dice, boton;
-  if (p) { dice = 'Dejaste a alguien esperando. Muy tuyo.'; boton = h`<button class="btn" data-a="seguir">Seguir el turno</button>`; }
+  if (p && ui.cancela) { dice = '¿Cancelas el turno?'; boton = h`<p class="nota">Se borra lo que respondiste. No cuenta para tu nota ni tu progreso, y puedes tomar el turno de nuevo cuando quieras.</p><div class="dos"><button class="sec" data-a="ir" data-v="main">No, volver</button><button class="btn" data-a="cancelar" data-ok="1">Sí, cancelar</button></div>`; }
+  else if (p) { dice = 'Dejaste a alguien esperando. Muy tuyo.'; boton = h`<button class="btn" data-a="seguir">Seguir el turno</button><button class="sec" data-a="cancelar">Cancelar turno</button>`; }
   else if (a.hoy && !a.hecho) { dice = a.hoy.gancho; boton = h`<button class="btn" data-a="empezar" data-id="${a.hoy.id}">Tomar el turno · ${LIM / 60} min</button>`; }
   else if (a.hecho) { dice = rep ? 'Turno cerrado. Pero tu libreta tiene algo pendiente.' : 'Turno cerrado. Ándate a dormir, mañana hay otro.'; boton = rep ? h`<button class="btn" data-a="ir" data-v="libreta">Repasar la libreta</button>` : h`<button class="btn" data-a="ver" data-id="${a.hoy.id}">Ver mi evaluación</button>`; }
   else { dice = listo ? 'Hoy no llegó nadie nuevo. Milagro. Aprovecha de ponerte al día.' : 'Dame un segundo.'; boton = a.atrasados.length ? h`<button class="btn" data-a="empezar" data-id="${a.atrasados.at(-1).id}">Atender un caso pendiente</button>` : h`<button class="btn" data-a="guardia">Modo guardia · 5 min</button>`; }
@@ -124,7 +125,7 @@ const enlace = (f) => (f.u ? h`<a href="${f.u}" target="_blank" rel="noopener">$
 /* ---------- turno ---------- */
 const T = [];
 T[0] = () => { const c = caso; return h`${cab(0)}<div class="escena" style="border-bottom:4px solid var(--azul)"><img src="img/${c.imagen || 'box'}.jpg" alt="Box 4 de noche, con el cerro San Cristóbal en la ventana" width="1170" height="541"></div><div class="cuerpo"><h1 style="font-size:25px">${c.paciente.nombre}, ${c.paciente.edad} años, ${c.paciente.peso} kg</h1>
-<div class="dato"><h2>Consulta</h2><p>${c.consulta}</p></div><div class="dato"><h2>Antecedentes</h2><p>${c.antecedentes}</p></div><dl class="vit">${c.vitales.map(([k, v, m]) => h`<div class="${m ? 'mal' : ''}"><dt>${k}</dt><dd>${v}</dd></div>`)}</dl><div class="dato"><h2>Examen físico</h2><p>${c.examen}</p></div><button class="btn empuja" data-a="etapa" data-n="1">Pasar a la sala</button></div>`; };
+<div class="dato"><h2>Consulta</h2><p>${c.consulta}</p></div><div class="dato"><h2>Antecedentes</h2><p>${c.antecedentes}</p></div><dl class="vit">${c.vitales.map(([k, v, m]) => h`<div class="${m ? 'mal' : ''}"><dt>${k}</dt><dd>${v}</dd></div>`)}</dl><div class="dato"><h2>Examen físico</h2><p>${c.examen}</p></div><div class="empuja ap"><button class="btn" data-a="etapa" data-n="1">Pasar a la sala</button><button class="lnk" data-a="cancelar">Cancelar turno</button></div></div>`; };
 const fichaBreve = () => h`<details class="papel"><summary>Ver la ficha</summary><p style="margin-top:6px"><strong>${caso.paciente.nombre}, ${caso.paciente.edad} años.</strong> ${caso.consulta} ${caso.antecedentes}</p><p style="margin-top:6px">${caso.vitales.map(([k, v]) => `${k} ${v}`).join(' · ')}</p><p style="margin-top:6px">${caso.examen}</p></details>`;
 /* Pregunta abierta: primero lee, después responde, y el doctor reacciona. */
 function abierta(q, enunciado, sig, extra = {}) {
@@ -221,10 +222,10 @@ function sumar(q, t) { const p = P(); if (!t?.trim() || !q) return; p.r[q] = p.r
 function etapa(n) { P().etapa = n; P().ui = null; ui = {}; guardar(); vista = 'turno'; pintar(); if (n === 7) corregir(); }
 async function corregir() {
   if (!conDoctor()) { P().solo = true; P().auto ||= { cumple: {}, errs: [], extra: [], desempeno: 10 }; ui = { k: 0 }; guardar(); return pintar(); }
-  ui = { espera: true }; pintar();
+  const p = P(); ui = { espera: true }; pintar();
   const resp = Object.fromEntries(Q.map(([q, n]) => [q, { pregunta: n, respuesta: textoResp(q) || '(sin respuesta)' }]));
-  try { const ev = await G.evaluar(caso, resp, E.aj); if (P()) cerrar(ev); } catch (e) {
-    if (!P()) return;
+  try { const ev = await G.evaluar(caso, resp, E.aj); if (P() === p) cerrar(ev); } catch (e) {
+    if (P() !== p) return;
     ui = { error: e.clave ? 'Tu clave de Gemini no funciona. Revísala en Ajustes, o corrígete con la pauta.' : 'No logré conectarme para corregirte. Intentemos de nuevo.' }; if (vista === 'turno') pintar();
   }
 }
@@ -246,6 +247,12 @@ const A = {
   async ver(d) { const g = E.informes?.[d.id]; if (!g) return aviso('Esa evaluación ya no está guardada.'); try { await abrir(d.id); } catch { return aviso('No pude abrir el caso. Revisa tu conexión.'); } const desde = vista === 'libreta' ? caso.tema : ''; ir('devolucion', { guardada: { ...g, logros: [] }, desde }); },
   salir() { P().ui = { f: ui.f, r: ui.r, dice: ui.dice, lista: ui.lista, dif: ui.dif }; guardar(); ir('main'); },
   etapa: (d) => etapa(Number(d.n)),
+  /* Cancelar deja el caso como si nunca se hubiera abierto. Solo pide confirmar si ya pasó del ingreso. */
+  cancelar(d) {
+    if (!P()) return ir('main');
+    if (P().etapa > 0 && !d.ok) return ir('main', { cancela: true });
+    E.partida = null; guardar(); ir('main'); aviso('Turno cancelado. Puedes tomarlo de nuevo.');
+  },
   pista(d) { P().pistas++; P().pistasVistas[d.q] = 1; guardar(); pintar(); },
   responder() { ui.f = 'responde'; ui.r = ''; pintar(); document.getElementById('r')?.focus(); },
   async enviar(d) {
