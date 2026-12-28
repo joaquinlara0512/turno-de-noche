@@ -197,5 +197,21 @@
    "t": "Guías de Soporte Vital Cardiovascular Avanzado de la American Heart Association, 2020"
   },
   "id": "g-2026-12-27"
+ },
+ {
+  "caso": "Mujer de 54 años, tras vuelo de 14 horas ayer. Presenta disnea súbita, dolor torácico y síncope. Ingresa fría y sudorosa. PA 72/45, FC 124, FR 30, SatO₂ 86% ambiental. Yugulares ingurgitadas, campos pulmonares limpios. ECG: taquicardia sinusal y patrón S1Q3T3.",
+  "pregunta": "¿Cuál es la sospecha diagnóstica y la terapia de reperfusión específica con dosis?",
+  "pauta": [
+   "Tromboembolismo pulmonar (TEP) de alto riesgo o masivo",
+   "Bolo de heparina no fraccionada endovenosa (80 UI/kg o 5000 UI)",
+   "Trombolisis sistémica con alteplase (rtPA) 100 mg endovenoso a infundir en 2 horas",
+   "Soporte con oxígeno y noradrenalina precoz si no remonta la presión"
+  ],
+  "modelo": "Sospecho un TEP de alto riesgo por shock obstructivo. Debo iniciar soporte ventilatorio con oxígeno, administrar un bolo de heparina no fraccionada y realizar trombolisis sistémica inmediata con alteplase 100 mg endovenoso en 2 horas. Si la hipotensión persiste, asocio noradrenalina.",
+  "fresco": "TEP de alto riesgo: heparina no fraccionada y alteplase 100 mg ev en 2 horas.",
+  "fuente": {
+   "t": "Guías ESC 2019 para el diagnóstico y tratamiento del embolismo pulmonar agudo"
+  },
+  "id": "g-2026-12-28"
  }
 ]

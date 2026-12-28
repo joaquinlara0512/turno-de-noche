@@ -1,0 +1,305 @@
+{
+ "area": "Diabetes y nutrición",
+ "tema": "ehh",
+ "titulo": "Estado hiperosmolar hiperglicémico",
+ "gancho": "Eduardo bebía litros de agua al día, pero su familia creyó que solo intentaba sobrellevar la ola de calor.",
+ "estado": "soporoso",
+ "paciente": {
+  "nombre": "Eduardo",
+  "edad": 71,
+  "peso": 76
+ },
+ "consulta": "Cuadro de siete días con sed insaciable, orinas muy frecuentes y debilidad progresiva. En las últimas 48 horas se suma disuria, orina turbia de mal olor y desorientación. Hoy no logra levantarse de la cama ni responder preguntas sencillas.",
+ "antecedentes": "Hipertensión arterial y diabetes mellitus tipo 2 diagnosticadas hace 8 años. Toma enalapril 10 mg cada 12 horas, metformina 850 mg cada 12 horas y dapagliflozina 10 mg al día. Sin alergias conocidas ni consumo de tabaco o alcohol.",
+ "vitales": [
+  [
+   "PA",
+   "88/54",
+   1
+  ],
+  [
+   "FC",
+   "116",
+   1
+  ],
+  [
+   "FR",
+   "22",
+   1
+  ],
+  [
+   "SatO₂",
+   "96%",
+   0
+  ],
+  [
+   "T°",
+   "38,2",
+   1
+  ],
+  [
+   "HGT",
+   "> 500",
+   1
+  ]
+ ],
+ "examen": "Soporoso, abre los ojos al llamado enérgico y emite quejidos incomprensibles. Mucosas secas, signo del pliegue positivo y llene capilar de 4 segundos. Yugulares planas en decúbito dorsal. Pulmones limpios, sin crepitaciones ni ruidos agregados. Abdomen blando, sensible en hipogastrio, sin irritación peritoneal. Sin focalidad neurológica motora ni rigidez de nuca.",
+ "diferenciales": [
+  {
+   "n": "Estado hiperosmolar hiperglicémico",
+   "pro": "hiperglicemia extrema, deshidratación grave con hipotensión, hiperosmolaridad marcada y compromiso del sensorio.",
+   "contra": "ninguna con la clínica descrita."
+  },
+  {
+   "n": "Cetoacidosis diabética",
+   "pro": "hiperglicemia severa, deshidratación y taquicardia con alteración del estado mental.",
+   "contra": "ausencia de respiración rápida y profunda de Kussmaul; glicemias habitualmente bajo 600 mg/dL."
+  },
+  {
+   "n": "Sepsis de foco urinario",
+   "pro": "fiebre, disuria previa, taquicardia e hipotensión arterial.",
+   "contra": "no explica por sí sola la glicemia sobre 800 mg/dL ni la severa deshidratación hiperosmolar."
+  },
+  {
+   "n": "Accidente cerebrovascular agudo",
+   "pro": "adulto mayor con deterioro neurológico de inicio reciente.",
+   "contra": "ausencia de déficit motor o sensitivo focal asimétrico al examen físico."
+  }
+ ],
+ "resultados": [
+  [
+   "Glicemia venosa",
+   "820 mg/dL",
+   1
+  ],
+  [
+   "Gases venosos",
+   "pH 7,37 · pCO₂ 40 · pO₂ 41 · HCO₃ 23",
+   0
+  ],
+  [
+   "Sodio plasmático",
+   "142 mEq/L",
+   0
+  ],
+  [
+   "Potasio plasmático",
+   "4,7 mEq/L",
+   0
+  ],
+  [
+   "Cloro plasmático",
+   "104 mEq/L",
+   0
+  ],
+  [
+   "Creatinina plasmática",
+   "2,3 mg/dL",
+   1
+  ],
+  [
+   "BUN",
+   "52 mg/dL",
+   1
+  ],
+  [
+   "Cetonemia capilar",
+   "0,4 mmol/L",
+   0
+  ],
+  [
+   "Sedimento de orina",
+   "Leucocitos > 50 por campo, nitritos (+), bacterias abundantes",
+   1
+  ],
+  [
+   "ECG",
+   "Taquicardia sinusal, sin signos de isquemia",
+   0
+  ]
+ ],
+ "pauta": {
+  "q1": [
+   [
+    "Síndromes: síndrome confusional agudo, deshidratación grave y síndrome hiperglicémico",
+    5
+   ],
+   [
+    "Estado hiperosmolar hiperglicémico como primera sospecha",
+    5
+   ],
+   [
+    "Al menos otros dos diferenciales, como cetoacidosis diabética, sepsis urinaria o accidente cerebrovascular",
+    5
+   ],
+   [
+    "Fundamenta con la historia y el examen físico",
+    5
+   ]
+  ],
+  "q2": [
+   [
+    "Glicemia venosa, gases venosos, electrolitos plasmáticos, función renal y cetonemia",
+    3
+   ],
+   [
+    "Sedimento de orina, urocultivo, hemograma, PCR y hemocultivos para foco séptico",
+    3
+   ],
+   [
+    "Electrocardiograma de 12 derivaciones",
+    3
+   ],
+   [
+    "Justifica para qué pide cada examen",
+    3
+   ],
+   [
+    "Manejo inicial: dos vías venosas periféricas gruesas e hidratación con suero fisiológico al 0,9%",
+    3
+   ]
+  ],
+  "q3": [
+   [
+    "Hiperglicemia severa con osmolaridad efectiva de 330 mOsm/kg (mayor a 320)",
+    4
+   ],
+   [
+    "Falla renal aguda prerrenal con hipernatremia corregida de 154 mEq/L",
+    3
+   ],
+   [
+    "Infección urinaria confirmada, sin acidosis ni cetonemia relevante",
+    3
+   ]
+  ],
+  "q4": [
+   [
+    "Estado hiperosmolar hiperglicémico",
+    4
+   ],
+   [
+    "Infección del tracto urinario como gatillante",
+    3
+   ],
+   [
+    "Shock hipovolémico e insuficiencia renal aguda prerrenal",
+    3
+   ]
+  ],
+  "q6": [
+   [
+    "Reanimación inicial con suero fisiológico al 0,9% 1000 a 1500 mL en la primera hora",
+    5
+   ],
+   [
+    "Insulina cristalina EV en infusión a 0,1 U/kg/h tras expandir volumen y confirmar potasio",
+    5
+   ],
+   [
+    "Meta de descenso gradual de glicemia de 50 a 70 mg/dL por hora",
+    3
+   ],
+   [
+    "Ceftriaxona 2 g EV al día empírica por foco urinario",
+    3
+   ],
+   [
+    "Suspender metformina y dapagliflozina",
+    2
+   ],
+   [
+    "Monitorización continua",
+    2
+   ]
+  ],
+  "q7": [
+   [
+    "Reconoce edema cerebral agudo por descenso osmolar excesivamente rápido",
+    4
+   ],
+   [
+    "Suspender o reducir insulina e iniciar suero glucosado al 10% para frenar la caída",
+    3
+   ],
+   [
+    "Administrar manitol al 20% o solución salina hipertónica al 3% y solicitar TAC de cerebro",
+    3
+   ]
+  ]
+ },
+ "modelo": {
+  "q1": "Eduardo presenta deshidratación grave con shock hipovolémico, síndrome hiperglicémico y síndrome confusional agudo. La principal sospecha diagnóstica es un estado hiperosmolar hiperglicémico gatillado por una infección urinaria. Otros diagnósticos diferenciales son cetoacidosis diabética, sepsis de foco urinario y un accidente cerebrovascular.",
+  "q2": "Solicito glicemia venosa, gases venosos, electrolitos plasmáticos, creatinina, BUN y cetonemia capilar para confirmar hiperosmolaridad y evaluar función renal. Además hemograma, PCR, sedimento de orina, urocultivo, hemocultivos y ECG para evaluar foco infeccioso y ritmo cardíaco. Manejo inicial inmediato: dos vías venosas periféricas de grueso calibre y reanimación agresiva con suero fisiológico al 0,9%.",
+  "q3": "Se confirma estado hiperosmolar hiperglicémico con glicemia de 820 mg/dL y osmolaridad plasmática efectiva calculada de 330 mOsm/kg (mayor a 320 mOsm/kg), sin acidosis metabólica y con cetonas negativas. El sodio corregido es de 154 mEq/L, evidenciando hipernatremia y déficit de agua libre. Presenta insuficiencia renal aguda prerrenal e infección urinaria como factor descompensante.",
+  "q4": "Estado hiperosmolar hiperglicémico. Infección del tracto urinario como factor gatillante. Shock hipovolémico e insuficiencia renal aguda prerrenal.",
+  "q6": "Instalar dos accesos venosos e iniciar suero fisiológico al 0,9% 1000 a 1500 mL durante la primera hora; continuar luego con suero salino al 0,45% a 250-500 mL/h al confirmar natremia corregida alta. Iniciar insulina cristalina en infusión continua a 0,1 U/kg/h únicamente tras expandir volumen y verificar potasio mayor a 3,3 mEq/L, con meta de descenso de 50 a 70 mg/dL por hora. Al alcanzar glicemia de 250 a 300 mg/dL, agregar suero glucosado al 5%. Indicar ceftriaxona 2 g EV al día por infección urinaria. Suspender metformina y dapagliflozina. Monitorización continua de signos vitales.",
+  "q7": "Presenta edema cerebral secundario a una disminución excesivamente rápida de la glicemia y de la osmolaridad plasmática efectiva. Conducta: suspender o reducir la infusión de insulina, administrar suero glucosado al 10% para frenar el gradiente osmótico, infundir manitol al 20% (0,5 a 1 g/kg) o solución salina al 3%, elevar la cabecera a 30 grados y solicitar TAC de cerebro urgente."
+ },
+ "pistas": {
+  "q1": "relaciona la deshidratación profunda y la disuria con el compromiso de conciencia.",
+  "q2": "prioriza los exámenes para calcular la osmolaridad efectiva y definir la volemia.",
+  "q3": "calcula la osmolaridad plasmática efectiva y corrige el sodio según la glicemia.",
+  "q4": "enumera el trastorno metabólico, la causa infecciosa gatillante y la repercusión hemodinámica.",
+  "q6": "la reposición de volumen siempre precede a la infusión de insulina.",
+  "q7": "un descenso glicémico demasiado brusco arrastra agua hacia el tejido cerebral."
+ },
+ "evento": {
+  "cuando": "A las 3 horas de tratamiento",
+  "titulo": "Cefalea intensa y deterioro de conciencia",
+  "etiqueta": "Glicemia y Glasgow",
+  "valor": "390 mg/dL · GCS 7",
+  "pregunta": "¿Qué complicación sospechas, cuál fue el mecanismo y qué conducta adoptas de inmediato?"
+ },
+ "errores": {
+  "reprueba": [
+   "Iniciar infusión o bolos de insulina antes de expandir la volemia con volumen."
+  ],
+  "mitad": [
+   [
+    "q6",
+    "Mantener los fármacos orales hipoglicemiantes durante el cuadro agudo."
+   ],
+   [
+    "q6",
+    "Plantear un descenso de glicemia mayor a 100 mg/dL por hora."
+   ]
+  ],
+  "extra": [
+   "Calcula con precisión la osmolaridad efectiva: 2 x Na + Glicemia / 18.",
+   "Aplica la fórmula de corrección de natremia por glicemia.",
+   "Indica agregar suero glucosado al 5% cuando la glicemia baja de 300 mg/dL."
+  ]
+ },
+ "frase": "Primero volumen, luego potasio y al final insulina: la prisa osmolar daña el cerebro.",
+ "fresco": [
+  "Osmolaridad efectiva sobre 320 mOsm/kg confirma el estado hiperosmolar.",
+  "Pasa suero antes de insulina: dar insulina sin hidratar agrava el shock.",
+  "Baja la glicemia lento: meta de 50 a 70 mg/dL por hora para proteger el cerebro."
+ ],
+ "repasos": [
+  {
+   "p": "¿Cuál es la fórmula de osmolaridad plasmática efectiva y su punto de corte?",
+   "r": "2 x Na (mEq/L) + Glicemia (mg/dL) / 18. El punto de corte diagnóstico es mayor a 320 mOsm/kg."
+  },
+  {
+   "p": "¿Por qué se debe hidratar vigorosamente antes de iniciar la insulina?",
+   "r": "Porque la insulina ingresa glucosa y agua al intracelular, reduciendo el volumen intravascular y causando colapso circulatorio."
+  },
+  {
+   "p": "¿Qué solución de hidratación se elige tras la primera hora si el sodio corregido es alto?",
+   "r": "Se utiliza solución salina al 0,45% a 250-500 mL/h para reponer el déficit de agua libre."
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "Consenso ADA/EASD: Manejo de crisis hiperglicémicas en adultos 2023"
+  },
+  {
+   "t": "Guía Clínica Minsal: Diabetes Mellitus Tipo 2 2017"
+  }
+ ],
+ "id": "ehh-001",
+ "imagen": "box",
+ "origen": "ia"
+}
