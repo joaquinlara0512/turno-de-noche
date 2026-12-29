@@ -213,5 +213,21 @@
    "t": "Guías ESC 2019 para el diagnóstico y tratamiento del embolismo pulmonar agudo"
   },
   "id": "g-2026-12-28"
+ },
+ {
+  "caso": "Hombre de 75 años. Presenta mareo severo, diaforesis y sopor desde hace 30 minutos. PA 72/40, FC 32, SatO₂ 95% a aire ambiental. El ECG muestra disociación aurículoventricular completa con QRS ancho a 32 lpm.",
+  "pregunta": "¿Cuál es el manejo inmediato de esta bradiarritmia inestable?",
+  "pauta": [
+   "Atropina 1 mg ev en bolo (repetir cada 3 a 5 minutos, máximo 3 mg)",
+   "Alistar e instalar marcapaso transcutáneo de inmediato si no responde a atropina",
+   "Iniciar infusión de adrenalina (2 a 10 mcg/min) o dopamina (5 a 20 mcg/kg/min) si persiste inestable",
+   "Derivar a unidad de cuidados intensivos y solicitar evaluación por cardiología para marcapaso transvenoso"
+  ],
+  "modelo": "Dar atropina 1 mg ev en bolo (máximo 3 mg). Si no responde, instalar marcapaso transcutáneo de inmediato. Como alternativa o puente, iniciar infusión de adrenalina a 2-10 mcg/min o dopamina. Gestionar marcapaso transvenoso definitivo.",
+  "fresco": "Bloqueo AV completo inestable: atropina 1 mg IV y alistar marcapaso transcutáneo.",
+  "fuente": {
+   "t": "Guía de Soporte Vital Cardiovascular Avanzado (ACLS), American Heart Association 2020"
+  },
+  "id": "g-2026-12-29"
  }
 ]

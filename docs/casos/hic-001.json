@@ -1,0 +1,291 @@
+{
+ "area": "Neurología",
+ "tema": "hic",
+ "titulo": "Hemorragia intracerebral espontánea",
+ "gancho": "Hugo, de 68 años, intentó abrocharse la camisa y descubrió que su brazo derecho ya no respondía a las órdenes.",
+ "estado": "somnoliento",
+ "paciente": {
+  "nombre": "Hugo",
+  "edad": 68,
+  "peso": 79
+ },
+ "consulta": "Inicio brusco hace 90 minutos de pérdida de fuerza en el lado derecho del cuerpo y dificultad para hablar.",
+ "antecedentes": "Hipertensión arterial e hipercolesterolemia. Usuario de acenocumarol por prótesis valvular mitral mecánica. Sin antecedentes de trauma.",
+ "vitales": [
+  [
+   "PA",
+   "205/115",
+   1
+  ],
+  [
+   "FC",
+   "92",
+   0
+  ],
+  [
+   "FR",
+   "19",
+   0
+  ],
+  [
+   "SatO₂",
+   "98%",
+   0
+  ],
+  [
+   "T°",
+   "36,5",
+   0
+  ],
+  [
+   "HGT",
+   "110",
+   0
+  ]
+ ],
+ "examen": "Somnoliento. Afasia global. Hemiparesia derecha faciobraquiocrural severa con fuerza 1/5. Reflexia Babinski derecho presente. NIHSS de 18 puntos.",
+ "diferenciales": [
+  {
+   "n": "Hemorragia intracerebral espontánea",
+   "pro": "inicio hiperagudo de déficit focal severo, emergencia hipertensiva y uso de anticoagulante oral.",
+   "contra": "requiere neuroimagen para diferenciarse de forma definitiva del infarto cerebral."
+  },
+  {
+   "n": "Accidente cerebrovascular isquémico agudo",
+   "pro": "déficit neurológico focal agudo en paciente con enfermedad cardiovascular.",
+   "contra": "la tomografía descartó isquemia y evidenció sangrado parenquimatoso."
+  },
+  {
+   "n": "Hematoma subdural agudo",
+   "pro": "déficit neurológico focal en paciente anticoagulado.",
+   "contra": "sin antecedente de traumatismo encefalocraneano y ubicación profunda de la lesión en tomografía."
+  },
+  {
+   "n": "Crisis epiléptica con parálisis de Todd",
+   "pro": "déficit focal agudo postictal.",
+   "contra": "sin antecedente de convulsión previa ni actividad motora anómala."
+  }
+ ],
+ "resultados": [
+  [
+   "TC de cerebro sin contraste",
+   "Hemorragia intraparenquimatosa en ganglios basales izquierdos de 42 cc, con efecto de masa y desviación de línea media de 5 mm",
+   1
+  ],
+  [
+   "INR",
+   "4,1",
+   1
+  ],
+  [
+   "TP",
+   "22%",
+   1
+  ],
+  [
+   "TTPA",
+   "34 s",
+   0
+  ],
+  [
+   "Hemograma",
+   "Hemoglobina 13,8 g/dL, Plaquetas 240.000/mm³",
+   0
+  ],
+  [
+   "Creatinina",
+   "0,9 mg/dL",
+   0
+  ],
+  [
+   "Electrolitos",
+   "Sodio 140 mEq/L, Potasio 4,1 mEq/L",
+   0
+  ],
+  [
+   "ECG",
+   "Ritmo sinusal, signos de hipertrofia ventricular izquierda",
+   0
+  ]
+ ],
+ "pauta": {
+  "q1": [
+   [
+    "Síndrome de hipertensión endocraneana y síndrome piramidal o déficit motor focal",
+    5
+   ],
+   [
+    "Hemorragia intracerebral espontánea como primera sospecha",
+    6
+   ],
+   [
+    "Al menos otros dos diferenciales, como ACV isquémico, hematoma subdural o parálisis de Todd",
+    5
+   ],
+   [
+    "Fundamenta con la historia y el examen físico",
+    4
+   ]
+  ],
+  "q2": [
+   [
+    "TC de cerebro sin contraste de urgencia",
+    4
+   ],
+   [
+    "Exámenes de laboratorio: INR, coagulación, hemograma, función renal y electrolitos",
+    4
+   ],
+   [
+    "Justifica para qué pide cada examen",
+    4
+   ],
+   [
+    "Manejo inicial: cabecera en 30 grados, vía venosa periférica y control hemodinámico",
+    3
+   ]
+  ],
+  "q3": [
+   [
+    "TC confirma hemorragia intraparenquimatosa izquierda de 42 cc con efecto de masa",
+    4
+   ],
+   [
+    "INR 4,1 alterado por anticoagulación supraterapéutica",
+    3
+   ],
+   [
+    "Resto de exámenes dentro de parámetros normales",
+    3
+   ]
+  ],
+  "q4": [
+   [
+    "Hemorragia intracerebral espontánea profunda izquierda",
+    4
+   ],
+   [
+    "Coagulopatía por uso de anticoagulante oral",
+    3
+   ],
+   [
+    "Hipertensión arterial descompensada",
+    3
+   ]
+  ],
+  "q6": [
+   [
+    "Labetalol EV en bolos para meta de PA sistólica entre 130 y 140 mmHg",
+    5
+   ],
+   [
+    "Reversión de anticoagulante con concentrado de complejo protrombínico 30 a 50 U/kg EV y vitamina K 10 mg EV lenta",
+    5
+   ],
+   [
+    "Evaluación urgente por neurocirugía",
+    4
+   ],
+   [
+    "Suspende anticoagulante oral",
+    2
+   ],
+   [
+    "Control de INR post reversión",
+    2
+   ],
+   [
+    "Monitorización continua",
+    2
+   ]
+  ],
+  "q7": [
+   [
+    "Reconoce deterioro neurológico agudo por herniación o expansión del hematoma",
+    3
+   ],
+   [
+    "Medidas de emergencia: hiperventilación transitoria y solución salina hipertónica o manitol EV",
+    3
+   ],
+   [
+    "Evaluación o derivación neuroquirúrgica inmediata para descompresión o evacuación",
+    4
+   ]
+  ]
+ },
+ "modelo": {
+  "q1": "Síndrome piramidal derecho de inicio súbito, afasia y compromiso de conciencia con hipertensión severa. Primera opción: hemorragia intracerebral espontánea. Diferenciales: ACV isquémico agudo, hematoma subdural y parálisis de Todd postictal.",
+  "q2": "TC de cerebro sin contraste urgente para confirmar sangrado. Laboratorio: INR, coagulación, hemograma, función renal y electrolitos. Mientras tanto: cabecera a 30 grados, vía venosa periférica y monitorización de signos vitales.",
+  "q3": "TC demuestra hematoma intraparenquimatoso izquierdo de 42 cc con efecto de masa. INR de 4,1 en rango supraterapéutico. Función renal y plaquetas normales.",
+  "q4": "Hemorragia intracerebral espontánea profunda izquierda con efecto de masa, coagulopatía por anticoagulación oral supraterapéutica e hipertensión arterial sistémica severa.",
+  "q6": "Labetalol 10 a 20 mg EV en bolos cada 10 minutos para lograr meta de PAS entre 130 y 140 mmHg. Reversión inmediata con concentrado de complejo protrombínico 30 a 50 U/kg EV más vitamina K 10 mg EV lenta en 20 minutos. Interconsulta neuroquirúrgica urgente. Suspender anticoagulante oral y solicitar INR de control a la hora. Monitorización continua.",
+  "q7": "Deterioro por herniación uncal o expansión del hematoma. Medidas anti-edema de urgencia con suero hipertónico al 3% o manitol EV, e intervención neuroquirúrgica de emergencia para descompresión o evacuación del hematoma."
+ },
+ "pistas": {
+  "q1": "el inicio brusco con presión muy alta y anticoagulación apunta a sangrado.",
+  "q2": "necesitas descartar isquemia antes de cualquier terapia y medir coagulación.",
+  "q3": "mira la magnitud de la masa intraparenquimatosa y el valor del INR.",
+  "q4": "enumera el sitio del hematoma y el estado de la anticoagulación.",
+  "q6": "aplica los tres pilares: meta de PA, reversión rápida y llamada al cirujano.",
+  "q7": "ante anisocoria y caída del Glasgow, actúa contra la hipertensión endocraneana."
+ },
+ "evento": {
+  "cuando": "A los 60 minutos de su ingreso",
+  "titulo": "Deterioro súbito y anisocoria",
+  "etiqueta": "Glasgow y pupilas",
+  "valor": "GCS 6 · Anisocoria",
+  "pregunta": "¿Cuál es la complicación aguda y qué medidas de emergencia indicas?"
+ },
+ "errores": {
+  "reprueba": [
+   "Retrasar la reversión de la anticoagulación o el manejo invasivo de la presión arterial mientras se espera la evaluación neuroquirúrgica."
+  ],
+  "mitad": [
+   [
+    "q6",
+    "Usar nitroprusiato de sodio como primera línea para bajar la PA sin monitorear PIC."
+   ],
+   [
+    "q6",
+    "Administrar plasma fresco congelado en vez de concentrado de complejo protrombínico teniendo este último disponible."
+   ]
+  ],
+  "extra": [
+   "Menciona el cálculo del ICH Score para estimar la mortalidad a 30 días.",
+   "Explica el riesgo de resangrado si no se logra la meta de PAS entre 130 y 140 mmHg en las primeras horas.",
+   "Señala que el reinicio de la anticoagulación depende de la indicación valvular y debe diferirse al menos 2 a 4 semanas."
+  ]
+ },
+ "frase": "En hematoma intracerebral: PA bajo 140, revertir anticoagulante sin demora y llamar a neurocirugía.",
+ "fresco": [
+  "Meta de PAS en HIC: 130 a 140 mmHg sostenida si la PAS inicial es entre 150 y 220.",
+  "Reversión de VKA en HIC: Complejo protrombínico (25-50 U/kg) más Vitamina K 10 mg EV.",
+  "Criterio quirúrgico: Hematoma cerebeloso > 3 cm o lobar con deterioro neurológico."
+ ],
+ "repasos": [
+  {
+   "p": "¿Cuál es la meta de presión arterial sistólica en una hemorragia intracerebral aguda?",
+   "r": "Entre 130 y 140 mmHg para reducir el riesgo de expansión del hematoma."
+  },
+  {
+   "p": "¿Por qué se prefiere el concentrado de complejo protrombínico sobre el plasma fresco congelado?",
+   "r": "Porque revierte el INR en minutos con menor volumen y menor riesgo de sobrecarga."
+  },
+  {
+   "p": "¿Qué examen de imagen confirma la hemorragia intraparenquimatosa en urgencias?",
+   "r": "La TC de cerebro sin contraste, por su alta sensibilidad para sangre fresca."
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "Guía AHA/ASA para el Manejo de la Hemorragia Intracerebral Espontánea 2022"
+  },
+  {
+   "t": "Guía Clínica MINSAL de Accidente Cerebrovascular Vascular Isquémico y Hemorrágico 2013"
+  }
+ ],
+ "id": "hic-001",
+ "imagen": "box",
+ "origen": "ia"
+}
