@@ -229,5 +229,21 @@
    "t": "Guía de Soporte Vital Cardiovascular Avanzado (ACLS), American Heart Association 2020"
   },
   "id": "g-2026-12-29"
+ },
+ {
+  "caso": "Mujer de 28 años, sin antecedentes. Consulta por inicio brusco de palpitaciones taquicárdicas y opresión torácica leve hace 40 minutos. PA 115/75, FC 195 regular, FR 18, SatO₂ 99%. ECG de 12 derivaciones muestra taquicardia de complejos QRS estrechos (<120 ms), rítmica, sin ondas P visibles.",
+  "pregunta": "¿Cuáles son las medidas secuenciales de primera línea para revertirla?",
+  "pauta": [
+   "Maniobra vagal (idealmente Valsalva modificada con elevación de piernas)",
+   "Adenosina 6 mg intravenosa en bolo rápido por vía venosa proximal más flush de suero salino",
+   "Segunda dosis de adenosina 12 mg intravenosa en bolo rápido si no revierte en 1 a 2 minutos",
+   "Monitorización continua y registro de electrocardiograma durante la administración"
+  ],
+  "modelo": "Como está hemodinámicamente estable, inicio con maniobras vagales usando la técnica de Valsalva modificada. Si fracasa, administro adenosina 6 mg en bolo intravenoso rápido por una vía antecubital, seguido inmediatamente de 20 mL de suero salino. Si persiste a los dos minutos, indico un segundo bolo de 12 mg de adenosina, manteniendo el registro electrocardiográfico continuo.",
+  "fresco": "TPSV estable: Valsalva modificada primero, luego adenosina 6 y 12 mg en bolo rápido.",
+  "fuente": {
+   "t": "Guía ESC para el manejo de pacientes con taquicardia supraventricular 2019"
+  },
+  "id": "g-2026-12-30"
  }
 ]

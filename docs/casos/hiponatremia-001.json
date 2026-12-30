@@ -1,0 +1,301 @@
+{
+ "area": "Nefrología",
+ "tema": "hiponatremia",
+ "titulo": "Hiponatremia hipotónica por tiazidas",
+ "gancho": "Felipe, 71 años, no recuerda el año ni el mes y su hija cuenta que camina tambaleante desde hace dos días.",
+ "estado": "desorientado",
+ "paciente": {
+  "nombre": "Felipe",
+  "edad": 71,
+  "peso": 65
+ },
+ "consulta": "Desorientación temporoespacial, bradipsiquia, debilidad generalizada, náuseas y caídas reiteradas al caminar durante las últimas 48 horas.",
+ "antecedentes": "Hipertensión arterial diagnosticada hace 2 semanas, en tratamiento con enalapril 10 mg al día e hidroclorotiazida 25 mg al día. Artrosis de rodilla en uso ocasional de paracetamol. No fuma ni bebe alcohol.",
+ "vitales": [
+  [
+   "PA",
+   "126/78",
+   0
+  ],
+  [
+   "FC",
+   "72",
+   0
+  ],
+  [
+   "FR",
+   "16",
+   0
+  ],
+  [
+   "SatO₂",
+   "97%",
+   0
+  ],
+  [
+   "T°",
+   "36,5",
+   0
+  ],
+  [
+   "HGT",
+   "104",
+   0
+  ]
+ ],
+ "examen": "Vigil, desorientado en tiempo, parcialmente en espacio. Bradipsíquico, responde con lentitud. Euvolemia clínica: mucosas hidratadas, axilas húmedas, yugulares planas a 30°, sin ortostatismo ni edema de extremidades. Examen cardiopulmonar y abdominal normal. Sin focalidad neurológica motora ni sensitiva; marcha inestable y atáxica.",
+ "diferenciales": [
+  {
+   "n": "Hiponatremia hipotónica por tiazidas",
+   "pro": "inicio reciente de hidroclorotiazida, adulto mayor, síntomas neurológicos progresivos y euvolemia clínica.",
+   "contra": "requiere medir osmolalidad y electrolitos urinarios para diferenciarla formalmente de SIADH."
+  },
+  {
+   "n": "Síndrome de secreción inapropiada de hormona antidiurética (SIADH)",
+   "pro": "euvolemia clínica, hiponatremia severa y alteración neurológica.",
+   "contra": "el uso reciente de diurético tiazídico es una causa externa directa y más frecuente."
+  },
+  {
+   "n": "Accidente cerebrovascular isquémico",
+   "pro": "adulto mayor hipertenso con alteración del estado mental y marcha atáxica.",
+   "contra": "síntomas fluctuantes y difusos, sin déficit motor o sensitivo focal ni asimetría."
+  },
+  {
+   "n": "Insuficiencia suprarrenal primaria o secundaria",
+   "pro": "astenia, náuseas, hiponatremia e inicio subagudo.",
+   "contra": "presión arterial normal, sin ortostatismo, hipoglicemia ni hiperpigmentación cutánea."
+  },
+  {
+   "n": "Hipotiroidismo severo",
+   "pro": "bradipsiquia, letargia y marcha torpe en adulto mayor.",
+   "contra": "instauración rápida en dos semanas tras iniciar fármaco; sin bocio, hipotermia ni macroglosia."
+  }
+ ],
+ "resultados": [
+  [
+   "Sodio plasmático",
+   "114 mEq/L",
+   1
+  ],
+  [
+   "Potasio plasmático",
+   "3,2 mEq/L",
+   1
+  ],
+  [
+   "Cloro plasmático",
+   "81 mEq/L",
+   1
+  ],
+  [
+   "Osmolalidad plasmática",
+   "242 mOsm/kg",
+   1
+  ],
+  [
+   "Osmolalidad urinaria",
+   "410 mOsm/kg",
+   1
+  ],
+  [
+   "Sodio urinario",
+   "52 mEq/L",
+   1
+  ],
+  [
+   "BUN",
+   "12 mg/dL",
+   0
+  ],
+  [
+   "Creatinina",
+   "0,82 mg/dL",
+   0
+  ],
+  [
+   "TSH",
+   "2,3 uUI/mL",
+   0
+  ]
+ ],
+ "pauta": {
+  "q1": [
+   [
+    "Síndrome confusional agudo o encefalopatía metabólica y trastorno hidroelectrolítico",
+    6
+   ],
+   [
+    "Hiponatremia hipotónica grave sintomática secundaria a tiazidas como primera sospecha",
+    5
+   ],
+   [
+    "Al menos otros dos diferenciales, como SIADH, accidente cerebrovascular o insuficiencia suprarrenal",
+    5
+   ],
+   [
+    "Fundamenta con la historia y el examen físico",
+    4
+   ]
+  ],
+  "q2": [
+   [
+    "Electrolitos plasmáticos, osmolalidad plasmática, función renal y glicemia",
+    3
+   ],
+   [
+    "Osmolalidad urinaria y sodio urinario en muestra aislada",
+    3
+   ],
+   [
+    "TSH y cortisol matinal para descartar endocrinopatías",
+    3
+   ],
+   [
+    "Justifica para qué pide cada examen",
+    3
+   ],
+   [
+    "Manejo inicial: suspensión inmediata de hidroclorotiazida y restricción de agua libre",
+    3
+   ]
+  ],
+  "q3": [
+   [
+    "Hiponatremia hipotónica grave",
+    4
+   ],
+   [
+    "Orina inapropiadamente concentrada con sodio urinario elevado por efecto tiazídico",
+    3
+   ],
+   [
+    "Función renal conservada, hipokalemia leve y eje tiroideo normal",
+    3
+   ]
+  ],
+  "q4": [
+   [
+    "Hiponatremia hipotónica grave sintomática inducida por tiazidas",
+    4
+   ],
+   [
+    "Encefalopatía hiponatrémica",
+    3
+   ],
+   [
+    "Hipokalemia leve",
+    3
+   ]
+  ],
+  "q6": [
+   [
+    "Solución salina hipertónica al 3% en bolo de 100 a 150 mL EV en 10 a 20 minutos, repetible hasta aliviar síntomas graves",
+    5
+   ],
+   [
+    "Límite de corrección estricto: máximo 8 mEq/L en 24 horas para evitar mielinólisis osmótica",
+    5
+   ],
+   [
+    "Suspende hidroclorotiazida de forma definitiva",
+    4
+   ],
+   [
+    "Control de sodio plasmático cada 2 a 4 horas durante la fase activa",
+    4
+   ],
+   [
+    "Monitorización continua",
+    2
+   ]
+  ],
+  "q7": [
+   [
+    "Reconoce sobrecorrección rápida con riesgo inminente de mielinólisis pontina",
+    4
+   ],
+   [
+    "Suspende aportes de sodio y administra agua libre con solución glucosada al 5% EV",
+    3
+   ],
+   [
+    "Indica desmopresina EV o subcutánea para frenar la acuaresis y reinvertir el ascenso",
+    3
+   ]
+  ]
+ },
+ "modelo": {
+  "q1": "Paciente con síndrome confusional agudo secundario a un trastorno hidroelectrolítico. La primera sospecha es hiponatremia hipotónica grave sintomática por tiazidas, dado el inicio reciente de hidroclorotiazida. Otros diferenciales son SIADH, accidente cerebrovascular, insuficiencia suprarrenal e hipotiroidismo descompensado.",
+  "q2": "Pido electrolitos plasmáticos, glicemia, BUN y creatinina para confirmar hiponatremia y calcular osmolalidad. Osmolalidad y sodio urinario para clasificar el mecanismo y la respuesta renal. TSH y cortisol para descartar hipotiroidismo e hiposuprarrenalismo. Manejo inicial: suspender de inmediato la hidroclorotiazida y restringir el aporte de agua libre mientras llegan los resultados.",
+  "q3": "Hiponatremia hipotónica o hipoosmolar grave (114 mEq/L y 242 mOsm/kg). Orina inapropiadamente concentrada (osmolalidad urinaria 410 mOsm/kg) con sodio urinario alto (52 mEq/L), compatible con diurético tiazídico activo. Hipokalemia leve asociada. Función renal y tiroides normales.",
+  "q4": "Hiponatremia hipotónica grave sintomática secundaria a uso de hidroclorotiazida. Encefalopatía hiponatrémica. Hipokalemia leve inducida por diurético.",
+  "q6": "Indico bolo de solución salina hipertónica (NaCl 3%) de 100 a 150 mL EV a pasar en 20 minutos, con meta de subir 4 a 6 mEq/L para controlar los síntomas neurológicos agudos. Límite de corrección absoluto de 8 mEq/L en 24 horas para prevenir el síndrome de desmielinización osmótica. Suspendo hidroclorotiazida. Controlo natremia cada 2 a 4 horas. Monitorización continua.",
+  "q7": "Ocurrió una sobrecorrección rápida: subió 11 mEq/L en 10 horas, lo que genera alto riesgo de mielinólisis pontina. Conducta inmediata: detener todo aporte de sodio, infundir solución glucosada al 5% EV o aportar agua libre por sonda/vía oral, y administrar desmopresina (DDAVP) 1 a 2 mcg EV para frenar la pérdida urinaria de agua y reubicar la natremia bajo el límite seguro."
+ },
+ "pistas": {
+  "q1": "revisa qué antihipertensivo nuevo inició hace un par de semanas.",
+  "q2": "necesitas confirmar si la orina está diluida o concentrada.",
+  "q3": "compara la osmolalidad urinaria con la plasmática.",
+  "q4": "nombra la alteración electrolítica, su gravedad y el fármaco culpable.",
+  "q6": "el objetivo de urgencia es sacar al encéfalo del riesgo, sin sobrepasar el techo diario.",
+  "q7": "el sodio subió más de 8 puntos en menos de medio día."
+ },
+ "evento": {
+  "cuando": "A las 10 horas de iniciado el tratamiento",
+  "titulo": "Sodio sube más rápido de lo esperado",
+  "etiqueta": "Sodio plasmático de control",
+  "valor": "125 mEq/L",
+  "pregunta": "¿Qué complicación temes por esta velocidad de corrección y cuál es tu conducta inmediata?"
+ },
+ "errores": {
+  "reprueba": [
+   "Corregir el sodio con una velocidad mayor a 8 mEq/L en 24 horas sin frenar la sobrecorrección rápida, arriesgando mielinólisis osmótica irreversible."
+  ],
+  "mitad": [
+   [
+    "q6",
+    "Indicar suero fisiológico al 0,9% como terapia de primera línea en hiponatremia grave con síntomas neurológicos."
+   ],
+   [
+    "q6",
+    "Mantener la hidroclorotiazida o no fijar límite numérico diario de corrección."
+   ]
+  ],
+  "extra": [
+   "Identifica que los diuréticos tiazídicos alteran la dilución urinaria en el túbulo contorneado distal respetando la médula renal concentradora.",
+   "Menciona factores de alto riesgo de desmielinización osmótica: natremia basal menor a 105 mEq/L, hipokalemia coexistente y desnutrición.",
+   "Calcula la meta de ascenso agudo de seguridad (4 a 6 mEq/L en las primeras horas para revertir la encefalopatía)."
+  ]
+ },
+ "frase": "En hiponatremia grave, la meta rápida es frenar el edema cerebral; la lentitud en 24 horas evita desmielinizarlo.",
+ "fresco": [
+  "Límite seguro de corrección: máximo 8 mEq/L en 24 horas; 4 a 6 mEq/L bastan para aliviar.",
+  "Osmolalidad urinaria > 100 mOsm/kg confirma incapacidad patológica para diluir la orina.",
+  "Ante sobrecorrección rápida: detén aportes de sodio, da dextrosa al 5% y desmopresina."
+ ],
+ "repasos": [
+  {
+   "p": "¿Por qué las tiazidas producen hiponatremia con más frecuencia que los diuréticos de asa?",
+   "r": "Porque bloquean el cotransportador NaCl en el túbulo distal sin alterar el gradiente medular, permitiendo que la ADH siga concentrando la orina."
+  },
+  {
+   "p": "¿Cuál es el límite máximo de corrección de la natremia en 24 horas en un paciente sin factores de riesgo adicionales?",
+   "r": "El límite máximo recomendado por guías actuales es de 8 mEq/L en 24 horas (algunos consensos aceptan hasta 10 mEq/L)."
+  },
+  {
+   "p": "¿Qué clínica caracteriza al síndrome de desmielinización osmótica y cuándo suele presentarse?",
+   "r": "Suele manifestarse 2 a 6 días después de la corrección rápida con disartria, disfagia, tetraparesia espástica y compromiso de conciencia."
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "Clinical practice guideline on diagnosis and treatment of hyponatraemia (European Society of Endocrinology / ERA-EDTA, 2014)"
+  },
+  {
+   "t": "Expert Panel Recommendations on Hyponatremia (American Journal of Medicine, 2013)"
+  }
+ ],
+ "id": "hiponatremia-001",
+ "imagen": "box",
+ "origen": "ia"
+}
