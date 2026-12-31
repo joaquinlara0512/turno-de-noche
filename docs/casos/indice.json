@@ -146,6 +146,13 @@
    "area": "Nefrología",
    "tema": "hiponatremia",
    "gancho": "Felipe, 71 años, no recuerda el año ni el mes y su hija cuenta que camina tambaleante desde hace dos días."
+  },
+  {
+   "fecha": "2027-01-14",
+   "id": "neutropenia-febril-001",
+   "area": "Hemato-oncología",
+   "tema": "neutropenia-febril",
+   "gancho": "Javier terminó su quimioterapia hace nueve días y cree que solo tiene un resfrío. El termómetro marca 38,9."
   }
  ]
 }

@@ -245,5 +245,21 @@
    "t": "Guía ESC para el manejo de pacientes con taquicardia supraventricular 2019"
   },
   "id": "g-2026-12-30"
+ },
+ {
+  "caso": "Hombre de 53 años con daño hepático crónico. Ingresa por hematemesis abundante y melena de 40 minutos de evolución. Al examen está sudoroso, pálido y con frialdad distal. PA 82/48, FC 124, FR 22, SatO₂ 96% con aire ambiental.",
+  "pregunta": "¿Cuáles son tus cuatro medidas médicas iniciales antes de la endoscopía?",
+  "pauta": [
+   "Dos vías periféricas gruesas (14G o 16G) y reanimación con cristaloides para PAM mayor o igual a 65 mmHg",
+   "Vasoactivo precoz: terlipresina 2 mg EV en bolo (u octreótido 50 mcg EV en bolo)",
+   "Profilaxis antibiótica: ceftriaxona 1 g EV al día",
+   "Estrategia transfusional restrictiva con meta de hemoglobina entre 7 y 8 g/dL"
+  ],
+  "modelo": "Instalo dos vías venosas periféricas gruesas y reanimo con cristaloides buscando una PAM mayor o igual a 65 mmHg sin sobrecargar. Inicio precozmente terlipresina 2 mg EV en bolo y ceftriaxona 1 g EV profiláctica. Mantengo una estrategia transfusional restrictiva de glóbulos rojos con meta de hemoglobina entre 7 y 8 g/dL. Coordino la endoscopía digestiva alta precoz antes de 12 horas.",
+  "fresco": "HDA variceal: cristaloides con cautela, terlipresina precoz y ceftriaxona 1 g EV.",
+  "fuente": {
+   "t": "Consenso Baveno VII sobre hipertensión portal, 2022"
+  },
+  "id": "g-2026-12-31"
  }
 ]

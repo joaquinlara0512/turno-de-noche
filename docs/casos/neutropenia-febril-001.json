@@ -1,0 +1,297 @@
+{
+ "area": "Hemato-oncología",
+ "tema": "neutropenia-febril",
+ "titulo": "Neutropenia febril",
+ "gancho": "Javier terminó su quimioterapia hace nueve días y cree que solo tiene un resfrío. El termómetro marca 38,9.",
+ "estado": "febril y decaído",
+ "paciente": {
+  "nombre": "Javier",
+  "edad": 63,
+  "peso": 74
+ },
+ "consulta": "Fiebre cuantificada hasta 38,9 °C hace 4 horas, precedida de calofríos intensos, debilidad muscular marcada y cefalea. Sin tos, dolor abdominal ni molestias al orinar.",
+ "antecedentes": "Linfoma no Hodgkin difuso de células B grandes en quimioterapia con esquema R-CHOP, último ciclo hace 9 días. Portador de reservorio venoso central subcutáneo en subclavia derecha. Sin otras comorbilidades ni alergias.",
+ "vitales": [
+  [
+   "PA",
+   "104/64",
+   0
+  ],
+  [
+   "FC",
+   "116",
+   1
+  ],
+  [
+   "FR",
+   "22",
+   1
+  ],
+  [
+   "SatO₂",
+   "96%",
+   0
+  ],
+  [
+   "T°",
+   "38,9",
+   1
+  ],
+  [
+   "HGT",
+   "112",
+   0
+  ]
+ ],
+ "examen": "Vigil, orientado, francamente decaído y con escalofríos. Piel tibia, mucosas secas. Cuello sin adenopatías. Bolsillo y trayecto del reservorio sin eritema, aumento de volumen ni dolor a la palpación. Ruidos cardíacos taquicárdicos, sin soplos. Pulmones con murmullo vesicular presente, sin ruidos agregados. Abdomen blando, depresible, indoloro y sin visceromegalias. Extremidades con llene capilar de 2 segundos. Inspección perianal sin lesiones ni dolor.",
+ "diferenciales": [
+  {
+   "n": "Neutropenia febril",
+   "pro": "fiebre alta y calofríos en período de nadir postquimioterapia citotóxica.",
+   "contra": "requiere confirmación por laboratorio de neutrófilos menores a 500 por microlitro."
+  },
+  {
+   "n": "Bacteriemia asociada a catéter venoso central",
+   "pro": "portador de reservorio subcutáneo de quimioterapia y fiebre de inicio agudo.",
+   "contra": "sitio de inserción y bolsillo del reservorio sin eritema ni secreción evidente."
+  },
+  {
+   "n": "Infección respiratoria aguda",
+   "pro": "taquipnea y taquicardia.",
+   "contra": "ausencia de tos, expectoración o signología auscultatoria pulmonar."
+  },
+  {
+   "n": "Fiebre tumoral",
+   "pro": "neoplasia hematológica activa.",
+   "contra": "comienzo brusco con calofríos intensos y taquipnea obliga a priorizar causa bacteriana."
+  }
+ ],
+ "resultados": [
+  [
+   "Leucocitos",
+   "620",
+   1
+  ],
+  [
+   "Recuento absoluto de neutrófilos",
+   "180",
+   1
+  ],
+  [
+   "Hemoglobina",
+   "9,4",
+   1
+  ],
+  [
+   "Plaquetas",
+   "68.000",
+   1
+  ],
+  [
+   "Creatinina",
+   "1,3",
+   1
+  ],
+  [
+   "BUN",
+   "28",
+   1
+  ],
+  [
+   "Lactato venoso",
+   "1,7",
+   0
+  ],
+  [
+   "PCR",
+   "114",
+   1
+  ],
+  [
+   "Orina completa",
+   "Normal, sin piuria ni bacteriuria",
+   0
+  ],
+  [
+   "Radiografía de tórax",
+   "Sin consolidaciones ni infiltrados focales",
+   0
+  ]
+ ],
+ "pauta": {
+  "q1": [
+   [
+    "Síndrome febril agudo en paciente inmunocomprometido",
+    6
+   ],
+   [
+    "Neutropenia febril como primera sospecha diagnóstica",
+    5
+   ],
+   [
+    "Al menos otros dos diferenciales, como bacteriemia asociada a catéter venoso central, foco respiratorio incipiente o fiebre tumoral",
+    5
+   ],
+   [
+    "Fundamenta con la historia y el examen físico",
+    4
+   ]
+  ],
+  "q2": [
+   [
+    "Hemograma con recuento absoluto de neutrófilos y frotis sanguíneo",
+    3
+   ],
+   [
+    "Dos pares de hemocultivos periféricos y de catéter venoso, urocultivo y radiografía de tórax",
+    3
+   ],
+   [
+    "Perfil bioquímico con función renal, electrolitos y lactato venoso",
+    3
+   ],
+   [
+    "Justifica para qué pide cada examen",
+    3
+   ],
+   [
+    "Manejo inicial: toma inmediata de cultivos y preparar antibiótico empírico para pasar antes de 60 minutos",
+    3
+   ]
+  ],
+  "q3": [
+   [
+    "Neutropenia profunda con recuento menor a 500 células por microlitro",
+    4
+   ],
+   [
+    "Pancitopenia con anemia y trombocitopenia concomitantes",
+    3
+   ],
+   [
+    "Elevación de parámetros inflamatorios y deshidratación prerrenal",
+    3
+   ]
+  ],
+  "q4": [
+   [
+    "Neutropenia febril de alto riesgo (MASCC menor a 21)",
+    6
+   ],
+   [
+    "Pancitopenia secundaria a quimioterapia",
+    4
+   ]
+  ],
+  "q6": [
+   [
+    "Cefepime 2 g cada 8 horas EV o piperacilina/tazobactam 4,5 g cada 6 horas EV dentro de los primeros 60 minutos",
+    7
+   ],
+   [
+    "Toma de hemocultivos antes del antibiótico sin demorar su infusión",
+    4
+   ],
+   [
+    "Hidratación con suero fisiológico al 0,9% 1000 a 1500 mL EV iniciales",
+    4
+   ],
+   [
+    "Paracetamol 1 g EV o VO si temperatura sobre 38,5 °C o dolor",
+    3
+   ],
+   [
+    "Monitorización continua",
+    2
+   ]
+  ],
+  "q7": [
+   [
+    "Sospecha shock séptico o infección asociada al catéter venoso central",
+    4
+   ],
+   [
+    "Reanimación con bolo de cristaloides a 30 mL por kilo y toma de nuevos cultivos",
+    3
+   ],
+   [
+    "Ampliar cobertura antibiótica con vancomicina 15 a 20 mg por kilo cada 12 horas EV",
+    3
+   ]
+  ]
+ },
+ "modelo": {
+  "q1": "Síndrome febril agudo en paciente con inmunocompromiso por quimioterapia. La sospecha principal es neutropenia febril en el nadir. Diferenciales: bacteriemia asociada a catéter venoso central, foco infeccioso respiratorio incipiente o fiebre tumoral.",
+  "q2": "Hemograma con recuento diferencial absoluto y frotis, dos pares de hemocultivos (uno periférico y uno transcatéter), urocultivo, función renal, electrolitos, lactato y radiografía de tórax. Justificación: confirmar neutropenia, evaluar repercusión orgánica y buscar foco infeccioso. Manejo inicial: toma urgente de cultivos y preparar antimicrobiano empírico antipseudomónico para infundir antes de 60 minutos.",
+  "q3": "Neutropenia grave y profunda con 180 neutrófilos por microlitro, en el contexto de una pancitopenia por quimioterapia (asociada a anemia y plaquetopenia). Marcada respuesta inflamatoria sistémica con PCR elevada. Azotemia prerrenal por deshidratación clínica. Radiografía de tórax y sedimento urinario sin focos evidentes.",
+  "q4": "Neutropenia febril de alto riesgo (puntaje MASCC 19 puntos, por tener 63 años, síntomas moderados y deshidratación que requiere hidratación parenteral). Pancitopenia secundaria a quimioterapia citotóxica.",
+  "q6": "Tomar hemocultivos periféricos y de catéter sin retrasar la infusión antibiótica. Iniciar en menos de 60 minutos cefepime 2 g EV cada 8 horas (o piperacilina/tazobactam 4,5 g EV cada 6 horas). Hidratación con suero fisiológico al 0,9% 1000 mL EV a pasar en 2 horas para corregir deshidratación. Paracetamol 1 g EV en caso de fiebre sobre 38,5 °C o cefalea. Monitorización continua de signos vitales. No indicar vancomicina de entrada por estabilidad hemodinámica y ausencia de signos cutáneos en el catéter.",
+  "q7": "El paciente presenta un shock séptico, probablemente por bacteriemia asociada al catéter venoso. La conducta inmediata es iniciar reanimación hemodinámica con bolo de cristaloides a 30 mL por kilo EV, tomar nuevos hemocultivos y ampliar de inmediato el esquema antimicrobiano adicionando vancomicina 15 a 20 mg por kilo cada 12 horas EV."
+ },
+ "pistas": {
+  "q1": "calcula cuántos días pasaron desde el último ciclo de quimioterapia.",
+  "q2": "los cultivos son prioritarios, pero ningún examen debe retrasar la primera dosis.",
+  "q3": "mira el recuento de las tres series hematológicas en el hemograma.",
+  "q4": "aplica el puntaje MASCC considerando la edad y la necesidad de hidratación.",
+  "q6": "la monoterapia antipseudomónica EV antes de una hora es el pilar terapéutico.",
+  "q7": "ante hipotensión persistente y sospecha de catéter, ajusta la cobertura para grampositivos."
+ },
+ "evento": {
+  "cuando": "A las 36 horas de ingreso hospitalario",
+  "titulo": "Hipotensión y calofríos intensos",
+  "etiqueta": "PA y T°",
+  "valor": "82/48 · 39,4 °C",
+  "pregunta": "¿Qué complicación presenta y cuál es tu manejo inmediato?"
+ },
+ "errores": {
+  "reprueba": [
+   "Retrasar el inicio del antibiótico antipseudomónico más de 60 minutos desde la primera atención médica."
+  ],
+  "mitad": [
+   [
+    "q6",
+    "Indicar vancomicina de inicio sin criterios clínicos de indicación (inestabilidad, sospecha de catéter o mucositis grave)."
+   ],
+   [
+    "q6",
+    "Dar manejo ambulatorio o antibióticos orales en un paciente con MASCC menor a 21."
+   ]
+  ],
+  "extra": [
+   "Calcula con exactitud el puntaje MASCC (19 puntos) e interpreta que menos de 21 define alto riesgo.",
+   "Menciona las indicaciones formales de agregar vancomicina de entrada: inestabilidad hemodinámica, sospecha de infección de catéter, mucositis grave o colonización por SAMR.",
+   "Describe la conducta frente a fiebre persistente al cuarto a séptimo día de tratamiento empírico con búsqueda de infección fúngica invasora."
+  ]
+ },
+ "frase": "En neutropenia febril el antibiótico antipseudomónico debe entrar antes de 60 minutos.",
+ "fresco": [
+  "Puntaje MASCC bajo 21 puntos define alto riesgo y exige hospitalización inmediata.",
+  "Vancomicina inicial solo si hay shock, catéter infectado, mucositis grave o SAMR.",
+  "La primera dosis del antibiótico debe infundirse en la primera hora de consulta."
+ ],
+ "repasos": [
+  {
+   "p": "¿Cuál es el plazo límite para administrar el antibiótico en neutropenia febril?",
+   "r": "Menos de 60 minutos desde el primer contacto médico o detección de fiebre."
+  },
+  {
+   "p": "¿Qué puntaje de la escala MASCC clasifica al paciente como de alto riesgo?",
+   "r": "Un puntaje menor a 21 puntos."
+  },
+  {
+   "p": "¿Cuáles son las indicaciones de asociar vancomicina en neutropenia febril?",
+   "r": "Inestabilidad hemodinámica, sospecha clínica de infección de catéter, mucositis severa o colonización conocida por SAMR."
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "Guía IDSA/ASCO de manejo de neutropenia febril en pacientes con cáncer, 2018"
+  },
+  {
+   "t": "Consenso Chileno de Neutropenia Febril en Adultos, Sociedad Chilena de Infectología 2020"
+  }
+ ],
+ "id": "neutropenia-febril-001",
+ "imagen": "box",
+ "origen": "ia"
+}
