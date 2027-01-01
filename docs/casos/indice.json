@@ -153,6 +153,13 @@
    "area": "Hemato-oncología",
    "tema": "neutropenia-febril",
    "gancho": "Javier terminó su quimioterapia hace nueve días y cree que solo tiene un resfrío. El termómetro marca 38,9."
+  },
+  {
+   "fecha": "2027-01-15",
+   "id": "iamcest-001",
+   "area": "Cardiología",
+   "tema": "iamcest",
+   "gancho": "Gabriel pensó que el pecho le ardía por el café cargado, pero la disnea fría no lo dejó ni terminar el turno."
   }
  ]
 }

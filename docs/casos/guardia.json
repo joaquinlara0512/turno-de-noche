@@ -261,5 +261,21 @@
    "t": "Consenso Baveno VII sobre hipertensión portal, 2022"
   },
   "id": "g-2026-12-31"
+ },
+ {
+  "caso": "Hombre de 26 años, traído por amigos desde una fiesta. Ingresa en coma y sin respuesta a estímulos verbales o dolorosos. Examen: pupilas puntiformes simétricas, cianosis peribucal, FR 5 por minuto. PA 96/58, FC 54, SatO₂ 76% ambiental, HGT 108 mg/dL.",
+  "pregunta": "¿Cuál es tu conducta inmediata y qué fármaco indicas con dosis y vía?",
+  "pauta": [
+   "Apoyo ventilatorio inmediato con bolsa-mascarilla y oxígeno a alto flujo",
+   "Naloxona 0,4 mg endovenoso (o intramuscular si no hay acceso)",
+   "Titular y repetir dosis cada 2 a 3 minutos hasta recuperar ventilación adecuada",
+   "Monitorizar de forma continua por riesgo de renarcotización"
+  ],
+  "modelo": "Iniciar ventilación asistida con bolsa-mascarilla y reservorio a 15 L/min de oxígeno. Administrar naloxona 0,4 mg EV (o IM si no hay acceso), repitiendo cada 2 a 3 minutos hasta lograr una FR mayor a 10 por minuto y SatO₂ sobre 92%, titulando para no provocar abstinencia aguda. Dejar en observación por vida media corta del antagonista.",
+  "fresco": "Opioides y paro respiratorio: ventila con ambú y titula naloxona 0,4 mg EV.",
+  "fuente": {
+   "t": "AHA Guidelines for CPR and Emergency Cardiovascular Care, 2020"
+  },
+  "id": "g-2027-01-01"
  }
 ]

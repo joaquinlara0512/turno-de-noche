@@ -1,0 +1,296 @@
+{
+ "area": "Cardiología",
+ "tema": "iamcest",
+ "titulo": "Infarto agudo al miocardio con supradesnivel del ST",
+ "gancho": "Gabriel pensó que el pecho le ardía por el café cargado, pero la disnea fría no lo dejó ni terminar el turno.",
+ "estado": "pálido",
+ "paciente": {
+  "nombre": "Gabriel",
+  "edad": 58,
+  "peso": 82
+ },
+ "consulta": "Dolor torácico opresivo retroesternal intenso 9/10 iniciado hace 2 horas, irradiado a cuello y brazo izquierdo, acompañado de diaforesis profusa, náuseas y sensación de falta de aire en reposo.",
+ "antecedentes": "Hipertensión arterial con enalapril 10 mg cada 12 horas. Tabaquismo activo de 20 paquetes/año. Accidente cerebrovascular hemorrágico intraparenquimatoso hace 1 año, con secuela motora mínima. Sin alergias conocidas.",
+ "vitales": [
+  [
+   "PA",
+   "154/96",
+   1
+  ],
+  [
+   "FC",
+   "98",
+   0
+  ],
+  [
+   "FR",
+   "22",
+   1
+  ],
+  [
+   "SatO₂",
+   "92%",
+   1
+  ],
+  [
+   "T°",
+   "36,6",
+   0
+  ],
+  [
+   "HGT",
+   "142",
+   0
+  ]
+ ],
+ "examen": "Paciente vigil, pálido, frío y profusamente diaforético, con evidente facie de angustia. Yugulares ingurgitadas a 45°. Ritmo cardíaco regular, R1 y R2 presentes con galope por R3, sin soplos. Murmullo pulmonar con crépitos bilaterales en las bases que alcanzan tercio medio de ambos campos pulmonares. Abdomen blando, depresible y no doloroso. Pulsos periféricos simétricos, sin edema de extremidades inferiores.",
+ "diferenciales": [
+  {
+   "n": "Infarto agudo al miocardio con supradesnivel del ST de pared anterior",
+   "pro": "dolor torácico típico opresivo irradiado, cortejo vegetativo, factores de riesgo cardiovascular y signos incipientes de insuficiencia ventricular izquierda.",
+   "contra": "ninguno clínico relevante."
+  },
+  {
+   "n": "Disección aórtica aguda",
+   "pro": "dolor torácico intenso de inicio agudo en paciente hipertenso.",
+   "contra": "no es dolor transfixiante dorsal, pulsos simétricos y sin asimetría tensional entre extremidades."
+  },
+  {
+   "n": "Tromboembolismo pulmonar",
+   "pro": "disnea súbita, taquipnea y desaturación de oxígeno.",
+   "contra": "crépitos bilaterales extensos sugieren congestión pulmonar cardiogénica, y el dolor es típicamente opresivo y no pleurítico."
+  },
+  {
+   "n": "Pericarditis aguda",
+   "pro": "dolor torácico precordial con diaforesis.",
+   "contra": "sin frote pericárdico, el dolor no mejora al inclinarse hacia adelante y se acompaña de falla cardíaca aguda."
+  }
+ ],
+ "resultados": [
+  [
+   "ECG",
+   "Supradesnivel del ST de 4 mm en V1-V5 con ondas Q en V1-V3",
+   1
+  ],
+  [
+   "Troponina I de alta sensibilidad",
+   "580 ng/L (VN < 16)",
+   1
+  ],
+  [
+   "Hemoglobina",
+   "14,8 g/dL",
+   0
+  ],
+  [
+   "Plaquetas",
+   "230.000 /uL",
+   0
+  ],
+  [
+   "Creatinina",
+   "1,02 mg/dL",
+   0
+  ],
+  [
+   "BUN",
+   "18 mg/dL",
+   0
+  ],
+  [
+   "Glicemia",
+   "138 mg/dL",
+   0
+  ],
+  [
+   "INR",
+   "1,02",
+   0
+  ],
+  [
+   "Radiografía de tórax",
+   "Congestión hiliar bilateral y cefalización de flujo",
+   1
+  ]
+ ],
+ "pauta": {
+  "q1": [
+   [
+    "Síndrome coronario agudo o dolor torácico de origen coronario",
+    5
+   ],
+   [
+    "Infarto agudo al miocardio con supradesnivel del ST de pared anterior como primera sospecha",
+    6
+   ],
+   [
+    "Al menos otros dos diferenciales, como disección aórtica, tromboembolismo pulmonar o pericarditis aguda",
+    5
+   ],
+   [
+    "Fundamenta con la historia y el examen físico",
+    4
+   ]
+  ],
+  "q2": [
+   [
+    "Electrocardiograma de 12 derivaciones inmediato en menos de 10 minutos",
+    4
+   ],
+   [
+    "Biomarcadores cardíacos, hemograma, función renal, electrolitos, coagulación y radiografía de tórax portátil",
+    4
+   ],
+   [
+    "Justifica para qué pide cada examen",
+    4
+   ],
+   [
+    "Manejo inicial: vía venosa periférica permeable y oxigenoterapia para meta sobre 90%",
+    3
+   ]
+  ],
+  "q3": [
+   [
+    "ECG confirma infarto con supradesnivel del ST en pared anterior extensa (V1 a V5)",
+    5
+   ],
+   [
+    "Troponinas elevadas compatibles con necrosis miocárdica aguda",
+    3
+   ],
+   [
+    "Radiografía de tórax confirma congestión venocapilar pulmonar con función renal basal normal",
+    2
+   ]
+  ],
+  "q4": [
+   [
+    "Infarto agudo al miocardio con supradesnivel del ST de pared anterior Killip II",
+    6
+   ],
+   [
+    "Hipertensión arterial",
+    2
+   ],
+   [
+    "Antecedente de accidente cerebrovascular hemorrágico previo",
+    2
+   ]
+  ],
+  "q6": [
+   [
+    "Aspirina 250 a 300 mg en dosis de carga oral masticada",
+    4
+   ],
+   [
+    "Segundo antiagregante: ticagrelor 180 mg o clopidogrel 600 mg de carga oral",
+    3
+   ],
+   [
+    "Anticoagulación con heparina no fraccionada en bolo endovenoso (o enoxaparina)",
+    3
+   ],
+   [
+    "Reperfusión: contraindicación absoluta de trombólisis por ACV hemorrágico previo, activa traslado prioritario a angioplastia primaria",
+    4
+   ],
+   [
+    "Manejo de congestión con furosemida 20 a 40 mg EV y analgesia con nitroglicerina o morfina endovenosa",
+    4
+   ],
+   [
+    "Monitorización continua",
+    2
+   ]
+  ],
+  "q7": [
+   [
+    "Reconoce paro cardiorrespiratorio en ritmo desfibrilable por fibrilación ventricular",
+    4
+   ],
+   [
+    "Inicia reanimación cardiopulmonar y desfibrilación inmediata a 200 J bifásico",
+    4
+   ],
+   [
+    "Administra adrenalina 1 mg y amiodarona 300 mg según algoritmo si la FV persiste tras descargas",
+    2
+   ]
+  ]
+ },
+ "modelo": {
+  "q1": "Síndrome coronario agudo. La sospecha principal es un infarto agudo al miocardio con supradesnivel del ST en pared anterior con falla ventricular izquierda aguda Killip II. Diferenciales indispensables: disección aórtica, tromboembolismo pulmonar y pericarditis aguda, apoyados por dolor opresivo, disnea y cortejo vegetativo.",
+  "q2": "ECG de 12 derivaciones en menos de 10 minutos. Troponinas ultrasensibles, hemograma, función renal, electrolitos, coagulación y radiografía de tórax portátil para evaluar congestión. Manejo inicial: vía venosa periférica, oxígeno por cánula nasal a 2 L/min por SatO₂ 92% y monitor desfibrilador conectado.",
+  "q3": "ECG confirma infarto transmural anterior extenso con corriente de lesión subepicárdica de V1 a V5 y necrosis incipiente. Troponina marcadamente elevada que confirma daño miocárdico agudo. Radiografía muestra congestión pulmonar compatible con Killip II. Función renal y coagulación normales.",
+  "q4": "Infarto agudo al miocardio con supradesnivel del ST de pared anterior Killip II. Hipertensión arterial. Antecedente de hemorragia intracraneal previa.",
+  "q6": "Oxígeno por cánula nasal 2 L/min (meta SatO₂ 92-96%). Carga de aspirina 250 a 300 mg masticada y ticagrelor 180 mg (o clopidogrel 600 mg). Anticoagulación con heparina no fraccionada en bolo EV. Furosemida 20 a 40 mg EV para la congestión pulmonar y nitroglicerina sublingual o EV si la presión lo permite. El antecedente de ACV hemorrágico es contraindicación absoluta para trombólisis; se activa derivación inmediata en red GES hacia hemodinamia para angioplastia primaria. Monitorización continua.",
+  "q7": "El paciente sufrió fibrilación ventricular primaria en contexto del infarto anterior extenso. Se inicia RCP básica de inmediato, se suspenden compresiones solo para dar una descarga desfibrilatoria no sincronizada a 200 J con desfibrilador bifásico, se reanudan compresiones por 2 minutos y se administra adrenalina 1 mg y amiodarona 300 mg EV si la arritmia persiste tras la segunda descarga."
+ },
+ "pistas": {
+  "q1": "el dolor opresivo con disnea y crépitos basales orienta al territorio coronario con mayor masa muscular en riesgo.",
+  "q2": "el examen más determinante debe estar listo antes de que pasen diez minutos desde la llegada.",
+  "q3": "evalúa la cara anterior en el trazado y si hay signos radiológicos de falla cardíaca.",
+  "q4": "clasifica el compromiso hemodinámico según los hallazgos auscultatorios y no omitas el daño vascular cerebral.",
+  "q6": "revisa con lupa los antecedentes neurológicos; un trombolítico aquí causaría una catástrofe.",
+  "q7": "el monitor muestra un trazado caótico sin pulso; la acción eléctrica inmediata salva la vida."
+ },
+ "evento": {
+  "cuando": "A los 20 minutos de ingresar",
+  "titulo": "Pérdida de conciencia y colapso súbito",
+  "etiqueta": "Ritmo y pulso",
+  "valor": "FV · Sin pulso",
+  "pregunta": "¿Qué complicación arrítmica ocurrió y cuál es la conducta de reanimación inmediata?"
+ },
+ "errores": {
+  "reprueba": [
+   "Indicar trombólisis farmacológica en un paciente con antecedente de hemorragia intracraneal previa."
+  ],
+  "mitad": [
+   [
+    "q6",
+    "No administrar oxígeno suplementario a un paciente que satura menos de 90-93%."
+   ],
+   [
+    "q6",
+    "Retrasar la activación del traslado a angioplastia primaria esperando el informe formal de laboratorio."
+   ]
+  ],
+  "extra": [
+   "Identifica Killip II por la presencia de R3 y crépitos pulmonares bilaterales.",
+   "Destaca que el antecedente de hemorragia cerebral constituye una contraindicación absoluta permanente para fibrinolisis.",
+   "Cita la meta de tiempo puerta-aguja versus tiempo puerta-balón en la red chilena según GES."
+  ]
+ },
+ "frase": "Cualquier hemorragia cerebral previa prohíbe el trombolítico para siempre.",
+ "fresco": [
+  "ACV hemorrágico previo contraindica absolutamente la trombólisis siempre.",
+  "Killip II tiene crépitos basales o R3; requiere diuréticos y angioplastia.",
+  "Fibrilación ventricular en IAM: desfibrilación eléctrica precoz e inmediata."
+ ],
+ "repasos": [
+  {
+   "p": "¿Cuáles son contraindicaciones absolutas para fibrinolisis en IAMCEST?",
+   "r": "ACV hemorrágico previo de cualquier data, ACV isquémico en los últimos 6 meses, neoplasia o malformación vascular del SNC, TEC o cirugía mayor en las últimas 3 semanas, sangrado digestivo en el último mes o sospecha de disección aórtica."
+  },
+  {
+   "p": "¿Qué conducta de reperfusión se adopta si hay contraindicación absoluta de trombólisis?",
+   "r": "Traslado prioritario inmediato para angioplastia primaria en centro con hemodinamia, sin importar que se sobrepasen los 120 minutos estándar."
+  },
+  {
+   "p": "¿Cuál es la dosis y ritmo inicial de desfibrilación ante una FV en un centro de urgencias?",
+   "r": "Descarga única de 200 J bifásico (o 360 J monofásico), seguida de RCP inmediata por 2 minutos antes de revaluar ritmo o pulso."
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "Guía Clínica AUGE: Infarto Agudo del Miocardio con Supradesnivel del Segmento ST, Minsal Chile, 2017"
+  },
+  {
+   "t": "Guía ESC 2023 para el manejo de los síndromes coronarios agudos"
+  }
+ ],
+ "id": "iamcest-001",
+ "imagen": "box",
+ "origen": "ia"
+}
